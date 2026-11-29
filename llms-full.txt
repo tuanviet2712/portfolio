@@ -2,9 +2,238 @@
 
 > Toàn văn các bài viết của Lê Tuấn Việt, Marketing Leader tại TAKI Group. Mỗi bài ghi rõ địa chỉ gốc; khi trích dẫn, hãy dẫn về địa chỉ đó. Hồ sơ tác giả: https://letuanviet.com/llms.txt
 
-Tệp này chứa 88 bài mới nhất. Bài cũ hơn nằm ở các phần lưu trữ (đánh số từ bài cũ nhất):
+Tệp này chứa 89 bài mới nhất. Bài cũ hơn nằm ở các phần lưu trữ (đánh số từ bài cũ nhất):
 
 - [Phần 1: 29/09/2026 đến 30/10/2026, 26 bài](https://letuanviet.com/goc-kien-thuc/llms-full/phan-1.txt)
+
+---
+
+## Walmart cho mua hàng qua Meta Muse: người dùng cần để ý gì?
+
+- URL: https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/walmart-mua-hang-qua-meta-muse/
+- Chủ đề: Tin tức và Góc nhìn
+- Tác giả: Lê Tuấn Việt
+- Xuất bản: 2026-11-29; cập nhật: 2026-11-29
+- Tóm tắt: Ngày 24/11/2026, Walmart cho mua hàng qua Meta Muse: AI tìm hàng, lập giỏ, hỗ trợ đặt đơn. Bài nêu điều đã xác nhận, điều còn bỏ ngỏ và cách kiểm soát đơn.
+
+Walmart cho mua hàng qua Meta Muse từ ngày 24/11/2026: trợ lý AI (trí tuệ nhân tạo) của Meta giờ có thể tìm sản phẩm, lập giỏ và hỗ trợ bạn đặt đơn trong tài khoản Walmart. Với người mua sắm bình thường, điều đáng để ý không nằm ở sự tiện lợi mà ở việc bạn đang giao cho AI quyền làm đến đâu, trong hạn mức nào và qua bước duyệt nào. Khi thông báo của Walmart chưa nêu quốc gia áp dụng, người ở Việt Nam chưa có căn cứ để coi đây là dịch vụ dùng được ngay. Tôi là Lê Tuấn Việt, Marketing Leader tại TAKI Group. Trong bài viết này, tôi tách điều đã được xác nhận khỏi điều còn bỏ ngỏ, chỉ ra ai chịu tác động trước và những việc nên kiểm tra trước khi để AI chạm vào giỏ hàng của mình.
+
+### Tóm tắt nhanh
+
+- Walmart công bố Meta Muse có thể tìm sản phẩm, lập giỏ và hỗ trợ hoàn tất đơn qua tài khoản Walmart, với hạn mức và quyền duyệt do bạn tự chọn.
+- Ở chế độ mua trong hạn mức, giao dịch hợp lệ có thể không cần bước duyệt riêng, nên hạn mức bạn đặt chính là hàng rào đầu tiên.
+- Người ở Việt Nam chưa có căn cứ để coi tính năng này là dùng được, vì nguồn chưa nêu khu vực áp dụng cụ thể.
+- Mua sắm bằng AI chưa thể gọi là an toàn tuyệt đối, nên việc đối chiếu giỏ hàng và lịch sử đơn vẫn thuộc về bạn.
+
+### Walmart cho mua hàng qua Meta Muse có gì mới?
+
+Walmart cho mua hàng qua Meta Muse là việc Walmart, theo thông báo chính thức của hãng, cho phép Muse, trợ lý AI (trí tuệ nhân tạo) của Meta, tìm sản phẩm, lập giỏ và hỗ trợ hoàn tất đơn qua tài khoản Walmart của bạn. AI không còn chỉ gợi ý mà đã bắt đầu làm giúp một phần việc mua sắm.
+
+Thông báo ra đúng dịp Black Friday (đợt giảm giá lớn cuối tháng 11 ở Mỹ). Hai mốc thời gian của sự kiện là:
+
+- Thời điểm sự kiện: 24/11/2026, theo thông báo của Walmart.
+
+- Ngày đăng nguồn: 24/11/2026, ngày Walmart đăng thông báo; TechCrunch đăng bài đối chiếu cùng ngày (giờ Mỹ).
+
+#### Meta Muse là gì và liên quan gì tới Walmart?
+
+Meta Muse là một AI agent (tác tử AI), tức phần mềm AI tự làm một chuỗi việc thay bạn thay vì chỉ trả lời câu hỏi. Meta giới thiệu Muse ngày 08/09/2026 và bắt đầu triển khai tại Mỹ trên iOS, Android và website muse.ai.
+
+Walmart Agent Gateway là lớp kết nối giữa tác tử AI và hệ thống mua sắm của Walmart. Walmart cho biết Muse chuyển danh sách mua sắm của bạn qua lớp này, rồi Walmart tìm sản phẩm phù hợp.
+
+#### Mua hàng Walmart bằng Meta Muse diễn ra thế nào?
+
+Theo Walmart và TechCrunch, quy trình gồm bốn việc: mở ứng dụng Muse, đăng nhập tài khoản Walmart, lập Agent Profile (hồ sơ tác tử, tức phần cài đặt ghi rõ tác tử được làm gì với tài khoản của bạn) ở lần thêm hàng đầu tiên, rồi quay lại Muse để đưa yêu cầu. Sau đó Muse tạo giỏ và hỗ trợ hoàn tất đơn.
+
+[Hình: Bốn việc bạn làm trước khi Muse lập giỏ]
+
+#### Meta Muse có mua hàng được không?
+
+Có, trong phạm vi Walmart công bố: Muse tìm sản phẩm, tạo giỏ và hỗ trợ hoàn tất đơn qua tài khoản Walmart đã lập Agent Profile. Nguồn không cho thấy AI được tự ý chi tiền ngoài quyền bạn đã cấp.
+
+Thông báo của Walmart không nêu quốc gia áp dụng, gói Muse cần dùng, cách xếp hạng sản phẩm hay việc kết quả có quảng cáo hay không. Vì vậy, câu hỏi Meta Muse có dùng được ở Việt Nam không hiện chưa có câu trả lời chính thức.
+
+### Vì sao Walmart cho mua hàng qua Meta Muse đáng để ý?
+
+Điểm đáng để ý là Muse đi từ gợi ý sản phẩm sang thực hiện các bước mua hàng, nên bạn phải quản lý quyền mình giao cho AI thay vì chỉ đọc kết quả. Hai thứ quyết định mức yên tâm là hạn mức chi tiêu và chế độ duyệt mà bạn chọn.
+
+#### Gợi ý sản phẩm khác với thực hiện tác vụ mua hàng
+
+Gợi ý sản phẩm là AI đưa danh sách để bạn tự quyết. Thực hiện tác vụ mua hàng là AI đi tiếp từ tìm hàng sang lập giỏ và hỗ trợ đặt đơn. Google Search cũng đang đưa AI vào hành trình tìm kiếm, như thanh bên AI trên máy tính; ở Muse, AI còn đi tới bước đặt đơn hàng.
+
+Hiểu sai phổ biến là cứ kết nối Muse thì AI được tự ý mua bất cứ thứ gì. Hiểu đúng là Muse chỉ hành động sau khi bạn đăng nhập Walmart, trong Agent Profile bạn đã đặt hạn mức và chọn quyền duyệt.
+
+[Hình: Gợi ý để bạn quyết khác với làm giúp tới bước đơn hàng]
+
+#### Cách đặt giới hạn chi tiêu Meta Muse
+
+Theo Walmart, Agent Profile trong tài khoản là nơi bạn đặt hạn mức, duyệt giao dịch và xem lịch sử mua. Walmart nêu hai chế độ: duyệt mọi giao dịch, hoặc cho tác tử mua trong hạn mức bạn đặt (thông tin tính đến tháng 11/2026).
+
+Ở chế độ trong hạn mức, điều khoản truy cập tác tử của Walmart nói tác tử có thể thanh toán mà không cần bước duyệt riêng, miễn giao dịch nằm trong giới hạn bạn đặt. Walmart vẫn có thể yêu cầu xác nhận bổ sung.
+
+[Hình: Hai chế độ quyền duyệt trong Agent Profile]
+
+Bảng sau, dựa trên Walmart và TechCrunch, đối chiếu năm tiêu chí kiểm soát giữa điều đã công bố và việc bạn nên tự kiểm tra:
+
+Điều Walmart công bố và điều bạn cần tự kiểm khi cho Muse mua hàng
+
+| Tiêu chí | Điều đã công bố | Điều bạn cần tự kiểm |
+
+| Hạn mức chi tiêu | Agent Profile cho phép đặt hạn mức; Walmart nêu ví dụ 50, 100 hoặc 200 đô la Mỹ | Chọn mức bạn chấp nhận mất nếu AI chọn nhầm, không chọn theo mức ví dụ |
+
+| Quyền duyệt | Hai chế độ: duyệt từng giao dịch, hoặc mua trong hạn mức đã đặt | Lần đầu nên duyệt từng lần; chỉ nới quyền khi đơn luôn đúng ý |
+
+| Dữ liệu thẻ thanh toán | Walmart nói tác tử không nhận dữ liệu thẻ và không đổi được cách thanh toán | Tự xem lại phương thức thanh toán đang lưu trong tài khoản Walmart |
+
+| Giá và phí | Walmart nói giá giống Walmart.com, tính đến tháng 11/2026 | So giá, phí, người bán và thời gian giao trước khi xác nhận đơn |
+
+| Lịch sử và thu hồi quyền | Bạn xem được đơn do tác tử đặt và xóa được Agent Profile | Đối chiếu từng đơn với yêu cầu ban đầu; xóa hồ sơ nếu không còn dùng |
+
+Giới hạn khi đọc bảng: cột giữa là tuyên bố của chính Walmart, chưa có đo lường độc lập; cột bên phải là việc nên làm do tôi đề xuất, không phải yêu cầu của Walmart.
+
+#### Mua sắm bằng AI có an toàn không?
+
+Không thể gọi là an toàn tuyệt đối. Trong tài liệu về an toàn của Muse, Meta thừa nhận Muse đôi khi mắc lỗi, và prompt injection (kiểu tấn công giấu lệnh trong nội dung để đánh lừa AI) vẫn là vấn đề chưa giải quyết hoàn toàn của cả ngành. Hạn mức và quyền duyệt chỉ là hàng rào giảm rủi ro, không phải lời bảo đảm.
+
+### Ai chịu tác động từ Meta Muse mua hàng?
+
+Người mua ở nơi tính năng được hỗ trợ chịu tác động trực tiếp nhất, vì họ có thêm một cách tìm và đặt hàng bằng trò chuyện. Người ở ngoài phạm vi công bố, người bán nhỏ lẻ và người làm Marketing chủ yếu cần theo dõi cách AI chọn sản phẩm và chia quyền kiểm soát.
+
+Ba nhóm chịu tác động, xếp từ trực tiếp đến gián tiếp, gồm:
+
+- Người mua tại nơi được hỗ trợ: có thêm cách tìm hàng và lập giỏ bằng trò chuyện; đổi lại, bạn phải tự đặt hạn mức, chọn quyền duyệt và xem lại đơn.
+
+- Người ngoài phạm vi công bố: chưa phải đối tượng dùng. Đừng tạo tài khoản mới, đổi vùng hay lưu thẻ chỉ vì tin này; hãy chờ thông báo chính thức.
+
+- Người bán nhỏ lẻ và người làm Marketing: AI có thể thành điểm trung gian mới giữa nhu cầu mua và danh mục hàng của người bán.
+
+Ví dụ: một cửa hàng nhỏ muốn thử cho trợ lý AI tìm và lập giỏ hàng nhập về. Cửa hàng chỉ nên thử khi đã xác định người duyệt, hạn mức và cách đối chiếu đơn; trong ví dụ này, chưa có quyền duyệt thì chưa giao bước thanh toán.
+
+[Hình: Mỗi nhóm có một việc cần kiểm trước]
+
+Khi việc tác tử AI đặt hàng thay người mua phổ biến hơn, người làm Marketing cần biết cách theo dõi chuyển đổi của mình có tách được nguồn đơn đó không, chẳng hạn qua thẻ cài bằng Google Tag Manager. Việc này nên chuẩn bị sớm, vì nguồn đơn không ghi lại ngay thì rất khó bổ sung về sau.
+
+Doanh nghiệp muốn tự nối tác tử vào hệ thống bán hàng sẽ thấy cửa chưa rộng: trang Walmart Agent Gateway mô tả quyền truy cập cho công ty và nhà phát triển vẫn giới hạn theo lời mời. Nếu chỉ muốn thử dựng tác tử riêng, hãy xem Google AI Studio tích hợp Cloud Credits, nền tảng dành cho người làm ứng dụng AI.
+
+### Góc nhìn của Việt về mua sắm bằng AI
+
+Mua sắm bằng AI chỉ có ích khi bạn biết mình đã giao cho nó quyền gì. Giao phần tìm hàng và lập giỏ trong phạm vi rõ thì tiện; giao cả thanh toán khi chưa có hạn mức và nhật ký đơn thì rủi ro dồn về phía người dùng.
+
+Dữ kiện: Walmart công bố Muse có thể tìm hàng, tạo giỏ và hỗ trợ hoàn tất đơn. Theo nghiên cứu ngày 20/11/2026 của NebuSec, một công ty an ninh mạng, trong thử nghiệm có thể truy cập dữ liệu nhạy cảm của người dùng mà không cần phê duyệt. Nhóm này tự cho biết các lỗ hổng đã được vá trước khi công bố và chỉ chứng minh được trong môi trường riêng của từng người dùng.
+
+Suy luận: Khi AI đi từ gợi ý sang thực hiện, điểm kiểm soát dời từ bước cuối về bước đầu: quyền bạn cấp trước quan trọng hơn việc nhìn lại sau. Tôi ưu tiên duyệt từng giao dịch khi dùng lần đầu, vì lúc tiền đã trừ thì kiểm tra chỉ còn là sửa sai. Phần khó nhất là thói quen: trợ lý làm đúng vài lần, người dùng dễ nới quyền và kiểm ít đi, vốn là chuyện tâm lý khách hàng hơn công nghệ.
+
+Dự đoán: Nếu Walmart và Meta công bố mở rộng ra ngoài Mỹ, tôi cho rằng tác tử AI sẽ thành một điểm chạm mua sắm đáng kể với người mua trực tuyến. Khi chưa có công bố đó, bạn nên xem kết quả AI chọn là gợi ý cần kiểm lại. Mốc để kiểm lại dự đoán là thông báo về khu vực áp dụng hoặc tài liệu sản phẩm kế tiếp của hai hãng này.
+
+[Hình: Ba lớp nhận định với mức chắc chắn khác nhau]
+
+### Người dùng nên làm gì tiếp theo?
+
+Bạn chưa nên giao bước thanh toán cho Muse trước khi xác nhận được khu vực hỗ trợ, tài khoản Walmart, hạn mức và chế độ duyệt. Quy trình ba bước dưới đây xếp theo thứ tự cần làm, mỗi bước có dấu hiệu cho biết bạn đã làm đúng.
+
+#### Bước 1: Kiểm tra khu vực và tài khoản
+
+Mở ứng dụng chính thức và xem kết nối Walmart có hiện cho tài khoản của bạn hay chưa. Chưa thấy kết nối thì dừng ở đây, đừng tìm cách lách qua.
+
+Đầu ra: bạn biết chắc kết nối Walmart đã hiện trong ứng dụng của mình hay chưa.
+
+#### Bước 2: Đặt hạn mức và quyền duyệt
+
+Đăng nhập Walmart theo luồng của Muse, mở Agent Profile, đặt hạn mức và chọn duyệt từng giao dịch. Lần đầu dùng, chế độ này thận trọng hơn việc cho tác tử tự mua trong hạn mức đã đặt.
+
+Đầu ra: Agent Profile hiển thị hạn mức và chế độ duyệt bạn đã chọn.
+
+#### Bước 3: Đối chiếu trước và sau khi mua
+
+Trước khi xác nhận, so giỏ với yêu cầu ban đầu về sản phẩm, số lượng, người bán, phí và thời gian giao. Walmart nói giá giống Walmart.com, nhưng đó là lời của chính họ nên bạn vẫn cần tự đối chiếu, rồi xem lại lịch sử đơn do tác tử đã đặt.
+
+Đầu ra: giỏ hàng khớp yêu cầu và lịch sử đơn không có giao dịch nào lạ.
+
+[Hình: Các mục cần kiểm khi cho AI mua hàng]
+
+#### Khi nào chưa nên giao việc mua hàng cho AI?
+
+Ba tình huống nên để bạn tự làm bước thanh toán, hoặc chưa dùng tác tử, là những:
+
+- Bạn chưa đặt được hạn mức, chưa chọn được quyền duyệt hoặc chưa xem được lịch sử đơn.
+
+- Món hàng đắt, khó đổi trả hoặc cần đúng mẫu, đúng cỡ, vì chọn nhầm một lần là mất tiền.
+
+- Đơn mua cho người khác hoặc dùng chung ngân sách gia đình, khi bạn chưa chắc về nhu cầu thật của người nhận.
+
+Trong các trường hợp đó, bạn vẫn có thể dùng Muse để tìm hàng rồi tự bấm thanh toán.
+
+#### Tín hiệu cần tiếp tục theo dõi
+
+Bốn tín hiệu nên theo dõi trong những tuần tới gồm:
+
+- Thông báo của Walmart hoặc Meta về khu vực được hỗ trợ thêm.
+
+- Điều kiện gói Muse cần dùng cho kết nối Walmart.
+
+- Cách xếp hạng sản phẩm và việc có quảng cáo trong kết quả của Muse.
+
+- Điều khoản mới của Walmart và các bản vá bảo mật được công bố.
+
+[Hình: Bốn tín hiệu cần theo dõi tiếp]
+
+### Câu hỏi thường gặp về Meta Muse và Walmart
+
+#### Meta Muse có dùng được ở Việt Nam không?
+
+Chưa, hiện chưa có xác nhận nào cho thấy Meta Muse hay kết nối Walmart đã dùng được ở Việt Nam. Meta nêu đợt triển khai đầu tiên của Muse tại Mỹ, còn thông báo của Walmart không ghi quốc gia. Chỉ nên dùng khi ứng dụng chính thức hiển thị kết nối Walmart cho tài khoản của bạn.
+
+#### Giá qua Meta Muse có khác Walmart.com không?
+
+Không, theo Walmart, giá qua Muse giống Walmart.com tính đến tháng 11/2026. Đó là lời của chính Walmart nên bạn vẫn cần tự đối chiếu. Ưu đãi, phí và điều kiện giao hàng có thể khác theo tài khoản hoặc đơn, vì vậy hãy so giỏ trước khi xác nhận.
+
+#### Có thể thu hồi quyền mua hàng của Muse không?
+
+Có, bạn có thể xóa Agent Profile khỏi tài khoản Walmart, theo TechCrunch. Nên xem lại lịch sử đơn trước khi xóa. Việc xóa quyền không thay thế quy trình trả hàng hay xử lý đơn đã hoàn tất, nên đơn nào có vấn đề vẫn cần xử lý riêng.
+
+#### Nghiên cứu của NebuSec có nghĩa Muse đã bị tấn công thật không?
+
+Không, đây là thử nghiệm kỹ thuật, chưa phải bằng chứng Muse bị khai thác ngoài thực tế. NebuSec, một công ty an ninh mạng, cho biết dữ liệu nhạy cảm từng truy cập được mà không cần phê duyệt trong thử nghiệm, và các lỗ hổng đã được vá trước khi công bố. Vì là nghiên cứu của riêng một nhóm, bạn nên đọc nó như một lời cảnh báo.
+
+#### Muse có dùng dữ liệu của tôi để quảng cáo không?
+
+Không, theo Meta, Muse không chia sẻ hội thoại hay dữ liệu trong máy ảo (môi trường riêng nơi Muse thao tác) với hệ thống quảng cáo của Meta. Tuy nhiên chính Meta cũng nêu việc truy cập website có thể tạo tín hiệu quảng cáo ngoài Muse. Cả hai ý đều là tuyên bố tự công bố của hãng Meta.
+
+### Kết luận
+
+Muse có thể tìm hàng và lập giỏ giúp bạn, nhưng quyền giao việc đến đâu vẫn do bạn đặt. Trong tuần này, hãy kiểm tra xem kết nối Walmart có hiện trong ứng dụng của bạn không và, nếu có, đặt hạn mức cùng chế độ duyệt trước khi thử đơn đầu tiên.
+
+Khi việc mua sắm bằng AI chạm tới ngân sách của cả một doanh nghiệp, bài toán vượt quá một thiết lập lẻ và cần quy tắc phân quyền, đối chiếu đơn và đo lường thống nhất. Công cụ làm giúp bạn đến bước nào, và ai chịu trách nhiệm kiểm lại bước đó?
+
+Các tin khác về AI và nền tảng số nằm trong chuyên mục Tin tức và Góc nhìn.
+
+### Câu hỏi thường gặp
+
+**Meta Muse có dùng được ở Việt Nam không?**
+Chưa, hiện chưa có xác nhận nào cho thấy Meta Muse hay kết nối Walmart đã dùng được ở Việt Nam. Meta nêu đợt triển khai đầu tiên của Muse tại Mỹ, còn thông báo của Walmart không ghi quốc gia. Chỉ nên dùng khi ứng dụng chính thức hiển thị kết nối Walmart cho tài khoản của bạn.
+
+**Giá qua Meta Muse có khác Walmart.com không?**
+Không, theo Walmart, giá qua Muse giống Walmart.com tính đến tháng 11/2026. Đó là lời của chính Walmart nên bạn vẫn cần tự đối chiếu. Ưu đãi, phí và điều kiện giao hàng có thể khác theo tài khoản hoặc đơn, vì vậy hãy so giỏ trước khi xác nhận.
+
+**Có thể thu hồi quyền mua hàng của Muse không?**
+Có, bạn có thể xóa Agent Profile khỏi tài khoản Walmart, theo TechCrunch. Nên xem lại lịch sử đơn trước khi xóa. Việc xóa quyền không thay thế quy trình trả hàng hay xử lý đơn đã hoàn tất, nên đơn nào có vấn đề vẫn cần xử lý riêng.
+
+**Nghiên cứu của NebuSec có nghĩa Muse đã bị tấn công thật không?**
+Không, đây là thử nghiệm kỹ thuật, chưa phải bằng chứng Muse bị khai thác ngoài thực tế. NebuSec, một công ty an ninh mạng, cho biết dữ liệu nhạy cảm từng truy cập được mà không cần phê duyệt trong thử nghiệm, và các lỗ hổng đã được vá trước khi công bố. Vì là nghiên cứu của riêng một nhóm, bạn nên đọc nó như một lời cảnh báo.
+
+**Muse có dùng dữ liệu của tôi để quảng cáo không?**
+Không, theo Meta, Muse không chia sẻ hội thoại hay dữ liệu trong máy ảo (môi trường riêng nơi Muse thao tác) với hệ thống quảng cáo của Meta. Tuy nhiên chính Meta cũng nêu việc truy cập website có thể tạo tín hiệu quảng cáo ngoài Muse. Cả hai ý đều là tuyên bố tự công bố của hãng Meta.
+
+### Nguồn tham khảo
+
+- Walmart. Walmart’s Black Friday Deals Continue. Meta’s Muse Can Now Shop Them, Too. Thông báo ngày 24/11/2026 về việc Muse tìm hàng, tạo giỏ và hỗ trợ hoàn tất đơn qua tài khoản Walmart. https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse
+- TechCrunch. Walmart teams up with Meta to bring Black Friday deals to AI agent Muse. Bài đối chiếu ngày 24/11/2026 về quy trình đăng nhập, quyền duyệt và việc xóa Agent Profile. https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/
+- Walmart. Walmart Makes It Possible for Agents to Shop on Behalf of Customers, While Keeping Customers in Control. Hai chế độ duyệt từng giao dịch hoặc mua trong hạn mức, cùng quy tắc về dữ liệu thẻ thanh toán. https://corporate.walmart.com/news/2026/10/Making-It-Possible-for-Agents-to-Shop-on-Behalf-of-Customers
+- Meta. Introducing Muse: The World’s First Personal AI Agent Built for Everyone. Định vị Muse là tác tử AI thực hiện công việc và phạm vi triển khai tại Mỹ. https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent
+- Meta Muse. How We Built Safety Into Muse. Thừa nhận Muse có thể mắc lỗi, prompt injection chưa được giải quyết hoàn toàn và chính sách dữ liệu quảng cáo. https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse
+- NebuSec. Hacking Muse: Stealing Private Chats Through Browser Use. Nghiên cứu ngày 20/11/2026 về dữ liệu truy cập được mà không cần phê duyệt trong thử nghiệm. https://nebusec.ai/research/meta-muse-credential-exposure/
+- Walmart. Walmart Agentic Access Terms. Điều kiện giao dịch của tác tử trong giới hạn do người dùng cấu hình. https://www.walmart.com/help/article/walmart-agentic-access-terms/d048fc229d7549738d7c05a4317e24d7
+- Walmart. Walmart Agent Gateway. Quyền truy cập dành cho công ty và nhà phát triển vẫn giới hạn theo lời mời. https://www.walmart.com/cp/walmart-agent-gateway/1280482
 
 ---
 
@@ -3676,7 +3905,7 @@ Ba việc nên làm theo thứ tự gồm:
 
 - Kiểm tra nguồn hỗ trợ: mở trang hỗ trợ hoặc hợp đồng của sản phẩm đang dùng; xong khi bạn biết có thay đổi trực tiếp hay không.
 
-- Không suy diễn: không biến những điều đang được điều tra thành kết luận, và không ra quyết định tài chính chỉ vì tin đời tư.
+- Không suy diễn: không biến những điều đang được điều tra thành kết luận, và không ra quyết định tài chính chỉ vì tin đời tư. Với trợ lý AI có quyền mua hàng qua Meta Muse, hạn mức và quyền duyệt phải do người dùng đặt.
 
 [Hình: Phân loại tin trước khi quyết định phản ứng]
 
@@ -5707,7 +5936,7 @@ Với thương hiệu bán dịch vụ hoặc sản phẩm cần cân nhắc lâ
 
 #### Nhóm chưa cần thay đổi ngay
 
-Doanh nghiệp bán sản phẩm mua nhanh, hoặc chưa thấy AI sidebar trên tài khoản nào của đội, chưa cần đổi kế hoạch ngoài việc ghi mốc đo ban đầu. Cách làm sai là đổi chiến lược SEO chỉ vì một thay đổi giao diện; cách làm đúng là giữ kế hoạch và đối chiếu hiện diện, lượt nhấp, chuyển đổi trong cùng kỳ đo. Giao diện đổi không đồng nghĩa thứ hạng đổi.
+Doanh nghiệp bán sản phẩm mua nhanh, hoặc chưa thấy AI sidebar trên tài khoản nào của đội, chưa cần đổi kế hoạch ngoài việc ghi mốc đo ban đầu. Cách làm sai là đổi chiến lược SEO chỉ vì một thay đổi giao diện; cách làm đúng là giữ kế hoạch và đối chiếu hiện diện, lượt nhấp, chuyển đổi trong cùng kỳ đo. Giao diện đổi không đồng nghĩa thứ hạng đổi. Khi AI hỗ trợ đến bước đặt đơn, mua hàng qua Meta Muse đặt ra câu hỏi về hạn mức và quyền duyệt.
 
 ### Góc nhìn của Việt về AI sidebar
 
@@ -6469,7 +6698,7 @@ Dự đoán: Nếu báo cáo sau niêm yết cho thấy thay đổi lớn về g
 
 ### Doanh nghiệp cần làm gì sau IPO Anthropic?
 
-Sau IPO Anthropic, doanh nghiệp nên làm bốn việc trong tuần này: lập bản đồ phụ thuộc, lưu mốc chi phí và chất lượng, thử một phương án thay thế và giao người theo dõi báo cáo. Chưa cần đổi công cụ chỉ vì cổ phiếu ANT biến động.
+Sau IPO Anthropic, doanh nghiệp nên làm bốn việc trong tuần này: lập bản đồ phụ thuộc, lưu mốc chi phí và chất lượng, thử một phương án thay thế và giao người theo dõi báo cáo. Chưa cần đổi công cụ chỉ vì cổ phiếu ANT biến động. Trong bán lẻ, Walmart công bố ngày 24/11/2026 rằng người dùng có thể mua hàng qua Meta Muse với hạn mức và quyền duyệt do họ chọn.
 
 Bốn việc kèm đầu ra cần có gồm:
 
@@ -8697,7 +8926,7 @@ Khi mức dùng vượt quỹ tín dụng tích lũy, phần cước dôi ra t�
 
 ### Kết luận
 
-Nhận tín dụng ngay trên AI Studio giúp giảm bước cài đặt, nhưng giá trị thật vẫn nằm ở cách chọn tác vụ và duyệt đầu ra. Ngay tuần này, bạn có thể rà lại gói Google AI hiện có và chọn một đầu việc lặp lại để thử trước.
+Nhận tín dụng ngay trên AI Studio giúp giảm bước cài đặt, nhưng giá trị thật vẫn nằm ở cách chọn tác vụ và duyệt đầu ra. Ngay tuần này, bạn có thể rà lại gói Google AI hiện có và chọn một đầu việc lặp lại để thử trước. Cùng hướng này, Walmart công bố AI hỗ trợ hoàn tất đơn mua hàng trong tài khoản, với hạn mức do người dùng đặt.
 
 Khi bài toán mở rộng sang nối dữ liệu khách hàng, phân quyền nhân sự và đo chuyển đổi đồng bộ, đơn vị cần khung hoạch định bài bản hơn công cụ lẻ. Đội ngũ của bạn đã tách rõ khâu giao AI nháp và bước người duyệt ở khâu cuối? Khi công cụ marketing đổi chủ, đơn vị cần rà lại dữ liệu khách hàng trước. Khi lãnh đạo nhà cung cấp AI thay đổi, Jensen Huang trở lại CEO Nvidia là ví dụ cần theo dõi.
 
@@ -13915,7 +14144,7 @@ Tôi ưu tiên phân hóa quy cách đóng gói riêng cho từng kênh bán tr�
 
 #### Truyền thông tích hợp IMC dẫn khách về đúng kệ hàng
 
-Vì sao nhiều doanh nghiệp chi mạnh cho quảng cáo nhưng doanh số tại quầy vẫn dậm chân tại chỗ? Trong cấu trúc IMC (Integrated Marketing Communications, tức truyền thông marketing tích hợp) của OMO, phim quảng cáo chỉ gợi nhớ thương hiệu trong tâm trí người mua. Bảng hiệu tạp hóa, đầu kệ siêu thị và gian hàng chính hãng trên sàn mới trực tiếp chốt đơn khi túi bột giặt ở nhà vừa hết.
+Vì sao nhiều doanh nghiệp chi mạnh cho quảng cáo nhưng doanh số tại quầy vẫn dậm chân tại chỗ? Trong cấu trúc IMC (Integrated Marketing Communications, tức truyền thông marketing tích hợp) của OMO, phim quảng cáo chỉ gợi nhớ thương hiệu trong tâm trí người mua. Bảng hiệu tạp hóa, đầu kệ siêu thị và gian hàng chính hãng trên sàn mới trực tiếp chốt đơn khi túi bột giặt ở nhà vừa hết. Walmart công bố Meta Muse có thể tìm sản phẩm, lập giỏ và hỗ trợ hoàn tất đơn trong tài khoản.
 
 Lợi thế trưng bày này dựa trên sức thương lượng giỏ hàng chung của cả tập đoàn Unilever chứ không riêng một nhãn lẻ. Ở khâu thực thi, chiến dịch nhắc nhớ chỉ chuyển hóa thành đơn hàng khi quy cách đúng mệnh giá đã phủ sẵn trên kệ bán lẻ trước thời điểm phát sóng quảng cáo.
 
