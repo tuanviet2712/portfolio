@@ -30,13 +30,13 @@
   <!-- KB:SITEMAP (tạo bởi tools/kb/build-kb.cjs) -->
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/marketing/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -57,6 +57,39 @@
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/marketing/cac-hinh-thuc-quang-cao/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cac-hinh-thuc-quang-cao/eae86e1d30/cac-hinh-thuc-quang-cao.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cac-hinh-thuc-quang-cao/eae86e1d30/cac-hinh-thuc-quang-cao/01-cac-hinh-thuc-quang-cao.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cac-hinh-thuc-quang-cao/eae86e1d30/cac-hinh-thuc-quang-cao/02-cac-hinh-thuc-quang-cao.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cac-hinh-thuc-quang-cao/eae86e1d30/cac-hinh-thuc-quang-cao/03-cac-hinh-thuc-quang-cao.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cac-hinh-thuc-quang-cao/eae86e1d30/cac-hinh-thuc-quang-cao/04-cac-hinh-thuc-quang-cao.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cac-hinh-thuc-quang-cao/eae86e1d30/cac-hinh-thuc-quang-cao/05-cac-hinh-thuc-quang-cao.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cac-hinh-thuc-quang-cao/eae86e1d30/cac-hinh-thuc-quang-cao/06-cac-hinh-thuc-quang-cao.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cac-hinh-thuc-quang-cao/eae86e1d30/cac-hinh-thuc-quang-cao/07-cac-hinh-thuc-quang-cao.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/walmart-mua-hang-qua-meta-muse/</loc>
