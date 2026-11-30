@@ -200,6 +200,18 @@
 .kb-case__m > div { padding: 14px 16px; border-radius: 12px; background: var(--a-tint); }
 .kb-case__m dt { font-size: 1.35rem; font-weight: 800; letter-spacing: -.03em; line-height: 1.1; color: var(--blue); }
 .kb-case__m dd { margin: 6px 0 0; font-size: 13px; line-height: 1.5; color: var(--a-text); text-align: justify; text-align-last: left; text-wrap: pretty; }
+/* Máy tính / máy tính bảng: các ô luôn lấp đầy bề ngang, không để cột trống hay ô lẻ một mình ở hàng dưới (yêu cầu 30/11/2026).
+   Lưới 6 phần, mặc định mỗi ô chiếm 2 phần (3 ô một hàng). 2 ô: mỗi ô nửa bề ngang; 4 ô: xếp 2 × 2; 1 ô: trọn hàng;
+   5 ô: 3 ô trên, 2 ô dưới chia đôi hàng. Chỉ dùng chọn theo số ô con (không cần :has) nên chạy ở mọi trình duyệt.
+   Điện thoại (≤760px) giữ một cột như cũ, không nằm trong khối này. */
+@media (min-width: 761px) {
+  .kb-case .kb-case__m { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .kb-case__m > div { grid-column: span 2; }
+  .kb-case__m > div:first-child:nth-last-child(2), .kb-case__m > div:first-child:nth-last-child(2) ~ div,
+  .kb-case__m > div:first-child:nth-last-child(4), .kb-case__m > div:first-child:nth-last-child(4) ~ div,
+  .kb-case__m > div:first-child:nth-last-child(5) ~ div:nth-child(n + 4) { grid-column: span 3; }
+  .kb-case__m > div:only-child { grid-column: 1 / -1; }
+}
 
 /* Bảng */
 .kb-table { overflow-x: auto; border-radius: 14px; background: #fff; border: 1px solid var(--a-line); -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
