@@ -54,9 +54,42 @@
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/trung-quoc-dan-dat-tieu-chuan-ai/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/trung-quoc-dan-dat-tieu-chuan-ai/8a9f6d1e7c/trung-quoc-dan-dat-tieu-chuan-ai.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/trung-quoc-dan-dat-tieu-chuan-ai/8a9f6d1e7c/trung-quoc-dan-dat-tieu-chuan-ai/01-trung-quoc-dan-dat-tieu-chuan-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/trung-quoc-dan-dat-tieu-chuan-ai/8a9f6d1e7c/trung-quoc-dan-dat-tieu-chuan-ai/02-trung-quoc-dan-dat-tieu-chuan-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/trung-quoc-dan-dat-tieu-chuan-ai/8a9f6d1e7c/trung-quoc-dan-dat-tieu-chuan-ai/03-trung-quoc-dan-dat-tieu-chuan-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/trung-quoc-dan-dat-tieu-chuan-ai/8a9f6d1e7c/trung-quoc-dan-dat-tieu-chuan-ai/04-trung-quoc-dan-dat-tieu-chuan-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/trung-quoc-dan-dat-tieu-chuan-ai/8a9f6d1e7c/trung-quoc-dan-dat-tieu-chuan-ai/05-trung-quoc-dan-dat-tieu-chuan-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/trung-quoc-dan-dat-tieu-chuan-ai/8a9f6d1e7c/trung-quoc-dan-dat-tieu-chuan-ai/06-trung-quoc-dan-dat-tieu-chuan-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/trung-quoc-dan-dat-tieu-chuan-ai/8a9f6d1e7c/trung-quoc-dan-dat-tieu-chuan-ai/07-trung-quoc-dan-dat-tieu-chuan-ai.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/du-an-va-bai-hoc/phan-tich-chien-luoc-marketing-cua-mixue/</loc>
