@@ -34,7 +34,9 @@ const WRITABLE = [
 ];
 const sha = buf => crypto.createHash('sha256').update(buf).digest('hex');
 /** Bỏ nội dung các vùng KB:* lồng bên trong trước khi băm (bài mới làm đổi chúng, không phải sửa tay). Giống shared/src/site-cms/region.ts. */
-const normalize = s => s.replace(/(<!-- KB:([A-Z]+) -->)[\s\S]*?(<!-- \/KB:\2 -->)/g, '$1$3');
+const normalize = s => lf(s).replace(/(<!-- KB:([A-Z]+) -->)[\s\S]*?(<!-- \/KB:\2 -->)/g, '$1$3');
+/** Xuống dòng LF (checkout trên Windows có thể là CRLF; mã băm CMS tính trên LF). */
+function lf(s) { return s.replace(/\r\n/g, '\n'); }
 
 function findRegion(text, name) {
   const forms = [
@@ -134,7 +136,7 @@ function main(argv) {
 
   for (const e of edits) {
     if (!e || typeof e.file !== 'string' || e.file.includes('..') || !WRITABLE.some(re => re.test(e.file))) { errors.push(`đường dẫn không được phép: ${e && e.file}`); continue; }
-    if (/^assets\//.test(e.file) && e.op !== 'blob') { errors.push(`${e.file}: tệp trong assets/ chỉ được thay bằng tệp nhị phân đã kiểm mã băm`); continue; }
+    if (/^assets\//.test(e.file) !== (e.op === 'blob')) { errors.push(`${e.file}: tệp trong assets/ chỉ được thay bằng tệp nhị phân đã kiểm mã băm, và tệp nhị phân chỉ được ghi dưới assets/`); continue; }
     try {
       if (e.op === 'region') {
         const text = read(e.file);
@@ -142,15 +144,21 @@ function main(argv) {
         const r = findRegion(text, e.name);
         if (!r) { errors.push(`${e.file}: chưa có dấu vùng SITE:${e.name} (chạy node tools/kb/site-cms-install.cjs)`); continue; }
         const old = text.slice(r.start, r.end);
-        if (sha(normalize(old)) !== e.base_sha256) { errors.push(`${e.file} › vùng ${e.name} đã được sửa tay sau lần CMS đọc: đồng bộ lại từ website trong SEO-Agent rồi đăng lại.`); continue; }
+        const oldHash = sha(normalize(old));
+        // chấp nhận: đúng bản CMS đã đọc; đúng bản mà một lượt trước của CMS đã ghi rồi mới lỗi (commit xong, triển khai hỏng);
+        // hoặc đã đúng bản mới (chạy lại cùng gói)
+        const applied = normalize(old) === normalize(keepNestedKb(old, String(e.content)));
+        if (oldHash !== e.base_sha256 && !(e.alt_base_sha256 || []).includes(oldHash) && !applied) { errors.push(`${e.file} › vùng ${e.name} đã được sửa tay sau lần CMS đọc: đồng bộ lại từ website trong SEO-Agent rồi đăng lại.`); continue; }
         const next = keepNestedKb(old, String(e.content));
         const why = guardEdit(e, old, next);
         if (why) { errors.push(why); continue; }
         writes.set(e.file, text.slice(0, r.start) + next + text.slice(r.end));
       } else if (e.op === 'file') {
         const text = read(e.file);
-        if (text !== null && e.base_sha256 !== null && sha(text) !== e.base_sha256 && text !== e.content) { errors.push(`${e.file} đã được sửa tay sau lần CMS đọc: đồng bộ lại từ website rồi đăng lại.`); continue; }
-        if (text !== null && e.base_sha256 === null && text !== e.content) { errors.push(`${e.file} đã tồn tại, CMS không ghi đè tệp chưa từng quản lý.`); continue; }
+        const known = h => h === e.base_sha256 || (e.alt_base_sha256 || []).includes(h);
+        const same = text !== null && lf(text) === lf(String(e.content));
+        if (text !== null && e.base_sha256 !== null && !known(sha(lf(text))) && !same) { errors.push(`${e.file} đã được sửa tay sau lần CMS đọc: đồng bộ lại từ website rồi đăng lại.`); continue; }
+        if (text !== null && e.base_sha256 === null && !known(sha(lf(text))) && !same) { errors.push(`${e.file} đã tồn tại, CMS không ghi đè tệp chưa từng quản lý.`); continue; }
         const why = guardEdit(e, text, String(e.content));
         if (why) { errors.push(why); continue; }
         writes.set(e.file, String(e.content));

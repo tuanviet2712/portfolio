@@ -52,10 +52,13 @@ function main(argv) {
   const check = argv.includes('--check');
   for (const s of steps) {
     const f = path.join(KB, s.file);
-    const t = fs.readFileSync(f, 'utf8');
+    const raw = fs.readFileSync(f, 'utf8');
+    // checkout Windows (core.autocrlf=true) là CRLF: so khớp và sửa trên LF, ghi lại đúng kiểu xuống dòng của tệp
+    const crlf = raw.includes('\r\n');
+    const t = raw.replace(/\r\n/g, '\n');
     if (s.done(t)) { console.log(`  = ${s.file}: đã cài`); continue; }
     const out = s.apply(t);
-    if (!check) fs.writeFileSync(f, out);
+    if (!check) fs.writeFileSync(f, crlf ? out.replace(/\n/g, '\r\n') : out);
     console.log(`  ${check ? '?' : '✓'} ${s.file}`);
   }
   fs.mkdirSync(path.join(KB, 'site-data'), { recursive: true });

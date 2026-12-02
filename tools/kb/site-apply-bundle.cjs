@@ -32,12 +32,15 @@ async function main(argv) {
   const files = Array.isArray(b.data_files) ? b.data_files : [];
   const edits = Array.isArray(b.edits) ? b.edits : [];
   for (const f of files) if (!DATA_FILE.test(String(f.path)) || typeof f.content !== 'string') { console.error('tệp dữ liệu không hợp lệ: ' + f.path); return 2; }
-  for (const e of edits) if (!ok(e.file) || !['region', 'file', 'blob'].includes(e.op) || (/^assets\//.test(e.file) && e.op !== 'blob')) { console.error('thay đổi không hợp lệ: ' + e.op + ' ' + e.file); return 2; }
+  for (const e of edits) if (!ok(e.file) || !['region', 'file', 'blob'].includes(e.op) || (/^assets\//.test(e.file) !== (e.op === 'blob'))) { console.error('thay đổi không hợp lệ: ' + e.op + ' ' + e.file); return 2; }
   // ảnh: chỉ ghi đè khi tệp trên website đúng là bản CMS đã đọc (base_sha256); ai đó sửa tay thì dừng, không ghi gì
   for (const e of edits.filter(x => x.op === 'blob' && x.base_sha256 !== undefined)) {
     const f = path.join(ROOT, e.file);
-    const cur = fs.existsSync(f) ? sha(fs.readFileSync(f)) : null;
+    const raw = fs.existsSync(f) ? fs.readFileSync(f) : null;
+    // SVG là tệp chữ: checkout Windows có thể đổi xuống dòng thành CRLF
+    const cur = raw === null ? null : sha(/\.svg$/i.test(e.file) ? Buffer.from(raw.toString('utf8').replace(/\r\n/g, '\n'), 'utf8') : raw);
     if (cur === e.sha256) continue; // đã đúng bản mới (chạy lại)
+    if ((e.alt_base_sha256 || []).includes(cur)) continue; // bản một lượt trước của CMS đã ghi rồi mới lỗi
     if (e.base_sha256 === null && cur !== null) { console.error(`${e.file} đã có trên website, CMS không ghi đè tệp chưa từng quản lý.`); return 2; }
     if (e.base_sha256 !== null && cur !== e.base_sha256) { console.error(`${e.file} trên website đã đổi sau lần CMS đọc (có thể sửa tay): đồng bộ lại từ website rồi thay lại.`); return 2; }
   }
