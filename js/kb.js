@@ -667,6 +667,7 @@
       // rộng; đoạn văn cột rộng vẫn do trình duyệt ngắt như cũ.
       const phone = mq.matches;
       if (phone) unbind(scope); else { rebind(); unbindBlocks(); }
+      if (scope === root) fitCaseTitles();              // mục 9: cỡ tiêu đề ô quyết định bề ngang còn lại cho nhãn
       stackMetrics(scope);
       if (phone) wrapRuns(scope);
       else $$(BLOCKS, root).forEach(b => { if (scope.contains(b) || b.contains(scope)) wrapRuns(b); });
@@ -708,4 +709,48 @@
       if (ff && ff.addEventListener) ff.addEventListener('loadingdone', () => { widths = new Map(); run(); });
     });
   })();
+
+  /* ---------- 9. Tiêu đề ô số liệu (.kb-case__m dt): luôn 1 dòng, cùng một cỡ trong cả bài ----------
+     Yêu cầu 03/12/2026. Cỡ mặc định ở css/kb-article.css (máy tính 1.35rem − 2px, điện thoại 1.25rem − 2px). Tiêu đề nào
+     dài hơn bề ngang ô của nó thì MỌI tiêu đề xanh của bài (mọi khối trong bài) cùng co về một cỡ, vừa đủ để tiêu đề
+     dài nhất nằm 1 dòng: trong một bài luôn đồng bộ, chỉ khác cỡ giữa các bài. Không bao giờ nhỏ hơn chữ mô tả trong ô
+     (dd, đọc từ CSS): nhãn dài tới mức đó vẫn không vừa thì mới cho xuống dòng. Đo lại khi đổi khổ màn hình và khi tải
+     xong font; mục 8 gọi trước khi xếp chồng ô trên điện thoại. */
+  function fitCaseTitles() {
+    const dts = $$('.kb-prose .kb-case__m dt');
+    if (!dts.length) return;
+    const dd = $('.kb-prose .kb-case__m dd');
+    const FIT_MIN = (dd && parseFloat(getComputedStyle(dd).fontSize)) || 13;   // sàn = cỡ chữ mô tả (03/12/2026)
+    dts.forEach(dt => { dt.style.fontSize = ''; });
+    const base = parseFloat(getComputedStyle(dts[0]).fontSize) || 19.6;
+    const range = document.createRange();
+    let size = base;
+    dts.forEach(dt => {
+      const cell = dt.parentElement, cs = getComputedStyle(cell);
+      const avail = cell.clientWidth - (parseFloat(cs.paddingLeft) || 0) - (parseFloat(cs.paddingRight) || 0);
+      if (avail < 20) return;                                   // ô đang ẩn
+      dt.style.whiteSpace = 'nowrap';
+      range.selectNodeContents(dt);
+      const need = range.getBoundingClientRect().width;
+      dt.style.whiteSpace = '';
+      if (need > avail) size = Math.min(size, base * avail / need);
+    });
+    if (size >= base) return;
+    size = Math.max(FIT_MIN, Math.floor(size * 0.98 * 10) / 10);
+    const apply = s => dts.forEach(dt => { dt.style.fontSize = s + 'px'; });
+    apply(size);
+    // sai số làm tròn của trình duyệt: còn tiêu đề nào 2 dòng thì hạ thêm từng chút
+    const wraps = () => dts.some(dt => dt.getBoundingClientRect().height > (parseFloat(getComputedStyle(dt).lineHeight) || size * 1.1) * 1.5);
+    for (let i = 0; i < 12 && size > FIT_MIN && wraps(); i++) { size = Math.max(FIT_MIN, +(size - 0.3).toFixed(1)); apply(size); }
+  }
+  L.kbFitCase = fitCaseTitles;
+  fitCaseTitles();
+  {
+    let w0 = innerWidth, tm;
+    addEventListener('resize', () => {
+      if (Math.abs(innerWidth - w0) < 1) return;
+      w0 = innerWidth; clearTimeout(tm); tm = setTimeout(fitCaseTitles, 150);
+    }, { passive: true });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitCaseTitles);
+  }
 })();

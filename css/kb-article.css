@@ -198,7 +198,8 @@
 .kb-case p { font-size: 14.5px; line-height: 1.85; }
 .kb-case .kb-case__m { margin-top: 16px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 .kb-case__m > div { padding: 14px 16px; border-radius: 12px; background: var(--a-tint); }
-.kb-case__m dt { font-size: 1.35rem; font-weight: 800; letter-spacing: -.03em; line-height: 1.1; color: var(--blue); }
+/* Cỡ mặc định giảm 2px (03/12/2026). Tiêu đề luôn 1 dòng, cùng một cỡ trong cả bài: js/kb.js mục 9 co cả bài khi cần */
+.kb-case__m dt { font-size: calc(1.35rem - 2px); font-weight: 800; letter-spacing: -.03em; line-height: 1.1; color: var(--blue); }
 .kb-case__m dd { margin: 6px 0 0; font-size: 13px; line-height: 1.5; color: var(--a-text); text-align: justify; text-align-last: left; text-wrap: pretty; }
 /* Máy tính / máy tính bảng: các ô luôn lấp đầy bề ngang, không để cột trống hay ô lẻ một mình ở hàng dưới (yêu cầu 30/11/2026).
    Lưới 6 phần, mặc định mỗi ô chiếm 2 phần (3 ô một hàng). 2 ô: mỗi ô nửa bề ngang; 4 ô: xếp 2 × 2; 1 ô: trọn hàng;
@@ -214,6 +215,11 @@
   .kb-stats > div:first-child:nth-last-child(4), .kb-stats > div:first-child:nth-last-child(4) ~ div,
   .kb-stats > div:first-child:nth-last-child(5) ~ div:nth-child(n + 4) { grid-column: span 3; }
   .kb-case__m > div:only-child, .kb-stats > div:only-child { grid-column: 1 / -1; }
+}
+/* Tablet hẹp (761–819px), 3 ô một hàng: ô chỉ còn ~160px chữ. Nới lề trong để nhãn dài tối đa (~25 ký tự, vd. "Người phụ
+   trách marketing") vẫn nằm 1 dòng ở cỡ không nhỏ hơn chữ mô tả (js/kb.js mục 9). Yêu cầu 03/12/2026 */
+@media (min-width: 761px) and (max-width: 819.98px) {
+  .kb-case__m > div { padding-left: 10px; padding-right: 10px; }
 }
 
 /* Bảng */
@@ -538,7 +544,7 @@ html[lang="en"] .kb-authorbox__bio {
   .kb-stats dd { margin: 0; }
   .kb-prose .kb-case { padding: 18px 18px 20px; }
   .kb-case__m > div { display: flex; align-items: baseline; gap: 12px; padding: 12px 14px; }
-  .kb-case__m dt { flex: none; min-width: 88px; font-size: 1.25rem; }
+  .kb-case__m dt { flex: none; min-width: 88px; font-size: calc(1.25rem - 2px); }
   .kb-case__m dd { margin: 0; }
   /* Nhãn cạnh con số phải xuống 2 dòng (cột chữ còn ~110–170px, căn đều giãn chữ rất xa): js/kb.js mục 8 chuyển cả khối sang số ở trên, nhãn ở dưới */
   .kb-case__m.kj-stack > div { display: block; }
