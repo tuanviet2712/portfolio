@@ -2,9 +2,233 @@
 
 > Toàn văn các bài viết của Lê Tuấn Việt, Marketing Leader tại TAKI Group. Mỗi bài ghi rõ địa chỉ gốc; khi trích dẫn, hãy dẫn về địa chỉ đó. Hồ sơ tác giả: https://letuanviet.com/llms.txt
 
-Tệp này chứa 91 bài mới nhất. Bài cũ hơn nằm ở các phần lưu trữ (đánh số từ bài cũ nhất):
+Tệp này chứa 92 bài mới nhất. Bài cũ hơn nằm ở các phần lưu trữ (đánh số từ bài cũ nhất):
 
 - [Phần 1: 29/09/2026 đến 01/11/2026, 32 bài](https://letuanviet.com/goc-kien-thuc/llms-full/phan-1.txt)
+
+---
+
+## ChatGPT gộp hạn mức với Codex: ai bị ảnh hưởng và nên làm gì?
+
+- URL: https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/chatgpt-gop-han-muc-chat-work/
+- Chủ đề: Tin tức và Góc nhìn
+- Tác giả: Lê Tuấn Việt
+- Xuất bản: 2026-12-02; cập nhật: 2026-12-02
+- Tóm tắt: Từ tháng 12, ChatGPT gộp hạn mức cho gói Plus, Pro, Business: Instant không bị trừ, nhóm dùng nhiều có thể chạm giới hạn sớm hơn. Kèm cách xem hạn mức.
+
+OpenAI cho biết từ tháng 12, ChatGPT gộp hạn mức với Codex, công cụ viết mã của hãng; theo đó, các gói Plus, Pro và Business sẽ dùng chung một hạn mức cho cả hai. Với người dùng bình thường, điều cần phân biệt là việc gộp giao diện không có nghĩa mọi cuộc trò chuyện đều trừ vào hạn mức đó, vì chế độ trả lời nhanh Instant được nêu là không bị tính. Khi OpenAI chưa nêu ngày áp dụng, dung lượng từng gói hay phạm vi tại Việt Nam, câu hỏi hữu ích không phải là quyền lợi có bị cắt hay không, mà là tác vụ nào của bạn tiêu hao phần còn lại nhiều nhất. Tôi là Lê Tuấn Việt, Marketing Leader tại TAKI Group. Trong bài viết này, tôi tách điều OpenAI đã xác nhận khỏi điều còn bỏ ngỏ, chỉ ra nhóm có thể chạm giới hạn sớm hơn và những việc nên kiểm tra trước khi thay đổi xuất hiện trên tài khoản của bạn.
+
+### Tóm tắt nhanh
+
+- Từ tháng 12, theo OpenAI, hạn mức của ChatGPT và Codex được tính chung theo token trên các gói Plus, Pro và Business, còn ngày áp dụng cụ thể chưa được công bố.
+- Gộp giao diện Chat và Work khác với gộp hạn mức: Instant không tính vào hạn mức dùng chung, còn Chat, Work và Codex cùng trừ vào phần còn lại.
+- Một phần nhỏ nhóm dùng nhiều nhất có thể chạm giới hạn sớm hơn, còn OpenAI dự kiến phần lớn người dùng không phải chờ đặt lại thường xuyên hơn; cả hai đều là phát biểu của chính hãng.
+- Dung lượng từng gói, ngày áp dụng và phạm vi tại Việt Nam chưa được công bố, nên chưa có căn cứ để nói gói Plus bị giảm quyền lợi.
+- Việc nên làm ngay là mở Settings, Usage để ghi lại phần còn lại và giờ đặt lại; chưa cần mua credit hay đổi gói khi chưa thấy thay đổi nào.
+
+### ChatGPT gộp hạn mức có gì mới?
+
+ChatGPT gộp hạn mức là việc OpenAI cho các gói Plus, Pro và Business dùng chung một hạn mức giữa ChatGPT và Codex (công cụ viết mã của hãng), đo bằng token, tức đơn vị thông tin mô hình xử lý và tạo ra. Theo trang hướng dẫn của OpenAI, thay đổi bắt đầu từ tháng 12.
+
+Hạn mức dùng chung là phần sử dụng tối đa mà tài khoản được dùng trong một chu kỳ, tính gộp cho Chat, Work và Codex, trước khi phải chờ hệ thống đặt lại. Hai mốc thời gian của sự kiện gồm:
+
+- Thời điểm sự kiện: 25/11/2026, ngày OpenAI công bố việc gộp hạn mức ChatGPT và Codex, theo TechCrunch và The Verge.
+
+- Ngày đăng nguồn: 25/11/2026, ngày hai trang báo này đăng tin; nội dung gốc nằm ở trang hướng dẫn về hạn mức dùng chung của OpenAI.
+
+Theo Decrypt (đăng 25/11/2026), một quản lý sản phẩm của OpenAI đã đăng ngày 24/11/2026 rằng trải nghiệm Chat và Work hợp nhất bắt đầu mở cho một nhóm nhỏ người dùng Pro. CafeF đưa lại tin này bằng tiếng Việt ngày 29/11/2026, dẫn nguồn TechCrunch.
+
+[Hình: Ba mốc quanh thay đổi hạn mức, từ 24/11 đến 27/11/2026]
+
+#### ChatGPT Work là gì trong thay đổi này?
+
+ChatGPT Work là chế độ làm việc nhiều bước, dùng để nghiên cứu một chủ đề, phân tích thông tin hoặc tạo tài liệu, bảng tính, bản trình bày, theo hướng dẫn của OpenAI. Codex là nơi riêng để viết và sửa mã, còn Work theo cùng cấu trúc hạn mức với Codex. Gộp Chat với Work là đổi cách bố trí sản phẩm; dùng chung hạn mức mới là đổi quyền sử dụng.
+
+#### Hạn mức ChatGPT và Codex gộp ra sao?
+
+OpenAI nêu mức sử dụng sẽ đo bằng token, nên yêu cầu dài hoặc nhiều bước thường tốn hơn câu hỏi ngắn. TechCrunch cho biết Chat và Work dùng chung một hạn mức. Theo trang OpenAI, chat Instant, kiểu trò chuyện nhanh, không tính vào hạn mức dùng chung. Hãng cũng nói một nhóm nhỏ có thể thấy thay đổi trước tháng 12, nên chưa phải ai cũng thấy cùng lúc.
+
+[Hình: Ba công cụ cùng trừ vào một đồng hồ, Instant đứng ngoài]
+
+### Vì sao ChatGPT gộp hạn mức đáng quan tâm?
+
+ChatGPT gộp hạn mức đáng quan tâm vì quyền sử dụng không còn tách riêng theo từng công cụ: Chat, Work và Codex có thể cùng trừ vào một phần còn lại. Với người dùng ChatGPT cho cả trò chuyện lẫn việc dài, cách phân bổ tác vụ bắt đầu quyết định thời điểm bạn phải chờ.
+
+#### Gộp giao diện khác gộp hạn mức
+
+Bảng sau đối chiếu hai thay đổi dễ bị nhầm thành một theo bốn tiêu chí: bản chất, phạm vi, tác động tới bạn và vai trò của Instant.
+
+Bảng phân biệt gộp giao diện với gộp hạn mức theo bốn tiêu chí
+
+| Tiêu chí | Gộp giao diện | Gộp hạn mức |
+
+| Bản chất thay đổi | Chat và Work gộp vào cùng một trải nghiệm ChatGPT hợp nhất | ChatGPT và Codex dùng chung một hạn mức tính theo token |
+
+| Phạm vi OpenAI nêu | Mở dần cho một nhóm nhỏ người dùng, trong đó có người dùng Pro | Gói Plus, Pro và Business, bắt đầu từ tháng 12 theo trang hướng dẫn |
+
+| Tác động tới bạn | Thay đổi cách bố trí và thao tác, chưa kèm con số dung lượng nào | Quyết định bạn dùng được bao nhiêu trước khi phải chờ đặt lại |
+
+| Vai trò của Instant | TechCrunch ghi nhận Instant vẫn nằm ngoài hạn mức dùng chung | Trang OpenAI nêu chat Instant không trừ vào hạn mức dùng chung |
+
+Giới hạn khi đọc bảng: các ô dựa trên hướng dẫn của OpenAI và tường thuật của TechCrunch, chưa có đo lường độc lập về mức tiêu hao thực tế.
+
+Ví dụ: cách hiểu sai là mọi cuộc trò chuyện đều trừ cùng một hạn mức. Cách hiểu đúng phải bám loại mô hình, tác vụ và gói tài khoản mà OpenAI đã nêu, trong đó Instant nằm ngoài hạn mức dùng chung.
+
+[Hình: Giao diện đổi cách bố trí, hạn mức đổi quyền sử dụng]
+
+#### Điều OpenAI chưa công bố
+
+Bốn điều vẫn chưa có thông tin chính thức: ngày áp dụng cụ thể trong tháng 12, dung lượng token của từng gói, việc các mốc đặt lại hạn mức có giữ nguyên hay không và việc tài khoản tại Việt Nam được bật đồng loạt hay theo đợt.
+
+Phản hồi của tài khoản hỗ trợ OpenAI trên diễn đàn cộng đồng ngày 22/11/2026, không phải thông báo chính thức, cũng nói chưa có chi tiết xác nhận về việc hạn mức tuần mới có tăng hay không. Decrypt ghi nhận hãng chưa nêu dung lượng hạn mức dùng chung.
+
+[Hình: Bốn điều OpenAI chưa công bố]
+
+### Ai chịu tác động từ hạn mức mới?
+
+Người chịu tác động trực tiếp nhất là người dùng gói Plus, Pro và Business thường xuyên giao việc dài cho ChatGPT hoặc Codex, vì tác vụ dài và phức tạp thường tiêu hao nhiều hơn. Người chỉ trò chuyện bằng Instant gần như chưa phải đổi thói quen, còn người dùng gói miễn phí chưa có thông tin trong thông báo.
+
+Bảng sau gom người dùng thành bốn nhóm, kèm tác động có thể gặp và việc nên kiểm tra:
+
+Bốn nhóm người dùng, tác động có thể gặp và việc cần kiểm tra
+
+| Nhóm người dùng | Tác động có thể gặp | Việc cần kiểm tra |
+
+| Chỉ dùng Instant | Theo thông báo, trò chuyện Instant không bị trừ vào hạn mức chung | Cứ dùng như trước, mở Usage một lần để biết phần còn lại |
+
+| Plus, Pro dùng vừa phải | OpenAI dự kiến phần lớn người dùng không phải chờ đặt lại thường xuyên hơn hiện nay | Ghi lại phần còn lại trong Usage trước và sau khi thay đổi xuất hiện |
+
+| Plus, Pro dùng cường độ cao | OpenAI nói nhóm dùng nhiều nhất có thể chạm giới hạn sớm hơn | Tách tác vụ nhẹ sang Instant, kiểm tra Usage trước khi giao việc dài |
+
+| Doanh nghiệp dùng Business | Business nằm trong phạm vi gộp, chưa nêu cách chia phần | Hỏi người quản trị về quyền xem Usage và quy định dùng chung |
+
+Giới hạn khi đọc bảng: OpenAI không công bố tỷ lệ người bị ảnh hưởng hay mức giảm của từng gói, nên cột giữa chỉ phản ánh phát biểu của hãng, còn cột phải là gợi ý của tôi.
+
+[Hình: Nhóm giao việc dài cho AI cần kiểm tra sớm nhất]
+
+#### Người dùng Plus và Pro cường độ cao
+
+TechCrunch dẫn người phát ngôn OpenAI cho biết một phần nhỏ nhóm dùng nhiều nhất có thể chạm giới hạn sớm hơn, còn OpenAI dự kiến phần lớn người dùng không phải chờ đặt lại thường xuyên hơn hiện nay. Cả hai đều là phát biểu của hãng, chưa có đo lường độc lập.
+
+Vì vậy, chưa thể nói gói Plus có bị giảm hạn mức hay không: nguồn chỉ nói về nhóm dùng nhiều và chưa nêu dung lượng từng gói.
+
+#### Người dùng Business và nhóm dùng Instant
+
+Gói Business nằm trong phạm vi gộp, nhưng thông báo chưa giải thích cách chia phần cho từng thành viên, nên người quản trị cần tự xem mục Usage. Nhóm chủ yếu dùng Instant chưa phải làm gì thêm. Người làm Marketing soạn nội dung hoặc báo cáo bằng ChatGPT có thể đọc thêm về AI Marketing có kiểm duyệt.
+
+Ví dụ: một doanh nghiệp nhỏ dùng gói Business nên ghi lại hạn mức trong Settings, Usage trước và sau khi thay đổi xuất hiện. Trong ví dụ này, không nên suy ra mức tiêu hao hay chi phí khi OpenAI chưa công bố dữ liệu.
+
+### Góc nhìn của Việt về hạn mức chung
+
+Điểm cần quản lý khi ChatGPT gộp hạn mức là danh mục tác vụ cùng tiêu hao một nguồn lực hữu hạn, không phải số cuộc trò chuyện. Hai tác vụ cùng nằm trong ChatGPT, như một câu hỏi ngắn và một việc nhiều bước, có thể tiêu hao rất khác nhau, nên cần nhìn tác vụ nào chiếm phần còn lại nhiều nhất.
+
+Dữ kiện: OpenAI nêu các gói Plus, Pro và Business sẽ dùng chung hạn mức ChatGPT và Codex từ tháng 12, đo bằng token, còn Instant không bị trừ. Hãng chưa công bố ngày áp dụng cụ thể, dung lượng từng gói hay phạm vi tại Việt Nam.
+
+Suy luận: Khi nhiều tác vụ cùng trừ vào hạn mức dùng chung, thói quen giao mọi việc cho công cụ nặng nhất sẽ tốn hơn thói quen chia việc. Tôi cho rằng nhóm cảm nhận thay đổi sớm nhất là người vừa trò chuyện, vừa giao việc dài, vì mức tiêu hao còn phụ thuộc ngữ cảnh và độ phức tạp, như trang hướng dẫn về Codex mô tả.
+
+Dự đoán: Nếu OpenAI chưa công bố dung lượng rõ ràng trước khi mở rộng, tôi dự đoán người dùng cường độ cao sẽ dựa nhiều hơn vào mục Usage để tự lập kế hoạch dùng. Mốc để kiểm lại là thông báo chính thức tiếp theo trong tháng 12 và thời điểm tài khoản tại Việt Nam thấy hạn mức dùng chung.
+
+[Hình: Ba lớp nhận định với ba mức chắc chắn khác nhau]
+
+### Người dùng ChatGPT nên làm gì tiếp theo?
+
+Người dùng nên mở mục Usage để ghi lại phần còn lại và giờ đặt lại, rồi chia việc theo độ nặng. Chưa cần mua credit (khoản trả phí để dùng thêm) hay đổi gói khi tài khoản chưa có thay đổi, vì OpenAI chưa công bố dung lượng mới.
+
+#### Cách kiểm tra hạn mức ChatGPT
+
+Để kiểm tra hạn mức ChatGPT, bạn làm ba bước theo hướng dẫn giao diện của OpenAI:
+
+- Mở Settings, Usage: đây là nơi hiện hạn mức còn lại và thời gian đặt lại; tùy tài khoản và đợt triển khai, giao diện có thể khác. Hãy chụp ảnh hoặc ghi một dòng để lưu lại.
+
+- Ghi lại trước và sau: lưu phần còn lại hôm nay và lúc thay đổi xuất hiện, để có mốc so sánh của chính bạn.
+
+- Đọc lựa chọn khi gần chạm giới hạn: tài khoản có thể hiện cách chờ đặt lại hoặc dùng thêm credit, tùy gói và khu vực.
+
+#### Chọn tác vụ và mô hình trước khi dùng
+
+Chia việc theo độ nặng: câu hỏi nhanh đưa cho Instant, nơi không bị trừ hạn mức chung; việc dài, nhiều bước hoặc viết mã giao cho Work hay Codex sau khi xem phần còn lại. Cách chia này là gợi ý của tôi, không phải khuyến nghị chính thức của OpenAI.
+
+[Hình: Chia việc theo độ nặng để giữ phần còn lại]
+
+Credit chỉ là lựa chọn bổ sung. Theo OpenAI, giá, phương thức thanh toán và khả năng mua khác nhau theo tài khoản, khu vực và gói; credit còn số dư có thể bị trừ tự động khi bạn tiếp tục tác vụ đủ điều kiện.
+
+Nếu cần tham khảo thêm, bài về mua hàng qua Meta Muse nói về cách tự đặt trần chi tiêu, còn bài Google AI Studio tích hợp Cloud Credits cho thấy cách một hãng khác tính credit.
+
+#### Tín hiệu cần theo dõi trong tháng 12
+
+Bốn tín hiệu đáng theo dõi gồm:
+
+- Thông báo chính thức về ngày áp dụng, vì OpenAI mới nói từ tháng 12 mà chưa nêu ngày cụ thể.
+
+- Con số dung lượng token của từng gói, hiện chưa được công bố.
+
+- Thay đổi về giờ đặt lại hạn mức trong mục Usage của chính tài khoản bạn.
+
+- Thông tin về phạm vi tại Việt Nam; câu hỏi tính năng AI đã tới nước mình chưa cũng được bàn ở bài Gemini tạo ảnh GIF và bài Gemini Computer Use trên Mac.
+
+### Câu hỏi thường gặp về hạn mức ChatGPT
+
+#### ChatGPT gộp hạn mức khi nào?
+
+Từ tháng 12/2026, theo OpenAI, nhưng hãng chưa nêu ngày cụ thể. Một nhóm nhỏ người dùng có thể thấy thay đổi sớm hơn để hãng thu phản hồi. Vì vậy, hãy xem mục Settings, Usage của chính tài khoản thay vì chờ một mốc chung cho tất cả.
+
+#### ChatGPT Plus có bị giảm hạn mức không?
+
+Chưa có căn cứ để khẳng định như vậy. OpenAI chỉ nói một phần nhỏ nhóm dùng nhiều nhất có thể chạm giới hạn sớm hơn và chưa công bố dung lượng từng gói. Nếu bạn chủ yếu hỏi đáp ngắn, hãy theo dõi mục Usage trước khi đổi thói quen.
+
+#### ChatGPT Instant có tính hạn mức không?
+
+Không, theo OpenAI, chat Instant không trừ vào hạn mức dùng chung. TechCrunch cũng ghi nhận các cuộc trò chuyện Instant vẫn nằm ngoài hạn mức này. Phần Work, Codex và các tác vụ khác tiêu hao bao nhiêu còn phụ thuộc mô hình và độ phức tạp.
+
+#### Gói miễn phí có bị gộp hạn mức không?
+
+Chưa có thông tin, vì thông báo chỉ nêu các gói Plus, Pro và Business. Không nên suy ra gói miễn phí cũng bị gộp hay được miễn hoàn toàn. Cách chắc chắn là đọc thông báo và mục Usage hiện trên tài khoản của chính bạn.
+
+#### Chạm giới hạn có phải trả thêm tiền không?
+
+Không nhất thiết, vì credit chỉ là lựa chọn để tiếp tục dùng một số tính năng sau khi hết phần có sẵn trong gói. Theo OpenAI, giá và khả năng mua khác nhau theo tài khoản, khu vực và gói. Credit còn số dư có thể bị trừ tự động khi bạn tiếp tục tác vụ đủ điều kiện, nên hãy kiểm tra số dư trước.
+
+#### Khi nào chưa cần đổi cách dùng ChatGPT?
+
+Bạn chưa cần đổi cách dùng khi tài khoản chưa có hạn mức dùng chung hoặc chủ yếu dùng Instant cho câu hỏi ngắn. OpenAI dự kiến phần lớn người dùng không phải chờ đặt lại thường xuyên hơn hiện nay, nhưng đó là dự kiến của hãng, chưa có đo lường độc lập. Chỉ nên đổi thói quen khi mục Usage cho thấy bạn thường chạm giới hạn.
+
+### Kết luận
+
+Gộp giao diện không phải là gộp quyền sử dụng; điều quyết định là những tác vụ nào cùng trừ vào một phần còn lại. Việc nhỏ nên làm ngay trong tuần này là mở Settings, Usage và ghi lại phần còn lại cùng giờ đặt lại, vì khi thay đổi xuất hiện bạn mới có mốc để so sánh.
+
+Chỉ khi cả đội cùng dùng AI cho công việc hằng ngày, bài toán mới vượt ra ngoài việc chỉnh thói quen từng người và cần một cách đo mức dùng, phân quyền và chi phí đồng bộ. Đội của bạn đã biết tác vụ nào tiêu hao nhiều nhất chưa? Các bài cùng loại nằm trong chuyên mục Tin tức và Góc nhìn.
+
+### Câu hỏi thường gặp
+
+**ChatGPT gộp hạn mức khi nào?**
+Từ tháng 12/2026, theo OpenAI, nhưng hãng chưa nêu ngày cụ thể. Một nhóm nhỏ người dùng có thể thấy thay đổi sớm hơn để hãng thu phản hồi. Vì vậy, hãy xem mục Settings, Usage của chính tài khoản thay vì chờ một mốc chung cho tất cả.
+
+**ChatGPT Plus có bị giảm hạn mức không?**
+Chưa có căn cứ để khẳng định như vậy. OpenAI chỉ nói một phần nhỏ nhóm dùng nhiều nhất có thể chạm giới hạn sớm hơn và chưa công bố dung lượng từng gói. Nếu bạn chủ yếu hỏi đáp ngắn, hãy theo dõi mục Usage trước khi đổi thói quen.
+
+**ChatGPT Instant có tính hạn mức không?**
+Không, theo OpenAI, chat Instant không trừ vào hạn mức dùng chung. TechCrunch cũng ghi nhận các cuộc trò chuyện Instant vẫn nằm ngoài hạn mức này. Phần Work, Codex và các tác vụ khác tiêu hao bao nhiêu còn phụ thuộc mô hình và độ phức tạp.
+
+**Gói miễn phí có bị gộp hạn mức không?**
+Chưa có thông tin, vì thông báo chỉ nêu các gói Plus, Pro và Business. Không nên suy ra gói miễn phí cũng bị gộp hay được miễn hoàn toàn. Cách chắc chắn là đọc thông báo và mục Usage hiện trên tài khoản của chính bạn.
+
+**Chạm giới hạn có phải trả thêm tiền không?**
+Không nhất thiết, vì credit chỉ là lựa chọn để tiếp tục dùng một số tính năng sau khi hết phần có sẵn trong gói. Theo OpenAI, giá và khả năng mua khác nhau theo tài khoản, khu vực và gói. Credit còn số dư có thể bị trừ tự động khi bạn tiếp tục tác vụ đủ điều kiện, nên hãy kiểm tra số dư trước.
+
+**Khi nào chưa cần đổi cách dùng ChatGPT?**
+Bạn chưa cần đổi cách dùng khi tài khoản chưa có hạn mức dùng chung hoặc chủ yếu dùng Instant cho câu hỏi ngắn. OpenAI dự kiến phần lớn người dùng không phải chờ đặt lại thường xuyên hơn hiện nay, nhưng đó là dự kiến của hãng, chưa có đo lường độc lập. Chỉ nên đổi thói quen khi mục Usage cho thấy bạn thường chạm giới hạn.
+
+### Nguồn tham khảo
+
+- OpenAI Help Center. Understanding ChatGPT and Codex usage limits. Thông tin về hạn mức dùng chung từ tháng 12, đo bằng token, Instant không bị trừ và nơi xem Usage. https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits
+- OpenAI Help Center. ChatGPT Work and Codex. Mô tả chức năng của Work và Codex và việc Work dùng cùng cấu trúc hạn mức với Codex. https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex
+- OpenAI Help Center. Using Codex with your ChatGPT plan. Các yếu tố làm mức tiêu hao thay đổi và cách kiểm tra khi gần chạm giới hạn. https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan
+- OpenAI Help Center. Using Credits for Flexible Usage in ChatGPT. Cách credit hoạt động, khác biệt theo tài khoản và khả năng trừ tự động. https://help.openai.com/en/articles/12642688-using-credits-for-flexible-usage-in-chatgpt-personal-plans
+- OpenAI Developer Community. Will the December unified weekly token quota be the same as the current weekly agentic allowance? Phản hồi của tài khoản hỗ trợ OpenAI ngày 22/11/2026 về việc chưa có chi tiết xác nhận. https://community.openai.com/t/will-the-december-unified-weekly-token-quota-be-the-same-as-the-current-weekly-agentic-allowance/1419202/2
+- TechCrunch. OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work. Bài ngày 25/11/2026 về hạn mức dùng chung, Instant và nhóm dùng nhiều. https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/
+- The Verge. OpenAI is combining ChatGPT and Codex usage limits. Bài ngày 25/11/2026 đối chiếu việc dùng chung hạn mức trong tháng 12. https://www.theverge.com/ai-artificial-intelligence/1042187/openai-is-combining-chatgpt-and-codex-usage-limits
+- Decrypt. OpenAI’s Changes to ChatGPT Could Drastically Cut Usage Limits for Paying Subscribers. Bài ngày 25/11/2026 ghi nhận đợt mở ban đầu cho nhóm nhỏ người dùng Pro và việc chưa công bố dung lượng. https://decrypt.co/383963/openai-changes-chatgpt-drastically-cut-usage-limits
+- CafeF. Gộp chung hạn mức cá nhân và công việc, OpenAI thừa nhận người dùng ChatGPT cường độ cao sẽ sớm chạm trần. Bản tiếng Việt ngày 29/11/2026, dẫn nguồn TechCrunch. https://cafef.vn/gop-chung-han-muc-ca-nhan-va-cong-viec-openai-thua-nhan-nguoi-dung-chatgpt-cuong-do-cao-se-som-cham-tran-188261129095321148.chn
 
 ---
 
@@ -4399,7 +4623,7 @@ Google cho biết một số hành động vẫn cần xác nhận dù đã ch�
 
 ### Ai chịu tác động từ Gemini trên Mac?
 
-Người chịu tác động trực tiếp là người dùng Mac tại Mỹ đáp ứng điều kiện tài khoản, thiết bị và gói thuê bao. Với người dùng và đội Marketing tại Việt Nam, tác động hiện nằm ở việc chuẩn bị tiêu chí thử nghiệm, vì Google chưa nêu lộ trình cho thị trường này.
+Người chịu tác động trực tiếp là người dùng Mac tại Mỹ đáp ứng điều kiện tài khoản, thiết bị và gói thuê bao. Với người dùng và đội Marketing tại Việt Nam, tác động hiện nằm ở việc chuẩn bị tiêu chí thử nghiệm, vì Google chưa nêu lộ trình cho thị trường này. Phạm vi tại Việt Nam của Hạn mức ChatGPT và Codex dùng chung chưa được công bố.
 
 Bảng dưới đây xếp ba nhóm theo điều thay đổi và việc cần cân nhắc của từng nhóm:
 
@@ -7916,7 +8140,7 @@ Phần nền tảng về hiện diện trong câu trả lời AI của Google n�
 
 ### Google Search mở AI sidebar, ai chịu tác động?
 
-Nhóm chịu tác động trước, nếu AI sidebar hiện trên tài khoản người dùng, là đội SEO, content và thương hiệu có hành trình tìm hiểu dài. Thay đổi nằm ở cách người dùng quay lại một chủ đề, không phải ở một yêu cầu tối ưu mới mà Google đã nêu.
+Nhóm chịu tác động trước, nếu AI sidebar hiện trên tài khoản người dùng, là đội SEO, content và thương hiệu có hành trình tìm hiểu dài. Thay đổi nằm ở cách người dùng quay lại một chủ đề, không phải ở một yêu cầu tối ưu mới mà Google đã nêu. Ở một hướng khác, OpenAI gộp hạn mức ChatGPT và Codex, cách tính và ai bị ảnh hưởng được phân tích riêng.
 
 Bảng sau xếp ba nhóm theo điều thay đổi và việc cân nhắc, không xếp theo mức quan trọng.
 
@@ -8684,7 +8908,7 @@ Ba nhóm chịu tác động từ việc Anthropic lên sàn
 | Đội chọn nhà cung cấp AI | Thêm một nguồn thông tin tài chính, nhưng tiêu chí chọn vẫn là tác vụ thật | So chất lượng đầu ra, chi phí cùng khối lượng, quyền dữ liệu, khả năng thay thế |
 | Dùng phụ trợ hoặc chưa dùng | Chưa có lý do đổi kế hoạch chỉ vì giá cổ phiếu biến động trong phiên đầu | Ghi lại mức dùng hiện tại để có mốc so sánh khi điều kiện thay đổi |
 
-Giới hạn khi đọc bảng: đây là cách phân nhóm theo cơ chế phụ thuộc nhà cung cấp, không phải kết quả khảo sát doanh nghiệp, nên mức tác động thật còn tùy cách từng đội tích hợp Claude.
+Giới hạn khi đọc bảng: đây là cách phân nhóm theo cơ chế phụ thuộc nhà cung cấp, không phải kết quả khảo sát doanh nghiệp, nên mức tác động thật còn tùy cách từng đội tích hợp Claude. Việc hạn mức ChatGPT và Codex được gộp lại là một minh chứng rõ nhất cho rủi ro này.
 
 [Hình: Mức cần hành động tăng khi phụ thuộc sâu và dữ liệu khó mang đi]
 
