@@ -4,7 +4,7 @@
    Không thêm số liệu mới ở đây nếu CV chưa có.
    Chuẩn SEO (tài liệu "Đào tạo về SEO và GEO"): title 50–60 ký tự, meta description 150–160 ký tự.
    ========================================================================== */
-module.exports = {
+const SITE_CONFIG = {
   origin: 'https://letuanviet.com',
   // Tên site Google hiển thị trên kết quả tìm kiếm: trùng tên thương hiệu cá nhân, giống WebSite.name ở index.html
   siteName: 'Lê Tuấn Việt',
@@ -233,3 +233,6 @@ module.exports = {
     }
   ]
 };
+
+// Lớp phủ do SEO-Agent CMS quản lý (tools/kb/site-data/site.json, xem tools/kb/site-data.cjs). Chưa có tệp phủ = giữ nguyên cấu hình trên.
+module.exports = require('./site-data.cjs').applySiteOverlay(SITE_CONFIG);

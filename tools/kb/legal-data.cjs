@@ -429,4 +429,5 @@ const LEGAL_PAGES = [
   }
 ];
 
-module.exports = { LEGAL_PAGES };
+// Lớp phủ do SEO-Agent CMS quản lý (tools/kb/site-data/legal.json). Chưa có tệp phủ = giữ nguyên danh sách trên.
+module.exports = { LEGAL_PAGES: require('./site-data.cjs').applyLegalOverlay(LEGAL_PAGES) };

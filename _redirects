@@ -1,6 +1,7 @@
 # Chuyển hướng phía máy chủ (Cloudflare Pages đọc tệp này khi deploy; tools/deploy.ps1 chép vào dist).
 # Quy tắc khớp đúng đường dẫn, không dùng ký tự đại diện.
 
+# BEGIN SITE:REDIRECTS (SEO-Agent CMS quản lý phần giữa hai dòng này, sửa ở Quản trị web → Chuyển hướng)
 # 14/11/2026: chuyên mục "Quản trị Marketing" gộp vào Marketing (tools/kb/site.cjs › retiredPillars).
 # Trang chuyên mục cũ → trang Marketing
 /goc-kien-thuc/quan-tri-marketing /goc-kien-thuc/marketing/ 301
@@ -31,3 +32,4 @@
 /goc-kien-thuc/tin-tuc-goc-nhin/bending-spoons-mua-mailchimp/ /goc-kien-thuc/tin-tuc-goc-nhin/ 301
 /goc-kien-thuc/tin-tuc-goc-nhin/bending-spoons-mua-mailchimp /goc-kien-thuc/tin-tuc-goc-nhin/ 301
 /goc-kien-thuc/tin-tuc-goc-nhin/bending-spoons-mua-mailchimp/index.html /goc-kien-thuc/tin-tuc-goc-nhin/ 301
+# END SITE:REDIRECTS

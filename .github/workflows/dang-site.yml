@@ -1,0 +1,125 @@
+# Dang thay doi website tu SEO-Agent CMS (Quan tri web, quantri.letuanviet.com).
+# Kich hoat: SEO-Agent goi workflow_dispatch khi ban bam Dang (hoac toi gio hen). Khong tu chay khi push.
+# Can: secrets CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, SEO_AGENT_PULL_TOKEN; variable SEO_AGENT_ORIGIN (dung chung voi dang-bai.yml).
+# Chung nhom concurrency "dang-bai" voi dang-bai.yml: khong bao gio chay song song voi luot dang bai (xep hang, khong huy).
+# Tep nay CHI dung ky tu ASCII (an toan cho moi trinh doc).
+name: Dang website SEO-Agent
+run-name: "Dang website ${{ inputs.run_id }} (${{ inputs.mode }})"
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: Ma luot dang website
+        required: true
+        type: string
+      nonce:
+        description: Ma dung mot lan cua luot dang
+        required: true
+        type: string
+      mode:
+        description: preview = nhanh xem-thu, khong commit; production = commit + trien khai that
+        required: true
+        type: choice
+        options: [preview, production]
+        default: preview
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dang-bai
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      SITE_RUN_ID: ${{ inputs.run_id }}
+      NONCE: ${{ inputs.nonce }}
+      MODE: ${{ inputs.mode }}
+      ORIGIN: ${{ vars.SEO_AGENT_ORIGIN }}
+      PULL_TOKEN: ${{ secrets.SEO_AGENT_PULL_TOKEN }}
+      RUN_ID: ${{ github.run_id }}
+    steps:
+      - name: Lay ma nguon
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 (ghim SHA)
+        with:
+          ref: master
+          fetch-depth: 0
+
+      - name: Cai Node
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+
+      - name: Bao dang chay
+        run: |
+          curl -fsS --retry 3 -X POST -H "Authorization: Bearer $PULL_TOKEN" -H "Content-Type: application/json" \
+            "$ORIGIN/api/gh/site-result/$SITE_RUN_ID" \
+            -d "{\"nonce\":\"$NONCE\",\"run_id\":\"$RUN_ID\",\"stage\":\"running\"}" || true
+
+      - name: Tai goi website
+        run: |
+          set -euo pipefail
+          curl -fsS --retry 3 -H "Authorization: Bearer $PULL_TOKEN" \
+            "$ORIGIN/api/gh/site-bundle/$SITE_RUN_ID?nonce=$NONCE" -o "$RUNNER_TEMP/bundle.json"
+
+      - name: Ghi thay doi, dung, commit (production) hoac chi dung (preview)
+        run: |
+          set -euo pipefail
+          git config user.name "seo-agent[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          report() { # stage, extra-json
+            curl -fsS --retry 3 -X POST -H "Authorization: Bearer $PULL_TOKEN" -H "Content-Type: application/json" \
+              "$ORIGIN/api/gh/site-result/$SITE_RUN_ID" \
+              -d "{\"nonce\":\"$NONCE\",\"run_id\":\"$RUN_ID\",\"stage\":\"$1\"$2}" || true
+          }
+          for try in 1 2 3; do
+            git fetch origin master
+            git reset --hard origin/master
+            git clean -fdq -- tools/kb/site-data || true
+            if [ ! -f tools/kb/build-site.cjs ]; then report failed ",\"error\":\"site_cms_not_installed\""; exit 1; fi
+            set +e; node tools/kb/site-apply-bundle.cjs "$RUNNER_TEMP/bundle.json" "$RUNNER_TEMP/edits.json"; code=$?; set -e
+            if [ $code -ne 0 ]; then report failed ",\"error\":\"bundle_invalid\""; exit 1; fi
+            set +e; node tools/kb/build-site.cjs --edits "$RUNNER_TEMP/edits.json" > "$RUNNER_TEMP/site.log" 2>&1; code=$?; set -e
+            cat "$RUNNER_TEMP/site.log"
+            if [ $code -ne 0 ]; then report failed ",\"error\":\"site_edit_conflict\""; exit 1; fi
+            node tools/kb/build-kb.cjs > "$RUNNER_TEMP/build.log" 2>&1 || { tail -n 60 "$RUNNER_TEMP/build.log"; report failed ",\"error\":\"site_build_failed\""; exit 1; }
+            if [ "$MODE" != "production" ]; then echo "preview: khong commit"; break; fi
+            for p in tools/kb/site-data index.html 404.html js/data.js js/data.min.js js/i18n.js js/gtm.js _redirects assets/cv goc-kien-thuc chinh-sach-bao-mat dieu-khoan-su-dung en sitemap.xml llms.txt llms-full.txt; do
+              if [ -e "$p" ]; then git add -A -- "$p"; fi
+            done
+            if git diff --cached --quiet; then report skipped_no_change ""; break; fi
+            git commit -m "Dang website: $SITE_RUN_ID (SEO-Agent CMS)"
+            if git push origin HEAD:master; then report committed ",\"commit_sha\":\"$(git rev-parse HEAD)\""; break; fi
+            echo "push bi tu choi, lam lai lan $try"
+            if [ $try -eq 3 ]; then report failed ",\"error\":\"push_rejected\""; exit 1; fi
+          done
+
+      - name: Trien khai len Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        shell: pwsh
+        run: |
+          if ($env:CLOUDFLARE_API_TOKEN) { $env:CLOUDFLARE_API_TOKEN = ($env:CLOUDFLARE_API_TOKEN -replace "[^\x21-\x7E]", "") }
+          if ($env:CLOUDFLARE_ACCOUNT_ID) { $env:CLOUDFLARE_ACCOUNT_ID = ($env:CLOUDFLARE_ACCOUNT_ID -replace "[^\x21-\x7E]", "") }
+          if ($env:PULL_TOKEN) { $env:PULL_TOKEN = ($env:PULL_TOKEN -replace "[^\x21-\x7E]", "") }
+          $branch = if ($env:MODE -eq "production") { "main" } else { "xem-thu" }
+          & ./tools/deploy.ps1 -Branch $branch -Message "SEO-Agent website $env:SITE_RUN_ID" 2>&1 | Tee-Object -Variable log
+          if ($LASTEXITCODE -ne 0) { throw "deploy that bai" }
+          $cleanLog = ($log -join "`n") -replace "\x1B\[[0-9;]*[A-Za-z]", ""
+          $url = ([regex]::Match($cleanLog, 'https://[a-z0-9-]+\.portfolio-elj\.pages\.dev')).Value
+          if (-not $url -and $branch -eq "xem-thu") { $url = "https://xem-thu.portfolio-elj.pages.dev" }
+          $body = @{ nonce = $env:NONCE; run_id = $env:RUN_ID; stage = "deployed"; deploy_url = $url } | ConvertTo-Json -Compress
+          Invoke-RestMethod -Method Post -Uri "$env:ORIGIN/api/gh/site-result/$env:SITE_RUN_ID" -Headers @{ Authorization = "Bearer $env:PULL_TOKEN" } -ContentType "application/json" -Body $body
+
+      - name: Bao loi
+        if: failure()
+        run: |
+          curl -fsS -X POST -H "Authorization: Bearer $PULL_TOKEN" -H "Content-Type: application/json" \
+            "$ORIGIN/api/gh/site-result/$SITE_RUN_ID" \
+            -d "{\"nonce\":\"$NONCE\",\"run_id\":\"$RUN_ID\",\"stage\":\"failed\",\"error\":\"workflow_failed\"}" || true

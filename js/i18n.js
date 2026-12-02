@@ -361,6 +361,12 @@
     'Ba vòng kính đan xen trên bệ': 'Three interlocking glass rings on a pedestal'
   };
 
+  // Bản dịch do SEO-Agent CMS quản lý (tools/kb/build-site.cjs ghi). Đừng sửa tay trong vùng này; vùng rỗng = như cũ.
+  Object.assign(EN, {
+    /* SITE:I18N */
+    /* /SITE:I18N */
+  });
+
   const VI = Object.create(null);
   Object.keys(EN).forEach(k => {
     if (!VI[EN[k]]) VI[EN[k]] = k;

@@ -24,6 +24,7 @@ const { LEGAL_PAGES } = require('./legal-data.cjs');
 const ORIGIN = SITE.origin;
 const HUB = SITE.hub.path;
 const A = SITE.author;
+const GTM_ID = (SITE.tracking && SITE.tracking.gtm_id) || 'GTM-MD6TDLJN'; // SEO-Agent CMS: Cài đặt → Theo dõi
 const ART_DIR = path.join(__dirname, 'articles');
 const WPM = 230;                                    // tốc độ đọc (từ/phút)
 const FEATURED_MAX = 4;                             // "Bài viết nổi bật" trên trang chủ đề: tối đa 4 bài
@@ -509,7 +510,7 @@ ${json({ '@context': 'https://schema.org', '@graph': ld })}
   </script>
 </head>
 <body class="kb ${bodyClass}"${navActive ? ` data-nav-active="${navActive}"` : ''}>
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MD6TDLJN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=${GTM_ID}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!--email_off--><!-- Cloudflare không mã hóa email trong vùng này: bot không chạy JavaScript (GPTBot, ClaudeBot…) đọc được đúng địa chỉ liên hệ -->
   <a class="skip-link" href="#noi-dung">${isEn ? 'Skip to main content' : 'Bỏ qua phần điều hướng'}</a>
   ${sprite()}
