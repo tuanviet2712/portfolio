@@ -1296,12 +1296,20 @@ ${related.length ? `
    Trang Chính sách bảo mật & Điều khoản sử dụng (VI + EN)
 ---------------------------------------------------------------------------- */
 /* Trang tự tạo (SEO-Agent CMS): chỉ dựng ở đường dẫn còn trống hoặc trang do CMS dựng trước đó (có dấu CUSTOM_MARK), không bao giờ
-   ghi đè một trang khác của website. Trang đã xóa trong CMS: gỡ đúng thư mục trang cũ có dấu, không đụng thư mục nào khác. */
+   ghi đè một trang khác của website. Trang đã xóa trong CMS: gỡ đúng thư mục trang cũ có dấu, không đụng thư mục nào khác.
+   Thư mục đã có thì phải thuộc CMS: chỉ chứa đúng một index.html có dấu. Thư mục có gì khác (tools/, node_modules/, dist/…)
+   thì bỏ qua, vì deploy.ps1 chép nguyên thư mục trang tự tạo lên web. */
+function cmsOwnsDir(rel) {
+  const dir = path.join(ROOT, rel);
+  if (!fs.existsSync(dir)) return true;
+  const items = fs.readdirSync(dir);
+  if (!items.length) return true;
+  return items.length === 1 && items[0] === 'index.html' && fs.readFileSync(path.join(dir, 'index.html'), 'utf8').includes(CUSTOM_MARK);
+}
 function customPagesToBuild() {
   return CUSTOM_PAGES.filter(doc => {
-    const f = path.join(ROOT, doc.path, 'index.html');
-    if (fs.existsSync(f) && !fs.readFileSync(f, 'utf8').includes(CUSTOM_MARK)) {
-      console.warn(`  ! Bỏ qua trang tự tạo /${doc.path}: đường dẫn đã có trang khác của website`);
+    if (!cmsOwnsDir(doc.path)) {
+      console.warn(`  ! Bỏ qua trang tự tạo /${doc.path}: đường dẫn đã có trang hoặc thư mục khác của website`);
       return false;
     }
     return true;

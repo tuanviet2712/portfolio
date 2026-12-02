@@ -48,8 +48,10 @@ if (Test-Path -LiteralPath $pagesJson) {
   foreach ($pg in (Get-Content -LiteralPath $pagesJson -Raw -Encoding UTF8 | ConvertFrom-Json).pages) {
     $dir = ([string]$pg.path).TrimEnd('/')
     if ($dir -notmatch '^[a-z0-9]+(-[a-z0-9]+)*$' -or $folders -contains $dir) { continue }
-    $idx = Join-Path (Join-Path $root $dir) "index.html"
-    if ((Test-Path -LiteralPath $idx) -and (Select-String -LiteralPath $idx -SimpleMatch -Quiet -Pattern "<!-- cms:custom-page -->")) { $folders += $dir }
+    # Chi chep thu muc thuoc CMS: dung mot tep index.html co dau, khong gi khac (chan tools, node_modules, dist...)
+    $items = @(Get-ChildItem -LiteralPath (Join-Path $root $dir) -Force -ErrorAction SilentlyContinue)
+    if ($items.Count -ne 1 -or $items[0].Name -ne "index.html" -or $items[0].PSIsContainer) { continue }
+    if (Select-String -LiteralPath $items[0].FullName -SimpleMatch -Quiet -Pattern "<!-- cms:custom-page -->") { $folders += $dir }
   }
 }
 
