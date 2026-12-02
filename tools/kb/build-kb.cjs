@@ -21,6 +21,13 @@ const path = require('node:path');
 const ROOT = path.resolve(__dirname, '..', '..');
 const SITE = require('./site.cjs');
 const { LEGAL_PAGES } = require('./legal-data.cjs');
+// Trang tự tạo của SEO-Agent CMS (tools/kb/site-data/pages.json, cms:custom-pages): dựng bằng khuôn trang pháp lý, bỏ phần chỉ trang
+// pháp lý mới có (thẻ Chính sách/Điều khoản, nút VI/EN). Chưa cài CMS hoặc không có tệp thì danh sách rỗng, website dựng như cũ.
+const CUSTOM_PAGES = (() => {
+  try { return require('./site-data.cjs').loadCustomPages(); } catch (e) { if (e && e.code === 'MODULE_NOT_FOUND') return []; throw e; }
+})();
+const CUSTOM_MARK = '<!-- cms:custom-page -->';
+const isCustomPage = doc => /^custom-/.test(String(doc.key || ''));
 const ORIGIN = SITE.origin;
 const HUB = SITE.hub.path;
 const A = SITE.author;
@@ -1288,6 +1295,34 @@ ${related.length ? `
 /* ----------------------------------------------------------------------------
    Trang Chính sách bảo mật & Điều khoản sử dụng (VI + EN)
 ---------------------------------------------------------------------------- */
+/* Trang tự tạo (SEO-Agent CMS): chỉ dựng ở đường dẫn còn trống hoặc trang do CMS dựng trước đó (có dấu CUSTOM_MARK), không bao giờ
+   ghi đè một trang khác của website. Trang đã xóa trong CMS: gỡ đúng thư mục trang cũ có dấu, không đụng thư mục nào khác. */
+function customPagesToBuild() {
+  return CUSTOM_PAGES.filter(doc => {
+    const f = path.join(ROOT, doc.path, 'index.html');
+    if (fs.existsSync(f) && !fs.readFileSync(f, 'utf8').includes(CUSTOM_MARK)) {
+      console.warn(`  ! Bỏ qua trang tự tạo /${doc.path}: đường dẫn đã có trang khác của website`);
+      return false;
+    }
+    return true;
+  });
+}
+function writeCustomPages(all, written) {
+  const keep = new Set();
+  for (const doc of customPagesToBuild()) {
+    keep.add(doc.path);
+    written.push(writeFile(`${doc.path}index.html`, legalPage(doc, all)));
+  }
+  for (const d of fs.readdirSync(ROOT, { withFileTypes: true })) {
+    if (!d.isDirectory() || d.name.startsWith('.') || keep.has(`${d.name}/`)) continue;
+    const f = path.join(ROOT, d.name, 'index.html');
+    if (!fs.existsSync(f) || !fs.readFileSync(f, 'utf8').includes(CUSTOM_MARK)) continue;
+    fs.rmSync(f, { force: true });
+    if (!fs.readdirSync(path.join(ROOT, d.name)).length) fs.rmSync(path.join(ROOT, d.name), { recursive: true, force: true });
+    console.log(`  – Đã gỡ trang tự tạo không còn trong CMS: /${d.name}/`);
+  }
+}
+
 function legalSide(doc, all, rel) {
   const isEn = doc.lang === 'en';
   const counts = pillarCounts(all.filter(x => day(x.published) <= doc.updatedIso));   // đóng băng theo ngày cập nhật của trang
@@ -1301,14 +1336,14 @@ function legalSide(doc, all, rel) {
   return `<aside class="kb-art__aside" aria-label="${isEn ? 'Legal navigation, categories and contact' : 'Tài liệu pháp lý, chuyên mục và liên hệ'}">
             <div class="kb-side" data-kb-recent="${rel}${RECENT}">
               ${searchBox(rel, { id: 'kb-sq', side: true, lang: doc.lang })}
-              <nav class="kb-side__box" aria-labelledby="kb-side-legal">
+              ${isCustomPage(doc) ? '' : `<nav class="kb-side__box" aria-labelledby="kb-side-legal">
                 <p class="kb-side__t" id="kb-side-legal">${isEn ? 'Policies & Terms' : 'Chính sách & Điều khoản'}</p>
                 <ul class="kb-side__cats">
                   <li><a class="kb-side__cat${doc.key === 'privacy' ? ' is-current' : ''}" href="${rel}${privacyPath}"${doc.key === 'privacy' ? ' aria-current="page"' : ''}>${ico('i-chev-r')}<span class="kb-side__cname">${isEn ? 'Privacy Policy' : 'Chính sách bảo mật'}</span></a></li>
                   <li><a class="kb-side__cat${doc.key === 'terms' ? ' is-current' : ''}" href="${rel}${termsPath}"${doc.key === 'terms' ? ' aria-current="page"' : ''}>${ico('i-chev-r')}<span class="kb-side__cname">${isEn ? 'Terms of Use' : 'Điều khoản sử dụng'}</span></a></li>
                   <li><a class="kb-side__cat" href="${rel}${doc.altPath}" hreflang="${doc.altLang}">${ico('i-globe')}<span class="kb-side__cname">${isEn ? 'Phiên bản Tiếng Việt (VI)' : 'English Version (EN)'}</span></a></li>
                 </ul>
-              </nav>
+              </nav>`}
               <nav class="kb-side__box" aria-labelledby="kb-side-cat">
                 <p class="kb-side__t" id="kb-side-cat">${isEn ? 'Knowledge Hub' : 'Chuyên mục'}</p>
                 <ul class="kb-side__cats">
@@ -1333,6 +1368,7 @@ function legalSide(doc, all, rel) {
 
 function legalPage(doc, all) {
   const isEn = doc.lang === 'en';
+  const custom = isCustomPage(doc);
   const pPath = doc.path;
   const rel = relRoot(pPath);
   const url = abs(pPath);
@@ -1358,7 +1394,7 @@ function legalPage(doc, all) {
   let body = (doc.sections || []).map(s => `<h2 id="${s.id}">${esc(s.title)}</h2>\n${s.html}`).join('\n\n');
   body = body.replace(/href="\/([^"]*)"/g, (_, p) => `href="${rel}${p}"`);
 
-  const sapoHtml = (doc.sapo || []).map(p => `<p class="kb-art__sapo">${p}</p>`).join('\n              ');
+  const sapoHtml = (doc.sapo || []).filter(p => String(p).trim()).map(p => `<p class="kb-art__sapo">${p}</p>`).join('\n              ');
 
   const authorBio = isEn
     ? `<a href="${rel}?lang=en">${A.name}</a> has over 6 years of experience leading In-house Marketing and Agency teams, advising more than 200 SMEs on brand strategy, multi-channel marketing operations, and AI-powered workflow systems.`
@@ -1375,15 +1411,15 @@ function legalPage(doc, all) {
             <header class="kb-art__head">
               <div class="kb-legal__top">
                 ${crumbs(rel, crumbItems, doc.lang)}
-                <div class="kb-legal__lang" role="group" aria-label="${isEn ? 'Language switcher' : 'Chuyển ngôn ngữ'}">
+                ${custom ? CUSTOM_MARK : `<div class="kb-legal__lang" role="group" aria-label="${isEn ? 'Language switcher' : 'Chuyển ngôn ngữ'}">
                   <a href="${rel}${viPath}"${!isEn ? ' class="is-active" aria-current="page"' : ''} hreflang="vi" lang="vi">VI</a>
                   <a href="${rel}${enPath}"${isEn ? ' class="is-active" aria-current="page"' : ''} hreflang="en" lang="en">EN</a>
-                </div>
+                </div>`}
               </div>
-              <nav class="kb-legal__tabs" aria-label="${isEn ? 'Legal documents' : 'Văn bản pháp lý'}">
+              ${custom ? '' : `<nav class="kb-legal__tabs" aria-label="${isEn ? 'Legal documents' : 'Văn bản pháp lý'}">
                 <a class="kb-legal__tab${doc.key === 'privacy' ? ' is-active' : ''}" href="${rel}${privacyPath}"${doc.key === 'privacy' ? ' aria-current="page"' : ''}>${ico('i-shield')}<span>${isEn ? 'Privacy Policy' : 'Chính sách bảo mật'}</span></a>
                 <a class="kb-legal__tab${doc.key === 'terms' ? ' is-active' : ''}" href="${rel}${termsPath}"${doc.key === 'terms' ? ' aria-current="page"' : ''}>${ico('i-notes')}<span>${isEn ? 'Terms of Use' : 'Điều khoản sử dụng'}</span></a>
-              </nav>
+              </nav>`}
               <h1 class="kb-art__h1" data-fit data-fit-min="20">${esc(doc.title)}</h1>
               ${sapoHtml}
               <div class="kb-art__by">
@@ -1412,7 +1448,7 @@ ${body}
                 <p class="kb-authorbox__bio">${authorBio}</p>
                 <div class="kb-authorbox__links">
                   <a href="${isEn ? `${rel}?lang=en` : rel}" rel="author">${isEn ? 'View Portfolio' : 'Xem Portfolio'} ${ico('i-arrow')}</a>
-                  <a href="${rel}${doc.siblingPath}">${esc(doc.siblingName)} ${ico('i-arrow')}</a>
+                  ${doc.siblingPath ? `<a href="${rel}${doc.siblingPath}">${esc(doc.siblingName)} ${ico('i-arrow')}</a>` : ''}
                   <a href="${isEn ? `${rel}?lang=en#lien-he` : `${rel}#lien-he`}">${isEn ? 'Contact' : 'Liên hệ'} ${ico('i-arrow')}</a>
                 </div>
               </div>
@@ -1429,11 +1465,11 @@ ${body}
     </article>`;
 
   const after = `
-  <div class="lang-float" data-always role="group" aria-label="${isEn ? 'Switch language' : 'Chuyển đổi ngôn ngữ'}">
+  ${custom ? '' : `<div class="lang-float" data-always role="group" aria-label="${isEn ? 'Switch language' : 'Chuyển đổi ngôn ngữ'}">
     <a class="lang-btn${isEn ? ' is-on' : ''}" href="${rel}${enPath}" hreflang="en" lang="en"${isEn ? ' aria-current="page"' : ''}>EN</a>
     <span class="lang-sep" aria-hidden="true">|</span>
     <a class="lang-btn${!isEn ? ' is-on' : ''}" href="${rel}${viPath}" hreflang="vi" lang="vi"${!isEn ? ' aria-current="page"' : ''}>VI</a>
-  </div>
+  </div>`}
   <div class="kb-bar" aria-hidden="true">
     <button class="kb-bar__toc" type="button" data-sheet-open aria-controls="kb-sheet">${ico('i-list')}<span>${isEn ? 'Contents' : 'Mục lục'}</span></button>
     <a class="kb-bar__main" href="${A.zalo}" target="_blank" rel="noopener" data-zalo>${ico('i-zalo')}<span>${isEn ? 'Message on Zalo' : 'Nhắn Zalo cho tôi'}</span></a>
@@ -1464,7 +1500,7 @@ ${body}
     image: img, imageAlt: doc.title, imageWidth: 1672, imageHeight: 941,
     ld, bodyClass: 'kb--article kb--legal', main, after, css: 'kb-article',
     lang: doc.lang, locale: doc.locale,
-    hreflangs: {
+    hreflangs: custom ? null : {
       vi: abs(viPath),
       en: abs(enPath),
       'x-default': abs(viPath)
@@ -1734,6 +1770,9 @@ function updateSitemap(all) {
   LEGAL_PAGES.forEach(doc => {
     urls.push(`  <url>\n    <loc>${abs(doc.path)}</loc>\n    <lastmod>${doc.updatedIso}</lastmod>\n    <changefreq>yearly</changefreq>\n    <priority>0.5</priority>\n  </url>`);
   });
+  customPagesToBuild().forEach(doc => {
+    urls.push(`  <url>\n    <loc>${abs(doc.path)}</loc>\n    <lastmod>${doc.updatedIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>`);
+  });
   const block = `<!-- KB:SITEMAP (tạo bởi tools/kb/build-kb.cjs) -->\n${urls.join('\n')}\n  <!-- /KB:SITEMAP -->`;
   if (/<!-- KB:SITEMAP[\s\S]*?<!-- \/KB:SITEMAP -->/.test(src)) src = src.replace(/<!-- KB:SITEMAP[\s\S]*?<!-- \/KB:SITEMAP -->/, block);
   else src = src.replace('</urlset>', `  ${block}\n</urlset>`);
@@ -1917,6 +1956,7 @@ function main() {
   all.forEach(a => written.push(writeFile(`${articlePath(a)}index.html`, articlePage(a, all))));
   drafts.forEach(a => written.push(writeFile(`${articlePath(a)}index.html`, articlePage(a, all))));
   LEGAL_PAGES.forEach(doc => written.push(writeFile(`${doc.path}index.html`, legalPage(doc, all))));
+  writeCustomPages(all, written);
   written.push(writeFile(`${HUB}/feed.xml`, feed(all)));
   written.push(writeFile(RECENT, recentJson(all)));
   const search = searchIndex(all);

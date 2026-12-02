@@ -41,6 +41,18 @@ $files = @("index.html", "404.html", "google49ce971bbd8cd1d5.html",
            "_headers", "_redirects", "robots.txt", "sitemap.xml", "manifest.json", "llms.txt", "llms-full.txt",
            "favicon.ico", "$indexNowKey.txt", "BingSiteAuth.xml")
 
+# Trang tu tao cua SEO-Agent CMS (tools/kb/site-data/pages.json): moi trang mot thu muc o goc web. Chi chep thu muc
+# co index.html do build-kb dung cho CMS (co dau "cms:custom-page"), khong bao gio chep thu muc nao khac.
+$pagesJson = Join-Path (Join-Path (Join-Path $root "tools") "kb") (Join-Path "site-data" "pages.json")
+if (Test-Path -LiteralPath $pagesJson) {
+  foreach ($pg in (Get-Content -LiteralPath $pagesJson -Raw -Encoding UTF8 | ConvertFrom-Json).pages) {
+    $dir = ([string]$pg.path).TrimEnd('/')
+    if ($dir -notmatch '^[a-z0-9]+(-[a-z0-9]+)*$' -or $folders -contains $dir) { continue }
+    $idx = Join-Path (Join-Path $root $dir) "index.html"
+    if ((Test-Path -LiteralPath $idx) -and (Select-String -LiteralPath $idx -SimpleMatch -Quiet -Pattern "<!-- cms:custom-page -->")) { $folders += $dir }
+  }
+}
+
 Write-Host ""
 Write-Host "  Dung lai thu muc dist ..." -ForegroundColor Cyan
 if (Test-Path -LiteralPath $dist) { Remove-Item -LiteralPath $dist -Recurse -Force }
