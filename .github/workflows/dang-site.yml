@@ -122,6 +122,16 @@ jobs:
           $body = @{ nonce = $env:NONCE; run_id = $env:RUN_ID; stage = "deployed"; deploy_url = $url } | ConvertTo-Json -Compress
           Invoke-RestMethod -Method Post -Uri "$env:ORIGIN/api/gh/site-result/$env:SITE_RUN_ID" -Headers @{ Authorization = "Bearer $env:PULL_TOKEN" } -ContentType "application/json" -Body $body
 
+      # Chi o che do xem thu: giu 3 ban xem-thu moi nhat tren Cloudflare Pages, xoa ban cu hon. Khong bao gio dung toi ban that (main) hay nhanh khac.
+      # Chay SAU khi ket qua da bao ve SEO-Agent; loi o buoc nay khong lam hong luot dang.
+      - name: Don ban xem thu cu (giu 3 ban moi nhat)
+        if: success() && inputs.mode == 'preview'
+        continue-on-error: true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: node tools/kb/prune-xem-thu.cjs --keep 3 --branch xem-thu --project portfolio
+
       - name: Bao loi
         if: failure()
         run: |
