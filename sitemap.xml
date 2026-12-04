@@ -30,13 +30,13 @@
   <!-- KB:SITEMAP (tạo bởi tools/kb/build-kb.cjs) -->
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/marketing/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -57,6 +57,39 @@
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/marketing/chan-dung-khach-hang-la-gi/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/chan-dung-khach-hang-la-gi/8f275c0332/chan-dung-khach-hang-la-gi.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/chan-dung-khach-hang-la-gi/8f275c0332/chan-dung-khach-hang-la-gi/01-chan-dung-khach-hang-la-gi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/chan-dung-khach-hang-la-gi/8f275c0332/chan-dung-khach-hang-la-gi/02-chan-dung-khach-hang-la-gi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/chan-dung-khach-hang-la-gi/8f275c0332/chan-dung-khach-hang-la-gi/03-chan-dung-khach-hang-la-gi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/chan-dung-khach-hang-la-gi/8f275c0332/chan-dung-khach-hang-la-gi/04-chan-dung-khach-hang-la-gi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/chan-dung-khach-hang-la-gi/8f275c0332/chan-dung-khach-hang-la-gi/05-chan-dung-khach-hang-la-gi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/chan-dung-khach-hang-la-gi/8f275c0332/chan-dung-khach-hang-la-gi/06-chan-dung-khach-hang-la-gi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/chan-dung-khach-hang-la-gi/8f275c0332/chan-dung-khach-hang-la-gi/07-chan-dung-khach-hang-la-gi.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/musk-lecun-tranh-cai-ai-tren-quy-dao/</loc>
