@@ -1,0 +1,316 @@
+<!--
+  BÀI VIẾT: Cách viết prompt hiệu quả và vì sao AI vẫn trả lời sai ý
+  Tiêu đề: Cách viết prompt hiệu quả và vì sao AI vẫn trả lời sai ý
+  Pillar: AI Marketing (ai-marketing)
+  Từ khóa chính: cách viết prompt hiệu quả
+  Ý định tìm kiếm: hướng dẫn thực hành kèm nhánh so sánh, giao việc cho AI bằng khung năm phần, sửa lỗi vòng hai và so sánh ChatGPT với Gemini có điều kiện
+  Nguồn chính: OpenAI (tài liệu prompt, ghi chú phát hành, kiểm soát dữ liệu), Google (thiết kế prompt, giới hạn và quyền riêng tư Gemini Apps), Anthropic (prompting best practices), NIST AI 600-1 (2024)
+  Liên kết nội bộ: Prompt là gì, AI Marketing là gì, Viết content bằng AI, AI workflow, Human-in-the-loop, Ảo giác AI, Ứng dụng AI miễn phí cho marketing, chuyên mục AI Marketing
+  Tạo bởi SEO-Agent · bài 01M8DQSWGRPPFQBJP2BSKS3NK4 · bản 1 · bộ não v5
+-->
+<script type="application/json" data-meta>
+{
+  "slug": "cach-viet-prompt-hieu-qua",
+  "pillar": "ai-marketing",
+  "title": "Cách viết prompt hiệu quả và vì sao AI vẫn trả lời sai ý",
+  "titleHtml": "Cách viết prompt hiệu quả <span class=\"grad\">và vì sao AI vẫn trả lời sai&nbsp;ý</span>",
+  "seoTitle": "Cách viết prompt hiệu quả: khung 5 phần và vòng sửa lỗi",
+  "description": "Với người phụ trách marketing, cách viết prompt hiệu quả là biến câu lệnh thành phiếu giao việc có dữ liệu đã ẩn danh, tiêu chí nghiệm thu và vòng sửa lỗi.",
+  "excerpt": "Cách viết prompt hiệu quả là giao rõ mục tiêu, bối cảnh, dữ liệu, ràng buộc và đầu ra để kết quả nghiệm thu được. Bài có bảng năm phần, quy trình bốn bước, bảng chẩn đoán vòng hai và giao thức so sánh ChatGPT với Gemini.",
+  "sapo": "Cách viết prompt hiệu quả là giao rõ cho AI mục tiêu, bối cảnh, dữ liệu, ràng buộc và đầu ra cần đạt, để mỗi kết quả có thể được nghiệm thu thay vì chỉ đọc thấy trôi chảy. Với người phụ trách marketing ở doanh nghiệp vừa và nhỏ, vấn đề thường không nằm ở việc thiếu câu lệnh mẫu mà ở chỗ prompt chưa nói rõ dữ liệu nào được dùng, thế nào là đạt và ai chịu trách nhiệm duyệt. Khi đó, một câu lệnh đủ năm phần vẫn có thể cho nội dung sai ý, vì lỗi nằm ở dữ liệu hoặc tiêu chí chứ không ở độ dài câu chữ. Tôi là Lê Tuấn Việt, Marketing Leader tại TAKI Group. Trong bài viết này, tôi làm rõ cách biến prompt thành phiếu giao việc có tiêu chí nghiệm thu, cách đọc dấu hiệu lỗi để sửa đúng chỗ ở vòng hai và điều kiện cần công bố trước khi so sánh\u00a0ChatGPT\u00a0với\u00a0Gemini.",
+  "keyword": "cách viết prompt hiệu quả",
+  "keywords": [
+    "cách viết prompt hiệu quả",
+    "cách viết prompt",
+    "câu lệnh ai",
+    "so sánh chatgpt và gemini",
+    "cửa sổ ngữ cảnh"
+  ],
+  "published": "2026-12-04T14:00:00+07:00",
+  "modified": "2026-12-04T14:00:00+07:00",
+  "cover": {
+    "base": "cach-viet-prompt-hieu-qua",
+    "alt": "Phiếu giao việc năm phần cho prompt, bảng chẩn đoán lỗi vòng hai và phép thử so sánh ChatGPT với Gemini",
+    "caption": "Biến prompt thành phiếu giao việc có dữ liệu, tiêu chí nghiệm thu và người duyệt trước khi dùng đầu ra",
+    "kicker": "Prompt cho marketing",
+    "line": "Khung 5 phần và vòng sửa lỗi",
+    "src": "tools/kb/covers/cach-viet-prompt-hieu-qua.png"
+  },
+  "takeaways": [
+    "Prompt hiệu quả là phiếu giao việc có mục tiêu, dữ liệu, ràng buộc và tiêu chí đạt, không phải câu thần chú; độ dài chỉ có giá trị khi mỗi dòng mang một dữ kiện\u00a0kiểm\u00a0được.",
+    "Khi đầu ra sai ý, hãy nối dấu hiệu với nguyên nhân rồi kiểm dữ liệu và tiêu chí trước khi viết lại toàn bộ prompt, vì nhiều lỗi nằm ở đầu vào chứ không ở\u00a0câu\u00a0chữ.",
+    "Chỉ so sánh ChatGPT với Gemini khi cùng tác vụ, dữ liệu, tiêu chí và số lượt thử, kèm ngày, gói và công sửa; kết luận chỉ đúng trong phạm\u00a0vi\u00a0đó.",
+    "Không đưa dữ liệu định danh hoặc bí mật kinh doanh vào công cụ AI; hãy ẩn danh hóa trước và giao một người chịu trách nhiệm duyệt\u00a0đầu\u00a0ra."
+  ],
+  "about": [
+    {
+      "name": "Prompt engineering",
+      "sameAs": "https://en.wikipedia.org/wiki/Prompt_engineering"
+    },
+    {
+      "name": "Large language model",
+      "sameAs": "https://en.wikipedia.org/wiki/Large_language_model"
+    }
+  ],
+  "mentions": [
+    {
+      "type": "Organization",
+      "name": "OpenAI",
+      "url": "https://openai.com/"
+    },
+    {
+      "type": "Organization",
+      "name": "Google",
+      "url": "https://about.google/"
+    },
+    {
+      "type": "Organization",
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/"
+    },
+    {
+      "type": "Organization",
+      "name": "National Institute of Standards and Technology",
+      "url": "https://www.nist.gov/"
+    },
+    {
+      "type": "CreativeWork",
+      "name": "ChatGPT",
+      "url": "https://chatgpt.com/"
+    },
+    {
+      "type": "CreativeWork",
+      "name": "Gemini",
+      "url": "https://gemini.google.com/"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Prompt dài có luôn tốt hơn prompt\u00a0ngắn\u00a0không?",
+      "a": "Không, vì độ dài không thay được dữ kiện. Prompt ngắn có mục tiêu, dữ liệu nguồn và tiêu chí đạt thường nghiệm thu dễ hơn prompt dài chứa chỉ dẫn mâu thuẫn. Hãy thêm dòng nào giúp mô hình hoặc người duyệt làm việc chính xác hơn, và bỏ dòng\u00a0còn\u00a0lại."
+    },
+    {
+      "q": "Vì sao prompt đủ năm phần vẫn cho đầu ra\u00a0sai\u00a0ý?",
+      "a": "Prompt đủ năm phần vẫn có thể sai ý vì lỗi thường nằm ở dữ liệu hoặc tiêu chí, không nằm ở số phần của prompt. Nếu nguồn thiếu, cũ hoặc mâu thuẫn, mô hình vẫn có thể điền chỗ trống bằng ý phổ biến. Hãy kiểm dữ liệu và tiêu chí đạt trước khi viết lại\u00a0câu\u00a0chữ."
+    },
+    {
+      "q": "Khi nào nên tách việc bằng\u00a0prompt\u00a0chaining?",
+      "a": "Nên tách khi đầu ra dài, có nhiều mục tiêu hoặc cần người duyệt xem kết quả trung gian. Chuỗi cho phép ghi lỗi theo từng bước nhưng tốn thêm thời gian dựng khung, nên với tác vụ ngắn và ít rủi ro, một prompt đủ mục tiêu và đầu ra thường\u00a0là\u00a0đủ."
+    },
+    {
+      "q": "Khi nào không nên nhập dữ liệu marketing\u00a0vào\u00a0AI?",
+      "a": "Không nên nhập khi dữ liệu có thông tin định danh, bí mật kinh doanh hoặc tài liệu chưa được phép dùng. Hãy ẩn danh hóa trước, kiểm cài đặt chia sẻ dữ liệu của gói đang dùng và giao một người chịu trách nhiệm duyệt. Nếu chưa có người đủ năng lực kiểm đầu ra, hãy giữ tác vụ đó cho\u00a0con\u00a0người."
+    },
+    {
+      "q": "Cách lưu prompt dùng chung mà không bị\u00a0lỗi\u00a0thời?",
+      "a": "Hãy lưu theo tác vụ thay vì theo công cụ, và gắn cho mỗi mẫu mã phiên bản, chủ sở hữu, ngày cùng gói đã thử kèm bộ dữ liệu thử. Khi mô hình, gói hoặc chính sách đổi, hãy chạy lại bộ dữ liệu thử rồi mới cập\u00a0nhật\u00a0mẫu."
+    },
+    {
+      "q": "Có cần dịch prompt tiếng Việt sang tiếng\u00a0Anh\u00a0không?",
+      "a": "Không, nếu chưa có phép thử cho thấy cần. Không có căn cứ để coi tiếng Anh luôn cho kết quả tốt hơn với mọi tác vụ và mô hình, nên hãy thử hai phiên bản trên cùng dữ liệu, tiêu chí và số lượt. Với nội dung tiếng Việt, ưu tiên thuật ngữ và ví dụ sát người đọc\u00a0Việt\u00a0Nam."
+    },
+    {
+      "q": "Có nên để AI tự chấm đầu ra của chính\u00a0nó\u00a0không?",
+      "a": "Không nên coi đó là bước xác minh độc lập. AI có thể rà cấu trúc sơ bộ theo bộ tiêu chí rõ, nhưng nguồn của con số, quyền dùng dữ liệu và quyết định kinh doanh vẫn cần người có trách nhiệm\u00a0kiểm\u00a0tra."
+    }
+  ],
+  "faqTitle": "Câu hỏi thường gặp về cách viết prompt hiệu quả",
+  "references": [
+    {
+      "text": "OpenAI. Prompt engineering. Định nghĩa prompt engineering, few-shot prompting và cửa sổ ngữ cảnh tính bằng token.",
+      "url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+      "nofollow": false
+    },
+    {
+      "text": "Google AI for Developers. Prompt design strategies. Chỉ dẫn rõ và cụ thể, ví dụ mẫu đa dạng, prompt chaining và tính lặp lại của prompt engineering năm 2026.",
+      "url": "https://aistudio.google.com/docs/prompting-strategies",
+      "nofollow": false
+    },
+    {
+      "text": "Anthropic. Prompting best practices. Chuỗi prompt khi cần xem đầu ra trung gian và mẫu chuỗi gồm bản nháp, đối chiếu, chỉnh sửa.",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+      "nofollow": false
+    },
+    {
+      "text": "OpenAI Help Center. Data controls in ChatGPT. Mặc định chia sẻ dữ liệu ở không gian cá nhân và thời hạn giữ Temporary Chat năm 2026.",
+      "url": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt",
+      "nofollow": false
+    },
+    {
+      "text": "Google Gemini Apps Help. Gemini Apps Privacy Hub. Khuyến cáo về thông tin bí mật, đánh giá của con người và thời hạn lưu năm 2026.",
+      "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+      "nofollow": false
+    },
+    {
+      "text": "National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile. Ẩn danh hóa, mức duyệt của con người và kiểm thử hướng dẫn với người dùng năm 2024.",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "nofollow": false
+    },
+    {
+      "text": "OpenAI. Models. Cửa sổ ngữ cảnh 1,05 triệu token của GPT-6.2 Astra qua API năm 2026.",
+      "url": "https://developers.openai.com/api/docs/models",
+      "nofollow": false
+    },
+    {
+      "text": "Google Gemini Apps Help. Gemini Apps limits and feature availability. Cửa sổ ngữ cảnh theo gói của Gemini Apps và lưu ý giới hạn có thể thay đổi năm 2026.",
+      "url": "https://support.google.com/gemini/answer/16275805?hl=en",
+      "nofollow": false
+    },
+    {
+      "text": "OpenAI Help Center. ChatGPT release notes. GPT-6.2 trong thẻ Chat các gói trả phí từ ngày 23/11/2026.",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "nofollow": false
+    }
+  ],
+  "ctaButtons": [
+    {
+      "text": "Đội ngũ đang sửa prompt theo cảm giác?",
+      "label": "Nhắn Zalo cho tôi",
+      "href": "zalo"
+    },
+    {
+      "text": "Xem dự án chuẩn hóa quy trình có ứng dụng AI",
+      "label": "Xem dự án",
+      "href": "/#du-an",
+      "style": "ghost"
+    }
+  ],
+  "ctaMid": {
+    "title": "Prompt chạy được mà khó nghiệm thu?",
+    "text": "Nhắn tôi để rà khung giao việc cho AI"
+  },
+  "ctaLate": {
+    "title": "Xem dự án ứng dụng AI vào vận hành",
+    "text": "Chuẩn hóa quy trình cho hơn 50 doanh nghiệp"
+  },
+  "en": {
+    "title": "How to write effective prompts and why AI still misses the point",
+    "excerpt": "Effective prompting means giving AI a clear goal, context, data, constraints and a defined output. This article offers a five-part brief table, a four-step workflow, a round-two diagnosis table and a transparent way to compare ChatGPT with Gemini."
+  },
+  "howto": {
+    "name": "Quy trình 4 bước viết prompt cho tác vụ marketing",
+    "description": "Quy trình bốn bước chốt tác vụ, chuẩn bị dữ liệu được phép dùng, viết prompt năm phần kèm tiêu chí đạt rồi chạy thử và ghi lỗi vòng một."
+  },
+  "img_base": "kb/cach-viet-prompt-hieu-qua/ac0f02b994/"
+}
+</script>
+<h2>Cách viết prompt hiệu quả là gì?</h2>
+<p class="kb-def"><strong>Cách viết prompt hiệu quả</strong> là cách giao cho mô hình ngôn ngữ lớn (hệ thống trí tuệ nhân tạo, gọi tắt là AI, tạo văn bản từ chỉ dẫn) mục tiêu, bối cảnh, dữ liệu, ràng buộc và đầu ra cần đạt. Đây là khung kiểm soát công việc, không phải công thức bảo đảm AI&nbsp;luôn&nbsp;đúng.</p>
+<p>Mô hình ngôn ngữ lớn chỉ làm việc trên những gì có trong yêu cầu và những gì nó đã học trước đó. Khi yêu cầu thiếu dữ liệu riêng của doanh nghiệp, mô hình thường lấp khoảng trống bằng ý phổ biến, nên kết quả đọc trôi chảy nhưng khó dùng để ra&nbsp;quyết&nbsp;định.</p>
+<p>Phần nhập môn nằm ở bài <a href="/goc-kien-thuc/ai-marketing/prompt-la-gi/">prompt là gì</a>; bài này đi tiếp sang việc giao việc, nghiệm thu và sửa lỗi cho công việc marketing, theo hướng <a href="/goc-kien-thuc/ai-marketing/ai-marketing-la-gi/">AI Marketing có kiểm duyệt</a> mà người dùng vẫn giữ quyền duyệt&nbsp;cuối&nbsp;cùng.</p>
+<h3>Prompt và prompt engineering khác nhau</h3>
+<p>Prompt là một yêu cầu cụ thể gửi cho mô hình, còn prompt engineering (thiết kế prompt) là quá trình viết, chạy thử, đánh giá và điều chỉnh yêu cầu đó cho tới khi đầu ra đáp ứng&nbsp;ổn&nbsp;định.</p>
+<p><a href="https://developers.openai.com/api/docs/guides/prompt-engineering">Hướng dẫn của OpenAI</a> mô tả đây là quá trình viết chỉ dẫn hiệu quả cho mô hình, còn <a href="https://aistudio.google.com/docs/prompting-strategies">tài liệu năm 2026 của Google</a> nhấn mạnh tính lặp lại: quan sát đầu ra rồi tiếp tục thử và điều chỉnh. Một prompt hay vì vậy mới chỉ là bản đầu của một&nbsp;vòng&nbsp;sửa.</p>
+<figure class="kb-fig"><img src="/assets/kb/cach-viet-prompt-hieu-qua/01-cach-viet-prompt-hieu-qua.webp" srcset="/assets/kb/cach-viet-prompt-hieu-qua/01-cach-viet-prompt-hieu-qua-800.webp 800w, /assets/kb/cach-viet-prompt-hieu-qua/01-cach-viet-prompt-hieu-qua.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="So sánh prompt là một yêu cầu đơn lẻ với prompt engineering là vòng viết, chạy thử, đánh giá và điều chỉnh" width="1600" height="900"><figcaption>Prompt là một lượt giao việc, còn thiết kế prompt là vòng lặp có đánh giá</figcaption></figure>
+<h3>Prompt dài khác prompt đủ dữ kiện</h3>
+<p>Prompt dài là prompt nhiều chữ, còn prompt đủ dữ kiện là prompt mà mỗi dòng giúp mô hình hoặc người duyệt làm việc chính xác hơn. Google nêu rằng <a href="https://aistudio.google.com/docs/prompting-strategies">chỉ dẫn rõ và cụ thể</a> là cách trực tiếp để định hướng hành vi mô hình, nên thước đo ở đây là độ rõ chứ không phải&nbsp;số&nbsp;chữ.</p>
+<p>Hai cặp khái niệm khác cũng hay bị nhầm khi đội ngũ đưa AI vào công việc&nbsp;hằng&nbsp;ngày:</p>
+<ul class="kb-list-cards">
+<li><strong>Dùng công cụ AI khác thiết kế quy trình có AI:</strong> Công cụ chỉ trả lời khi có người hỏi, còn quy trình quy định dữ liệu đầu vào, người duyệt và&nbsp;điểm&nbsp;dừng.</li>
+<li><strong>Đầu ra trôi chảy khác đầu ra đã xác minh:</strong> Văn bản đọc mượt vẫn có thể sai số liệu hoặc bịa nguồn, nên phải đối chiếu với tài&nbsp;liệu&nbsp;gốc.</li>
+</ul>
+<h2>Cách viết prompt hiệu quả theo khung 5 phần</h2>
+<p>Khung năm phần của câu lệnh AI gồm mục tiêu, bối cảnh, dữ liệu đầu vào, ràng buộc và đầu ra cần nghiệm thu. Cách viết prompt hiệu quả theo khung này biến câu lệnh thành phiếu giao việc: mỗi phần có thứ cần chuẩn bị trước và một tiêu chí để người duyệt kiểm&nbsp;tra&nbsp;sau.</p>
+<p>Bảng dưới đây đối chiếu năm phần theo hai trục: thứ cần chuẩn bị trước khi viết và tiêu chí người duyệt dùng để&nbsp;nghiệm&nbsp;thu.</p>
+<table><caption>Bảng năm phần của prompt theo đầu vào cần chuẩn bị và tiêu chí nghiệm thu</caption><colgroup><col style="width:24%"><col style="width:38%"><col style="width:38%"></colgroup><thead><tr><th>Thành phần</th><th>Đầu vào cần chuẩn bị</th><th>Tiêu chí nghiệm thu</th></tr></thead><tbody><tr><td>1. Mục tiêu</td><td>Việc cần xong, người dùng kết quả và quyết định mà kết quả&nbsp;hỗ&nbsp;trợ</td><td>Một câu nêu được kết quả cuối; người duyệt biết đầu ra dùng để&nbsp;làm&nbsp;gì</td></tr><tr><td>2. Bối cảnh</td><td>Sản phẩm, nhóm khách hàng, kênh, giai đoạn hành trình mua và&nbsp;thị&nbsp;trường</td><td>Đầu ra gọi đúng khách hàng và kênh, không lẫn sang ngành hay thị&nbsp;trường&nbsp;khác</td></tr><tr><td>3. Dữ liệu&nbsp;đầu&nbsp;vào</td><td>Tài liệu đã được phép dùng, đã ẩn danh, ghi nguồn và ngày&nbsp;cập&nbsp;nhật</td><td>Mỗi nhận định truy được về một đoạn dữ liệu; chỗ thiếu thì&nbsp;báo&nbsp;thiếu</td></tr><tr><td>4. Ràng buộc</td><td>Giọng văn, độ dài, từ cấm, điều không được suy diễn, yêu cầu&nbsp;bảo&nbsp;mật</td><td>Không vượt ràng buộc nào; chỗ chưa chắc được đánh dấu thay vì&nbsp;tự&nbsp;điền</td></tr><tr><td>5. Đầu ra&nbsp;cần&nbsp;đạt</td><td>Cấu trúc, trường bắt buộc, mẫu ví dụ nếu cần và định dạng&nbsp;bàn&nbsp;giao</td><td>Từng trường bắt buộc được chấm đạt hoặc chưa đạt, kèm vị trí dẫn&nbsp;bằng&nbsp;chứng</td></tr></tbody></table>
+<p>Lưu ý khi đọc bảng: đây là khung giao việc và nghiệm thu, không phải kết quả đo hiệu quả. Khi tìm nguồn cho bài này, chưa có nghiên cứu định lượng nào về doanh nghiệp vừa và nhỏ tại Việt Nam cho thấy khung năm phần làm tăng chất lượng đầu ra, nên bài không hứa mức&nbsp;cải&nbsp;thiện.</p>
+<figure class="kb-fig"><img src="/assets/kb/cach-viet-prompt-hieu-qua/02-cach-viet-prompt-hieu-qua.webp" srcset="/assets/kb/cach-viet-prompt-hieu-qua/02-cach-viet-prompt-hieu-qua-800.webp 800w, /assets/kb/cach-viet-prompt-hieu-qua/02-cach-viet-prompt-hieu-qua.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Phiếu giao việc năm ô cho prompt, mỗi ô gắn với một tiêu chí nghiệm thu mà người duyệt kiểm được" width="1600" height="900"><figcaption>Năm phần của prompt đọc như một phiếu giao việc kèm tiêu chí nghiệm thu</figcaption></figure>
+<h3>Ba cặp prompt sai và đúng</h3>
+<p>Ví dụ: một trung tâm tiếng Anh nhỏ ở Hà Nội nhờ AI hỗ trợ ba việc marketing, và mọi dữ liệu đưa vào đều đã ẩn danh. Trong ví dụ này, mỗi việc có một prompt sai và một prompt đúng; điều cần nhìn là thay đổi nào giúp người duyệt nghiệm thu&nbsp;dễ&nbsp;hơn.</p>
+<p><strong>Viết nội dung.</strong> Bản sai: “Viết bài giới thiệu khóa tiếng Anh giao tiếp, giọng thân thiện và thu hút.”<br>Bản đúng: “Soạn nội dung trang giới thiệu khóa tiếng Anh giao tiếp cho người đi làm đang cân nhắc đăng ký. Chỉ dùng thông tin trong bảng khóa học đính kèm. Viết ba đoạn, mỗi đoạn một ý, không hứa kết quả điểm số. Mục nào thiếu dữ liệu thì ghi ‘chưa có&nbsp;dữ&nbsp;liệu’.”</p>
+<p>Bản đúng thêm người đọc, nguồn dữ liệu được phép dùng, cấu trúc ba đoạn, điều cấm hứa và quy tắc báo thiếu, nên người duyệt đếm được đoạn và dò được lời hứa. Cách giữ giọng thương hiệu cho loại nội dung này nằm ở bài <a href="/goc-kien-thuc/ai-marketing/viet-content-bang-ai/">viết content bằng AI</a>, còn bài này chỉ xét phần&nbsp;giao&nbsp;việc.</p>
+<p><strong>Phân tích phản hồi.</strong> Bản sai: “Phân tích phản hồi của học viên và cho biết họ nghĩ gì.”<br>Bản đúng: “Dưới đây là phản hồi của học viên đã ẩn danh, mỗi dòng một mã số. Xếp mỗi dòng vào đúng một nhóm: lịch học, giáo viên, học phí hoặc khác. Phản hồi mơ hồ thì ghi ‘chưa rõ’ và trích nguyên câu làm căn cứ. Không suy ra danh tính hay đặc điểm&nbsp;cá&nbsp;nhân.”</p>
+<p>Điểm đổi là mã hóa từng dòng, nêu sẵn bốn nhóm, quy định cách xử lý phản hồi mơ hồ và bắt buộc trích căn cứ. Người duyệt chỉ cần lấy vài dòng bất kỳ để đối chiếu nhóm với câu gốc, thay vì tin vào một kết luận&nbsp;chung&nbsp;chung.</p>
+<p><strong>Tóm tắt tài liệu.</strong> Bản sai: “Tóm tắt tài liệu này.”<br>Bản đúng: “Tóm tắt phần chính sách hoàn học phí trong tài liệu đính kèm để tư vấn viên trả lời học viên mới. Chỉ nêu điều kiện, thời hạn và ngoại lệ, mỗi ý ghi đề mục nguồn. Điều gì tài liệu không nói thì ghi ‘tài liệu&nbsp;chưa&nbsp;nêu’.”</p>
+<p>Bản đúng giới hạn phạm vi, nêu người dùng kết quả, chốt ba loại thông tin cần lấy và yêu cầu ghi đề mục nguồn, nên người duyệt mở đúng đề mục để kiểm từng ý. Prompt tốt trước hết giúp người duyệt&nbsp;kiểm&nbsp;được.</p>
+<!-- cta:nut -->
+<h3>Khi nào không cần đủ năm phần</h3>
+<p>Tác vụ ngắn, ít rủi ro và định dạng quen thuộc, như đổi tiêu đề thư hoặc viết lại một câu, có thể rút gọn khung xuống mục tiêu, dữ liệu cần dùng và đầu ra cần đạt. Tôi ưu tiên giữ đủ năm phần khi đầu ra phục vụ khách hàng, chứa số liệu hoặc dùng dữ liệu nhạy cảm, vì chi phí sửa sai lớn hơn chi phí viết thêm vài dòng. Rút gọn khung không có nghĩa là bỏ tiêu&nbsp;chí&nbsp;đạt.</p>
+<h2>Quy trình viết prompt cho tác vụ marketing</h2>
+<p>Quy trình viết prompt cho tác vụ marketing gồm bốn bước: chốt tác vụ và người dùng đầu ra, chuẩn bị dữ liệu được phép dùng, viết năm phần kèm tiêu chí đạt, rồi chạy thử và ghi lỗi vòng một. Mỗi bước phải để lại một thứ có thể bàn giao và kiểm&nbsp;lại&nbsp;được.</p>
+<div class="kb-case"><p class="kb-case__t">Soạn trang giới thiệu khóa học từ dữ liệu đã&nbsp;ẩn&nbsp;danh</p><p>Ví dụ: trung tâm tiếng Anh trong các cặp prompt ở mục trước giao AI soạn bản nháp trang giới thiệu khóa học, còn tư vấn viên chỉnh sửa rồi duyệt. Trong ví dụ này, mọi thông tin định danh của khách hàng đã bị loại bỏ trước khi đưa vào&nbsp;công&nbsp;cụ.</p><dl class="kb-case__m"><div><dt>Tác vụ</dt><dd>Bản nháp nội dung trang giới thiệu&nbsp;khóa&nbsp;học</dd></div><div><dt>Dữ liệu</dt><dd>Bảng khóa học và phản hồi đã&nbsp;ẩn&nbsp;danh</dd></div><div><dt>Người duyệt</dt><dd>Tư vấn viên phụ&nbsp;trách&nbsp;khóa</dd></div></dl></div>
+<h3>Bước 1: Chốt tác vụ và người dùng đầu ra</h3>
+<p>Viết một câu nêu việc cần xong, người sẽ dùng kết quả và quyết định mà kết quả hỗ trợ. Đầu vào là yêu cầu kinh doanh, chẳng hạn mục tiêu nhận đăng ký của quý. Trong ví dụ này, tác vụ là soạn bản nháp trang giới thiệu khóa học để tư vấn viên chỉnh sửa trước&nbsp;khi&nbsp;đăng.</p>
+<p>Điểm hay mắc là gộp nhiều mục tiêu vào một prompt, chẳng hạn vừa viết bài vừa phân tích đối thủ vừa đề xuất ngân sách. Thấy tác vụ có hơn một mục tiêu, hãy tách thành các tác vụ riêng, mỗi tác vụ một&nbsp;người&nbsp;duyệt.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> mô tả tác vụ dài một câu, kèm tên người duyệt chịu&nbsp;trách&nbsp;nhiệm.</p>
+<h3>Bước 2: Chuẩn bị dữ liệu được phép dùng</h3>
+<p>Gom tài liệu cần thiết, loại bỏ thông tin định danh và ghi nguồn cùng ngày cập nhật cho từng tệp. <a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf">Hồ sơ rủi ro AI tạo sinh NIST AI 600-1</a> của Viện Tiêu chuẩn và Công nghệ Quốc gia Hoa Kỳ (NIST), công bố năm 2024, nêu ẩn danh hóa và các công nghệ tăng cường quyền riêng tư là biện pháp giảm khả năng liên kết nội dung với&nbsp;cá&nbsp;nhân.</p>
+<p>Về phía công cụ, tính đến tháng 11/2026 theo nguồn, <a href="https://support.google.com/gemini/answer/13594961?hl=en">trung tâm quyền riêng tư của Gemini Apps</a> khuyến cáo không nhập thông tin bí mật mà bạn không muốn người đánh giá xem hoặc Google dùng để cải thiện dịch vụ. Vì vậy, dữ liệu khách hàng nguyên bản, hợp đồng và tài liệu chưa được cấp phép đều nằm ngoài&nbsp;khung&nbsp;prompt.</p>
+<p>Điểm hay mắc là ẩn danh chưa đủ: bỏ tên nhưng giữ số điện thoại, mã đơn hoặc chi tiết hiếm đủ để nhận ra một người. Hãy giao một người xác nhận bộ dữ liệu trước khi dán vào bất kỳ công&nbsp;cụ&nbsp;nào.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> bộ dữ liệu đã ẩn danh, mỗi tệp ghi nguồn, ngày cập nhật và người cho&nbsp;phép&nbsp;dùng.</p>
+<h3>Bước 3: Viết năm phần và tiêu chí đạt</h3>
+<p>Điền năm phần theo bảng ở mục trước, rồi thêm khối tiêu chí đạt gồm những câu hỏi có hoặc không mà người duyệt trả lời được trong vài phút. Vì <a href="https://aistudio.google.com/docs/prompting-strategies">Google khuyến nghị chỉ dẫn rõ và cụ thể</a> để định hướng mô hình, mỗi ràng buộc nên được viết thành một dòng kiểm&nbsp;tra&nbsp;được.</p>
+<p>Điểm hay mắc là mô tả kỹ giọng văn nhưng bỏ trống dữ kiện nguồn, khiến AI viết đúng giọng mà sai nội dung. Hãy đánh dấu rõ ranh giới giữa chỉ dẫn và tài liệu đính kèm để người đọc prompt phân biệt được hai&nbsp;phần&nbsp;đó.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> một prompt đủ năm phần kèm năm đến tám câu hỏi nghiệm thu có&nbsp;hoặc&nbsp;không.</p>
+<h3>Bước 4: Chạy thử và ghi lỗi vòng một</h3>
+<p>Chạy prompt trên một mẫu dữ liệu nhỏ, đối chiếu đầu ra với tiêu chí đạt rồi ghi từng lỗi vào nhật ký: lỗi gì, ở đâu, nghi do dữ liệu, ràng buộc hay cách viết. Google mô tả prompt engineering là hoạt động lặp lại, nên vòng một nhằm thu lỗi chứ chưa nhằm có&nbsp;bản&nbsp;cuối.</p>
+<p>Điểm hay mắc là sửa prompt theo cảm giác mà không ghi lỗi, nên vòng sau không ai biết thay đổi nào có tác dụng. Hãy ghi thêm số phút người duyệt đã mất để sửa bản nháp, vì con số đó phản ánh công sửa thực tế của&nbsp;prompt&nbsp;này.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> nhật ký lỗi vòng một gồm lỗi, vị trí, nguyên nhân nghi ngờ và thời&nbsp;gian&nbsp;sửa.</p>
+<figure class="kb-fig"><img src="/assets/kb/cach-viet-prompt-hieu-qua/03-cach-viet-prompt-hieu-qua.webp" srcset="/assets/kb/cach-viet-prompt-hieu-qua/03-cach-viet-prompt-hieu-qua-800.webp 800w, /assets/kb/cach-viet-prompt-hieu-qua/03-cach-viet-prompt-hieu-qua.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Quy trình bốn bước viết prompt cho tác vụ marketing, mỗi bước kết thúc bằng một đầu ra có thể bàn giao" width="1600" height="900"><figcaption>Mỗi bước trong quy trình để lại một đầu ra có thể bàn giao</figcaption></figure>
+<!-- cta:mid -->
+<h2>Cách sửa prompt khi đầu ra sai ý</h2>
+<p>Cách sửa prompt khi đầu ra sai ý là nối dấu hiệu lỗi với nguyên nhân có thể, kiểm dữ liệu và tiêu chí trước, rồi mới viết lại phần gây lỗi. Sửa theo thứ tự này giúp ghi lại thay đổi nào thật sự có tác dụng, thay vì viết lại toàn bộ prompt sau mỗi lần&nbsp;thất&nbsp;vọng.</p>
+<h3>Chẩn đoán lỗi vòng hai theo dấu hiệu</h3>
+<p>Bảng dưới đây nối năm dấu hiệu thường gặp với nguyên nhân có thể và việc cần kiểm trước khi động vào câu chữ&nbsp;của&nbsp;prompt.</p>
+<table><caption>Bảng chẩn đoán lỗi vòng hai theo dấu hiệu, nguyên nhân có thể và việc kiểm trước</caption><colgroup><col style="width:24%"><col style="width:38%"><col style="width:38%"></colgroup><thead><tr><th>Dấu hiệu</th><th>Nguyên nhân có thể</th><th>Việc kiểm trước</th></tr></thead><tbody><tr><td>Nội dung&nbsp;chung&nbsp;chung</td><td>Thiếu bối cảnh hoặc dữ liệu riêng của doanh nghiệp, nên mô hình lấp bằng ý&nbsp;phổ&nbsp;biến</td><td>Prompt đã nêu khách hàng, kênh và dữ liệu nguồn chưa; dữ liệu có đủ để trả&nbsp;lời&nbsp;không</td></tr><tr><td>Bỏ sót&nbsp;yêu&nbsp;cầu</td><td>Một prompt chứa quá nhiều mục tiêu hoặc hai yêu cầu mâu&nbsp;thuẫn&nbsp;nhau</td><td>Đếm số việc trong prompt; tách mỗi việc thành một bước nếu cần xem kết quả&nbsp;trung&nbsp;gian</td></tr><tr><td>Định dạng lúc đúng&nbsp;lúc&nbsp;sai</td><td>Thiếu mẫu đầu ra nên mô hình tự chọn khuôn trình bày cho mỗi&nbsp;lần&nbsp;chạy</td><td>Đã có một đến hai cặp đầu vào và đầu ra mẫu chưa; các mẫu có đủ khác&nbsp;nhau&nbsp;không</td></tr><tr><td>Khó nói đạt&nbsp;hay&nbsp;chưa</td><td>Thiếu tiêu chí đạt, trường hợp từ chối và bằng chứng bắt buộc&nbsp;phải&nbsp;dẫn</td><td>Mỗi tiêu chí trả lời được bằng có hoặc không; đã có quy tắc báo thiếu dữ&nbsp;liệu&nbsp;chưa</td></tr><tr><td>Số liệu không&nbsp;kiểm&nbsp;được</td><td>Nguồn đầu vào thiếu, cũ hoặc mâu thuẫn, nên mô hình điền&nbsp;chỗ&nbsp;trống</td><td>Đối chiếu từng con số với nguồn gốc; sửa dữ liệu trước khi sửa câu chữ&nbsp;của&nbsp;prompt</td></tr></tbody></table>
+<p>Nguyên nhân trong bảng là giả thuyết cần kiểm, chưa phải kết luận, vì một dấu hiệu có thể đến từ nhiều nguyên nhân cùng lúc. Hãy sửa một nguyên nhân mỗi lần và chạy lại cùng bộ dữ liệu thử để so sánh được trước&nbsp;và&nbsp;sau.</p>
+<figure class="kb-fig"><img src="/assets/kb/cach-viet-prompt-hieu-qua/04-cach-viet-prompt-hieu-qua.webp" srcset="/assets/kb/cach-viet-prompt-hieu-qua/04-cach-viet-prompt-hieu-qua-800.webp 800w, /assets/kb/cach-viet-prompt-hieu-qua/04-cach-viet-prompt-hieu-qua.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Sơ đồ nối dấu hiệu đầu ra sai với nguyên nhân có thể và việc cần kiểm trước khi viết lại prompt" width="1600" height="900"><figcaption>Nối dấu hiệu lỗi với nguyên nhân giúp sửa đúng phần thay vì viết lại tất cả</figcaption></figure>
+<h3>Tách việc lớn bằng prompt chaining</h3>
+<p>Prompt chaining (chuỗi prompt) là chia tác vụ thành nhiều prompt tuần tự, trong đó đầu ra của bước trước thành đầu vào của bước sau; <a href="https://aistudio.google.com/docs/prompting-strategies">Google</a> mô tả cơ chế này cho tác vụ phức tạp. <a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices">Anthropic</a> cho biết chuỗi hữu ích khi cần xem đầu ra trung gian hoặc giữ một cấu trúc xử lý&nbsp;xác&nbsp;định.</p>
+<p>Nên tách khi đầu ra dài hơn một trang, khi nhiều người cùng duyệt hoặc khi mỗi bước cần một tiêu chí đạt riêng. Anthropic nêu một mẫu chuỗi gồm tạo bản nháp, đối chiếu với tiêu chí rồi chỉnh sửa, nhưng bước đối chiếu bằng AI chỉ rà sơ bộ và không thay được người duyệt. Cách nối các bước thành <a href="/goc-kien-thuc/ai-marketing/ai-workflow-la-gi/">luồng công việc có AI</a> được trình bày ở&nbsp;bài&nbsp;riêng.</p>
+<figure class="kb-fig"><img src="/assets/kb/cach-viet-prompt-hieu-qua/05-cach-viet-prompt-hieu-qua.webp" srcset="/assets/kb/cach-viet-prompt-hieu-qua/05-cach-viet-prompt-hieu-qua-800.webp 800w, /assets/kb/cach-viet-prompt-hieu-qua/05-cach-viet-prompt-hieu-qua.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Chuỗi prompt từ bản nháp qua đối chiếu tiêu chí và chỉnh sửa, kết thúc ở cổng người duyệt" width="1600" height="900"><figcaption>Người duyệt đứng ở cuối chuỗi, trước khi đầu ra được dùng</figcaption></figure>
+<!-- cta:nut -->
+<h3>Bổ sung mẫu bằng few-shot prompting</h3>
+<p>Few-shot prompting (nhắc bằng vài ví dụ mẫu) là đưa vào prompt một số cặp đầu vào và đầu ra mẫu để hướng mô hình theo tác vụ mới, như <a href="https://developers.openai.com/api/docs/guides/prompt-engineering">tài liệu của OpenAI</a> mô tả. Google lưu ý ví dụ nên cụ thể và đa dạng để làm rõ phạm vi, định dạng và kiểu&nbsp;đầu&nbsp;ra.</p>
+<p>Hãy dùng mẫu khi định dạng lúc đúng lúc sai, nhưng chọn mẫu đủ khác nhau và không chứa dữ liệu thật của khách hàng. Các mẫu gần như giống hệt nhau thường kéo đầu ra vào cùng một khuôn, kể cả khi dữ liệu mới cần cách trình&nbsp;bày&nbsp;khác.</p>
+<h3>Giao người duyệt trước khi dùng đầu ra</h3>
+<p>Không prompt nào loại bỏ được bước duyệt. <a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf">NIST</a> nêu rằng tổ chức dùng AI tạo sinh có thể cần tăng mức duyệt của con người, theo dõi, lập tài liệu và giám sát quản lý, đồng thời đề xuất kiểm hướng dẫn sử dụng với người dùng thật thay vì chỉ đánh giá trên giấy. Bài về <a href="/goc-kien-thuc/ai-marketing/human-in-the-loop-la-gi/">vai trò người duyệt trong AI</a> phân tích kỹ hơn&nbsp;phần&nbsp;này.</p>
+<p>Người duyệt cần kiểm ba thứ trước khi dùng đầu ra: nguồn của từng con số, quyền sử dụng dữ liệu và khả năng áp dụng vào quyết định cụ thể. Rủi ro bịa thông tin được giải thích ở bài về <a href="/goc-kien-thuc/ai-marketing/ao-giac-ai-la-gi/">ảo giác AI</a>, nên đừng nhờ chính mô hình xác nhận số liệu nó&nbsp;vừa&nbsp;tạo.</p>
+<!-- cta:late -->
+<h2>So sánh ChatGPT và Gemini theo tác vụ</h2>
+<p>So sánh ChatGPT và Gemini chỉ có giá trị khi hai công cụ chạy cùng tác vụ, cùng dữ liệu, cùng tiêu chí và cùng số lượt thử. Mọi kết luận phải gắn với ngày thử, gói hoặc phiên bản, cửa sổ ngữ cảnh và công sửa của người duyệt, vì các yếu tố này thay đổi theo&nbsp;thời&nbsp;gian.</p>
+<p>Bài này không công bố kết quả thử trực tiếp, nên không xếp hạng hai công cụ. Phần dưới đây trình bày giao thức thử và những dữ kiện mà hai hãng công bố, tính đến tháng 11/2026 theo nguồn, để bạn tự chạy phép thử trên tác vụ của mình. Nếu chưa biết bắt đầu từ công cụ nào, hãy xem cách <a href="/goc-kien-thuc/ai-marketing/ung-dung-ai-mien-phi-cho-marketing/">chọn ứng dụng AI theo tác vụ</a> trước khi thử hai&nbsp;công&nbsp;cụ.</p>
+<h3>Điều kiện thử cần công bố</h3>
+<p>Phép thử đủ minh bạch cần công bố sáu điều kiện, vì thiếu một điều kiện là người khác không lặp lại được&nbsp;kết&nbsp;quả:</p>
+<ul>
+<li>Tác vụ marketing và prompt gốc giống nhau cho cả hai&nbsp;công&nbsp;cụ.</li>
+<li>Bộ dữ liệu đã ẩn danh, dùng cùng một tệp&nbsp;đầu&nbsp;vào.</li>
+<li>Tiêu chí đạt viết trước khi chạy, trả lời được bằng có&nbsp;hoặc&nbsp;không.</li>
+<li>Số lượt thử cho mỗi công cụ, đủ để thấy mức dao động giữa các&nbsp;lần&nbsp;chạy.</li>
+<li>Ngày thử, gói hoặc phiên bản và các cài đặt&nbsp;liên&nbsp;quan.</li>
+<li>Công sửa của người duyệt, tính bằng số phút và số lỗi&nbsp;cần&nbsp;chỉnh.</li>
+</ul>
+<figure class="kb-fig"><img src="/assets/kb/cach-viet-prompt-hieu-qua/06-cach-viet-prompt-hieu-qua.webp" srcset="/assets/kb/cach-viet-prompt-hieu-qua/06-cach-viet-prompt-hieu-qua-800.webp 800w, /assets/kb/cach-viet-prompt-hieu-qua/06-cach-viet-prompt-hieu-qua.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Hai công cụ AI cùng chạy một bộ dữ liệu ẩn danh và một bảng tiêu chí với sáu điều kiện thử được công bố" width="1600" height="900"><figcaption>Cùng tác vụ, dữ liệu và tiêu chí mới đủ cơ sở để so sánh hai công cụ</figcaption></figure>
+<h3>Cửa sổ ngữ cảnh ảnh hưởng ra sao</h3>
+<p>Cửa sổ ngữ cảnh là giới hạn lượng dữ liệu mô hình xét được trong một yêu cầu, tính bằng token (đơn vị mã hóa văn bản); <a href="https://developers.openai.com/api/docs/guides/prompt-engineering">OpenAI</a> gọi đây là giới hạn bộ nhớ của mô hình. Tài liệu đính kèm quá dài cần được cắt hoặc tách theo từng phần để vừa trong giới hạn và dễ kiểm tra&nbsp;từng&nbsp;phần.</p>
+<p>Bảng dưới đây đối chiếu dữ kiện công bố của hai hãng theo bốn tiêu chí, tính đến tháng 11/2026 theo nguồn. Trong bảng, API (giao diện lập trình ứng dụng) là cách nhà phát triển gọi mô hình bằng phần mềm, khác với giao diện trò chuyện dành cho người&nbsp;dùng&nbsp;cuối.</p>
+<table><caption>Bảng đối chiếu dữ kiện công bố của ChatGPT và Gemini, tính đến tháng 11/2026 theo nguồn</caption><colgroup><col style="width:24%"><col style="width:38%"><col style="width:38%"></colgroup><thead><tr><th>Tiêu chí</th><th>ChatGPT</th><th>Gemini</th></tr></thead><tbody><tr><td>Mô hình được&nbsp;công&nbsp;bố</td><td>GPT-6.2 trong thẻ Chat gói Plus, Pro, Business, Enterprise&nbsp;từ&nbsp;23/11/2026</td><td>Nguồn đã dùng chỉ nêu giới hạn theo gói, không nêu tên mô hình để&nbsp;đối&nbsp;chiếu</td></tr><tr><td>Cửa sổ&nbsp;ngữ&nbsp;cảnh</td><td>Thẻ ChatGPT: nguồn đã dùng không nêu số; 1,05 triệu token là của GPT-6.2 Astra&nbsp;qua&nbsp;API</td><td>Gemini Apps: 32 nghìn token không gói AI, 128 nghìn AI Plus, một triệu AI Pro&nbsp;hoặc&nbsp;Ultra</td></tr><tr><td>Dữ liệu và quyền&nbsp;riêng&nbsp;tư</td><td>Cá nhân Free, Plus, Pro: chia sẻ dữ liệu bật mặc định; Temporary Chat giữ tối đa&nbsp;30&nbsp;ngày</td><td>Một phần hội thoại có thể được người đánh giá xem; hội thoại đã đánh giá lưu tối đa&nbsp;ba&nbsp;năm</td></tr><tr><td>Phạm vi&nbsp;áp&nbsp;dụng</td><td>Đợt triển khai toàn cầu theo ghi chú 23/11/2026; quyền truy cập Enterprise tùy cài đặt&nbsp;quản&nbsp;trị</td><td>Tài khoản Google cá nhân; không áp dụng cho API hay tài khoản trường học và&nbsp;doanh&nbsp;nghiệp</td></tr></tbody></table>
+<p>Dữ kiện trong bảng lấy từ <a href="https://support.google.com/gemini/answer/16275805?hl=en">trang giới hạn của Gemini Apps</a>, <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ghi chú phát hành ChatGPT</a>, <a href="https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt">tài liệu kiểm soát dữ liệu của ChatGPT</a>, <a href="https://support.google.com/gemini/answer/13594961?hl=en">trung tâm quyền riêng tư của Gemini Apps</a> và <a href="https://developers.openai.com/api/docs/models">danh mục mô hình API của OpenAI</a>. Google lưu ý giới hạn Gemini Apps có thể thay đổi không báo trước, nên hãy kiểm lại nguồn ngay trước khi thử và trước khi&nbsp;xuất&nbsp;bản.</p>
+<p>Con số cửa sổ lớn chỉ cho biết giới hạn đầu vào, chưa cho biết mô hình có dùng đúng từng chi tiết trong tài liệu dài hay không. Cách kiểm đáng tin hơn là đặt một câu hỏi mà đáp án nằm ở giữa tài liệu thử rồi xem đầu ra có trích&nbsp;đúng&nbsp;không.</p>
+<h3>Khi nào phối hợp hai công cụ</h3>
+<p>Chỉ nên phân vai khi phép thử cho thấy hai công cụ đạt ở hai khâu khác nhau của cùng một quy trình, chẳng hạn một bên đạt ở khâu phân loại phản hồi và bên kia đạt ở khâu soạn bản nháp. Khi đó, hãy đặt hai công cụ nối tiếp theo từng khâu đã thử thay vì gắn nhãn một công cụ tốt hơn&nbsp;tuyệt&nbsp;đối.</p>
+<p>Chính sách dữ liệu của gói đang dùng cũng ảnh hưởng tới việc phối hợp: nếu một tài liệu không được phép nhập vào công cụ nào đó, khác biệt nhỏ về chất lượng không còn đáng cân nhắc. Điều kiện dữ liệu đi trước điểm số&nbsp;chất&nbsp;lượng.</p>
+<h2>Kiểm tra và lưu prompt dùng chung</h2>
+<p>Prompt dùng chung cần được lưu như một tài sản có phiên bản, chủ sở hữu, dữ liệu thử và lịch sử lỗi, chứ không phải một đoạn văn dán trong tin nhắn nhóm. Mỗi lần dùng vẫn phải kiểm dữ liệu, nguồn, định dạng và người duyệt, vì prompt tốt không thay được bước&nbsp;nghiệm&nbsp;thu.</p>
+<h3>Checklist nghiệm thu trước khi dùng</h3>
+<p>Bảy câu hỏi có hoặc không dưới đây giúp người duyệt nghiệm thu một đầu ra AI trong&nbsp;vài&nbsp;phút:</p>
+<ul>
+<li>Đầu ra có đúng mục tiêu đã giao và đúng người&nbsp;đọc&nbsp;không?</li>
+<li>Mọi nhận định có nằm trong dữ liệu đã cung cấp hoặc có nguồn đi&nbsp;kèm&nbsp;không?</li>
+<li>Con số và tên riêng đã được đối chiếu với nguồn&nbsp;gốc&nbsp;chưa?</li>
+<li>Phần thiếu dữ liệu có được đánh dấu thay vì điền cho&nbsp;đủ&nbsp;không?</li>
+<li>Đầu ra có lộ thông tin định danh hoặc dữ liệu chưa được phép&nbsp;dùng&nbsp;không?</li>
+<li>Cấu trúc và độ dài có khớp yêu cầu bàn&nbsp;giao&nbsp;không?</li>
+<li>Đã có người ký tên chịu trách nhiệm&nbsp;duyệt&nbsp;chưa?</li>
+</ul>
+<h3>Cách lưu phiên bản cho cả đội</h3>
+<p>Mỗi mẫu trong thư viện prompt nên có sáu trường: mã phiên bản; tác vụ và chủ sở hữu; công cụ, gói và ngày kiểm tra; biến đầu vào; tiêu chí đạt; nhật ký thay đổi. Hãy tổ chức thư viện theo tác vụ thay vì theo công cụ, để khi đổi công cụ vẫn giữ nguyên tiêu chí&nbsp;nghiệm&nbsp;thu.</p>
+<p><a href="https://developers.openai.com/api/docs/guides/prompt-engineering">OpenAI</a> khuyến nghị thêm dữ liệu thử đại diện, kiểm thử và bước đánh giá trước khi đổi prompt đang vận hành. Nguồn này viết cho môi trường phát triển phần mềm, nhưng đội marketing có thể lưu một bộ đầu vào mẫu cùng kết quả mong đợi rồi chạy lại mỗi khi mô hình, gói hoặc chính sách&nbsp;thay&nbsp;đổi.</p>
+<figure class="kb-fig"><img src="/assets/kb/cach-viet-prompt-hieu-qua/07-cach-viet-prompt-hieu-qua.webp" srcset="/assets/kb/cach-viet-prompt-hieu-qua/07-cach-viet-prompt-hieu-qua-800.webp 800w, /assets/kb/cach-viet-prompt-hieu-qua/07-cach-viet-prompt-hieu-qua.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Thẻ thư viện prompt dùng chung với mã phiên bản, chủ sở hữu, công cụ đã thử, tiêu chí đạt và nhật ký thay đổi" width="1600" height="900"><figcaption>Mỗi prompt dùng chung cần phiên bản, người chịu trách nhiệm và dữ liệu thử</figcaption></figure>
+<h3>Khi nào không nên dùng prompt mẫu</h3>
+<p>Không dùng nguyên prompt mẫu khi dữ liệu, mức rủi ro hoặc công cụ đã khác điều kiện mà mẫu được thử. Ví dụ, một prompt được kiểm trên mô tả khóa học không nên áp thẳng cho hợp đồng khách hàng, vì rủi ro sai sót và quy tắc dữ liệu&nbsp;đều&nbsp;khác.</p>
+<p>Cũng đừng dùng prompt mẫu khi chưa kiểm cài đặt dữ liệu của tài khoản. Tính đến tháng 11/2026 theo nguồn, <a href="https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt">tài liệu kiểm soát dữ liệu của OpenAI</a> ghi rằng ở không gian cá nhân ChatGPT Free, Plus và Pro, tùy chọn chia sẻ dữ liệu được bật mặc định; chính sách có thể khác theo tài khoản hoặc&nbsp;khu&nbsp;vực.</p>
+<!-- faq -->
+<h2>Kết luận</h2>
+<p>Cách viết prompt hiệu quả bắt đầu từ việc giao đúng việc và kết thúc ở khả năng nghiệm thu: năm phần giúp mô hình hiểu yêu cầu, còn tiêu chí đạt giúp người duyệt biết khi nào được dùng kết quả. Trong tuần này, hãy chọn một tác vụ marketing lặp lại, điền bảng năm phần, chạy ba lần trên dữ liệu đã ẩn danh và ghi lỗi vòng một vào nhật ký trước khi mở rộng sang tác&nbsp;vụ&nbsp;khác.</p>
+<p>Khi nhiều người cùng dùng AI trên nhiều tác vụ và mỗi người sửa prompt theo cách riêng, bài toán đã vượt quá việc chỉnh từng prompt lẻ, và cần một hệ thống thống nhất về dữ liệu, người duyệt và cách đo, như các bài trong <a href="/goc-kien-thuc/ai-marketing/">chuyên mục AI Marketing</a> trình bày. Nếu đội ngũ của bạn đang sửa cùng một lỗi ở nhiều bản nháp, lỗi đó nằm ở prompt, ở dữ liệu hay ở&nbsp;khâu&nbsp;duyệt?</p>
