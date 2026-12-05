@@ -1,4 +1,5 @@
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 # Trình thu thập của công cụ AI (GEO): cho phép đọc toàn bộ nội dung công khai để trích dẫn

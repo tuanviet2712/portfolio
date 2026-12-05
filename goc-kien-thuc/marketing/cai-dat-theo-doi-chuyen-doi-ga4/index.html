@@ -115,18 +115,7 @@
         "addressCountry": "VN"
       },
       "worksFor": {
-        "@type": "Organization",
-        "@id": "https://letuanviet.com/#taki-group",
-        "name": "TAKI Group",
-        "alternateName": "TAKI",
-        "legalName": "Công ty Cổ phần TAKI GROUP",
-        "url": "https://takigroup.vn/",
-        "description": "Công ty tư vấn và cố vấn doanh nghiệp tại Việt Nam",
-        "sameAs": [
-          "https://taki.vn/",
-          "https://www.facebook.com/takigroup.vn",
-          "https://www.facebook.com/takiacademy.daotaokinhdoanhtmdtai"
-        ]
+        "@id": "https://letuanviet.com/#taki-group"
       },
       "alumniOf": {
         "@type": "CollegeOrUniversity",
@@ -177,6 +166,28 @@
         "https://careerviet.vn/cb-vi/letuanviet",
         "https://github.com/tuanviet2712"
       ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://letuanviet.com/#taki-group",
+      "name": "TAKI Group",
+      "alternateName": "TAKI",
+      "legalName": "Công ty Cổ phần TAKI GROUP",
+      "url": "https://takigroup.vn/",
+      "description": "Công ty tư vấn và cố vấn doanh nghiệp tại Việt Nam",
+      "sameAs": [
+        "https://www.facebook.com/takigroup.vn",
+        "https://www.facebook.com/takiacademy.daotaokinhdoanhtmdtai"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://letuanviet.com/goc-kien-thuc/marketing/#webpage",
+      "url": "https://letuanviet.com/goc-kien-thuc/marketing/",
+      "name": "Marketing",
+      "isPartOf": {
+        "@id": "https://letuanviet.com/#website"
+      }
     },
     {
       "@type": "WebPage",
@@ -368,63 +379,6 @@
       ]
     },
     {
-      "@type": "HowTo",
-      "@id": "https://letuanviet.com/goc-kien-thuc/marketing/cai-dat-theo-doi-chuyen-doi-ga4/#howto",
-      "name": "Quy trình cài đặt theo dõi chuyển đổi trên Google Analytics 4",
-      "description": "Hướng dẫn từng bước thiết lập sự kiện chuyển đổi biểu mẫu trên Google Analytics 4 thông qua trang xác nhận hoặc Google Tag Manager, kèm kiểm thử bằng DebugView và đối chiếu CRM.",
-      "inLanguage": "vi-VN",
-      "isPartOf": {
-        "@id": "https://letuanviet.com/goc-kien-thuc/marketing/cai-dat-theo-doi-chuyen-doi-ga4/#webpage"
-      },
-      "image": {
-        "@id": "https://letuanviet.com/goc-kien-thuc/marketing/cai-dat-theo-doi-chuyen-doi-ga4/#primaryimage"
-      },
-      "step": [
-        {
-          "@type": "HowToStep",
-          "position": 1,
-          "name": "Xác định URL trang xác nhận gửi biểu mẫu",
-          "text": "Truy cập vào trang đích trên website, điền thông tin thử nghiệm vào biểu mẫu đăng ký và nhấn gửi để quan sát đường dẫn xuất hiện trên thanh địa chỉ trình duyệt. Bạn cần ghi lại phần đường dẫn cố định đặc trưng của trang xác nhận gửi biểu mẫu (ví dụ /cam-on-dang-ky/ ) và kiểm tra chắc chắn khách không thể mở trang này từ thanh thực đơn.",
-          "url": "https://letuanviet.com/goc-kien-thuc/marketing/cai-dat-theo-doi-chuyen-doi-ga4/#buoc-1-xac-dinh-url-trang-xac-nhan-gui-bieu-mau"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 2,
-          "name": "Tạo sự kiện chuyển đổi từ page_view",
-          "text": "Mở giao diện quản trị Google Analytics 4, đi tới mục Admin (Quản trị) , chọn Data display (Hiển thị dữ liệu) , nhấp vào Events (Sự kiện) rồi nhấn nút Create event (Tạo sự kiện) . Tính đến tháng 11/2026 theo tài liệu năm 2024 đến 2026 của Google Analytics Help , quản trị viên có thể tạo sự kiện chuyển đổi mới trực tiếp từ sự kiện đang thu thập trên luồng web.",
-          "url": "https://letuanviet.com/goc-kien-thuc/marketing/cai-dat-theo-doi-chuyen-doi-ga4/#buoc-2-tao-su-kien-chuyen-doi-tu-page-view"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 3,
-          "name": "Bật key event và thêm value, currency",
-          "text": "Để gán giá trị kinh tế ước tính cho mỗi lượt đăng ký, ngay tại bảng tạo sự kiện ở bước trên, bạn mở mục cấu hình tham số và thêm hai tham số value (giá trị số) cùng currency (loại tiền tệ). Tính đến tháng 11/2026 theo quy định năm 2024 đến 2026 của Google Analytics Help , khi khai báo value , bạn bắt buộc điền kèm currency theo mã 3 chữ cái chuẩn ISO 4217 như VND hoặc USD .",
-          "url": "https://letuanviet.com/goc-kien-thuc/marketing/cai-dat-theo-doi-chuyen-doi-ga4/#buoc-3-bat-key-event-va-them-value-currency"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 4,
-          "name": "Bắt biến form_id và điều kiện gửi thật",
-          "text": "Đăng nhập vào không gian làm việc của Google Tag Manager, bạn mở mục Variables (Biến) ở thanh bên trái rồi nhấn nút định cấu hình trong khối biến dựng sẵn. Tính đến tháng 11/2026 theo tài liệu năm 2024 đến 2026 của Google Tag Manager Help , vùng chứa web cung cấp nhóm biến biểu mẫu gồm Form Element, Form Classes, Form ID, Form Target, Form Text và Form URL để lọc đúng biểu mẫu.",
-          "url": "https://letuanviet.com/goc-kien-thuc/marketing/cai-dat-theo-doi-chuyen-doi-ga4/#buoc-1-bat-bien-form-id-va-dieu-kien-gui-that"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 5,
-          "name": "Tạo trình kích hoạt và gắn thẻ sự kiện",
-          "text": "Trong giao diện GTM, bạn mở mục Triggers (Trình kích hoạt) , nhấn tạo mới và chọn loại Form Submission (Gửi biểu mẫu) . Tính đến tháng 11/2026 theo tài liệu năm 2024 đến 2026 của Google Tag Manager Help , tùy chọn Check Validation giúp thẻ chỉ nổ khi biểu mẫu hợp lệ, còn Wait for Tags giúp tạm giữ việc gửi cho tới khi các thẻ kích hoạt xong hoặc hết thời gian chờ.",
-          "url": "https://letuanviet.com/goc-kien-thuc/marketing/cai-dat-theo-doi-chuyen-doi-ga4/#buoc-2-tao-trinh-kich-hoat-va-gan-the-su-kien"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 6,
-          "name": "Xác minh bằng GTM Preview và DebugView",
-          "text": "Trước khi xuất bản vùng chứa, bạn cần kiểm thử luồng dữ liệu trên môi trường trình duyệt web máy tính và di động theo quy trình rà soát tháng 11/2026. Theo tài liệu cập nhật giai đoạn 2024 đến 2026 của Google Tag Manager Help , chế độ Xem trước qua Google Tag Assistant cho phép duyệt website thật đang gắn mã vùng chứa để xác nhận trình kích hoạt, biến và thẻ hoạt động đúng trước khi phát hành.",
-          "url": "https://letuanviet.com/goc-kien-thuc/marketing/cai-dat-theo-doi-chuyen-doi-ga4/#buoc-3-xac-minh-bang-gtm-preview-va-debugview"
-        }
-      ]
-    },
-    {
       "@type": "FAQPage",
       "@id": "https://letuanviet.com/goc-kien-thuc/marketing/cai-dat-theo-doi-chuyen-doi-ga4/#faq",
       "isPartOf": {
@@ -551,7 +505,7 @@
           <div class="kbdd__intro">
             <p class="kbdd__title" data-en="Knowledge Hub">Góc kiến thức</p>
             <p class="kbdd__desc" data-en="Marketing insights, AI tools, and real project lessons that turn strategy into measurable growth.">Góc nhìn Marketing, ứng dụng AI và bài học thực chiến giúp biến chiến lược thành hệ thống tăng trưởng.</p>
-            <div class="kbdd__by"><img src="../../../assets/kb/le-tuan-viet.webp" alt="" width="38" height="38" loading="lazy" decoding="async"><span><b>Lê Tuấn Việt</b><small>Marketing Leader</small></span></div>
+            <div class="kbdd__by"><img src="../../../assets/kb/le-tuan-viet.webp" alt="Lê Tuấn Việt" width="38" height="38" loading="lazy" decoding="async"><span><b>Lê Tuấn Việt</b><small>Marketing Leader</small></span></div>
             <a class="kbdd__all" href="../../../goc-kien-thuc/"><span data-en="View all articles">Xem tất cả bài viết</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
           <div class="kbdd__main">
@@ -622,7 +576,7 @@
             </header>
 
 <figure class="kb-art__cover">
-              <picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4-320.webp 320w, https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4-640.webp 640w, https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4.webp 1200w, https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4-1600.webp 1600w" sizes="(min-width: 840px) 760px, 100vw"><img src="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4.jpg" alt="Sơ đồ quy trình cài đặt theo dõi chuyển đổi trên Google Analytics 4 từ biểu mẫu website qua GTM đến đối chiếu CRM" width="1200" height="630" decoding="async" fetchpriority="high"></picture>
+              <picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4-320.webp 320w, https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4-640.webp 640w, https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4.webp 1200w, https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4-1600.webp 1600w" sizes="(min-width: 840px) 760px, 100vw"><img src="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4.jpg" alt="Sơ đồ quy trình cài đặt theo dõi chuyển đổi trên Google Analytics 4 từ biểu mẫu website qua GTM đến đối chiếu CRM" width="1200" height="630" loading="eager" decoding="async" fetchpriority="high"></picture>
               <figcaption>Kết nối cấu hình key event trên GA4, kiểm thử DebugView và đối chiếu dữ liệu thực tế trên CRM cho doanh nghiệp</figcaption>
             </figure>
 
@@ -684,7 +638,7 @@
 <p class="kb-out"><strong>Đầu ra:</strong> Một chuỗi đường dẫn URL cố định, tách biệt (như <code>/cam-on-dang-ky/</code>) hoặc biểu thức RegEx chỉ xuất hiện khi người dùng đã gửi biểu mẫu&nbsp;thành&nbsp;công.</p>
 <h3 id="buoc-2-tao-su-kien-chuyen-doi-tu-page-view" class="kb-h3-step">Bước 2: Tạo sự kiện chuyển đổi từ page_view</h3>
 <p>Mở giao diện quản trị Google Analytics 4, đi tới mục <strong>Admin (Quản trị)</strong>, chọn <strong>Data display (Hiển thị dữ liệu)</strong>, nhấp vào <strong>Events (Sự kiện)</strong> rồi nhấn nút <strong>Create event (Tạo sự kiện)</strong>. Tính đến tháng 11/2026 theo tài liệu năm 2024 đến 2026 của <a href="https://support.google.com/analytics/answer/10085872" target="_blank" rel="noopener">Google Analytics Help</a>, quản trị viên có thể tạo sự kiện chuyển đổi mới trực tiếp từ sự kiện đang thu thập trên&nbsp;luồng&nbsp;web.</p>
-<figure class="kb-fig"><img loading="lazy" decoding="async" src="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/03-cai-dat-theo-doi-chuyen-doi-ga4.webp" srcset="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/03-cai-dat-theo-doi-chuyen-doi-ga4-800.webp 800w, https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/03-cai-dat-theo-doi-chuyen-doi-ga4.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Minh họa cấu hình tạo sự kiện chuyển đổi dang_ky_form_thanh_cong từ page_view và page_location trên giao diện Google Analytics 4" width="1600" height="900"><figcaption>Thiết lập điều kiện khớp event_name bằng page_view và page_location chứa đường dẫn trang cảm ơn trong GA4</figcaption></figure>
+<figure class="kb-fig"><img loading="lazy" decoding="async" src="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/03-cai-dat-theo-doi-chuyen-doi-ga4.webp" srcset="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/03-cai-dat-theo-doi-chuyen-doi-ga4-800.webp 800w, https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/03-cai-dat-theo-doi-chuyen-doi-ga4.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Minh họa cấu hình tạo sự kiện chuyển đổi dang_ky_form_thanh_cong từ page_view và page_location trên giao diện Google" width="1600" height="900"><figcaption>Thiết lập điều kiện khớp event_name bằng page_view và page_location chứa đường dẫn trang cảm ơn trong GA4</figcaption></figure>
 <p>Tại ô tên sự kiện tùy chỉnh (<strong>Custom event name</strong>), bạn điền chuỗi <code>dang_ky_form_thanh_cong</code> đã thống nhất từ bước chuẩn bị. Dưới phần điều kiện khớp (<strong>Matching conditions</strong>), hãy đặt dòng đầu là <code>event_name</code> bằng <code>page_view</code> và dòng thứ hai là <code>page_location</code> chứa đường dẫn <code>/cam-on-dang-ky/</code>, rồi nhấn nút tạo ở góc trên&nbsp;bên&nbsp;phải.</p>
 <p class="kb-out"><strong>Đầu ra:</strong> Sự kiện <code>dang_ky_form_thanh_cong</code> xuất hiện trong danh sách sự kiện tùy chỉnh với đúng điều kiện lọc theo lượt xem trang và đường dẫn&nbsp;trang&nbsp;đích.</p>
 <h3 id="buoc-3-bat-key-event-va-them-value-currency" class="kb-h3-step">Bước 3: Bật key event và thêm value, currency</h3>
@@ -693,7 +647,7 @@
 <p class="kb-out"><strong>Đầu ra:</strong> Sự kiện đăng ký biểu mẫu hiển thị trạng thái đang bật trong danh sách Key events và ghi nhận kèm đủ cặp tham số tiền tệ trong&nbsp;DebugView.</p>
 
 <aside class="kb-cta kb-cta--mid" aria-label="Trao đổi với Lê Tuấn Việt">
-  <img class="kb-cta__ava" src="../../../assets/kb/le-tuan-viet.webp" alt="" width="52" height="52" loading="lazy" decoding="async">
+  <img class="kb-cta__ava" src="../../../assets/kb/le-tuan-viet.webp" alt="Lê Tuấn Việt" width="52" height="52" loading="lazy" decoding="async">
   <div class="kb-cta__txt">
     <p class="kb-cta__t">Báo cáo GA4 đang đếm trùng chuyển đổi ảo?</p>
     <p class="kb-cta__d">Nhắn tôi để rà soát lại cấu hình thẻ và phễu đo</p>
@@ -709,13 +663,13 @@
 <p class="kb-out"><strong>Đầu ra:</strong> Xác nhận sự kiện gửi biểu mẫu có phát sinh trên màn hình Tag Assistant và ghi lại được mã định danh Form ID riêng của biểu mẫu&nbsp;đăng&nbsp;ký.</p>
 <h3 id="buoc-2-tao-trinh-kich-hoat-va-gan-the-su-kien" class="kb-h3-step">Bước 2: Tạo trình kích hoạt và gắn thẻ sự kiện</h3>
 <p>Trong giao diện GTM, bạn mở mục <strong>Triggers (Trình kích hoạt)</strong>, nhấn tạo mới và chọn loại <strong>Form Submission (Gửi biểu mẫu)</strong>. Tính đến tháng 11/2026 theo tài liệu năm 2024 đến 2026 của <a href="https://support.google.com/tagmanager/answer/7679316" target="_blank" rel="noopener">Google Tag Manager Help</a>, tùy chọn <strong>Check Validation</strong> giúp thẻ chỉ nổ khi biểu mẫu hợp lệ, còn <strong>Wait for Tags</strong> giúp tạm giữ việc gửi cho tới khi các thẻ kích hoạt xong hoặc hết thời&nbsp;gian&nbsp;chờ.</p>
-<figure class="kb-fig"><img loading="lazy" decoding="async" src="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/04-cai-dat-theo-doi-chuyen-doi-ga4.webp" srcset="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/04-cai-dat-theo-doi-chuyen-doi-ga4-800.webp 800w, https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/04-cai-dat-theo-doi-chuyen-doi-ga4.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Sơ đồ liên kết giữa biến Form ID, trình kích hoạt Form Submission có bật Check Validation và thẻ sự kiện GA4 trong Google Tag Manager" width="1600" height="900"><figcaption>Cơ chế phối hợp giữa biến Form ID, trình kích hoạt gửi biểu mẫu hợp lệ và thẻ sự kiện GA4 trên Google Tag Manager</figcaption></figure>
+<figure class="kb-fig"><img loading="lazy" decoding="async" src="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/04-cai-dat-theo-doi-chuyen-doi-ga4.webp" srcset="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/04-cai-dat-theo-doi-chuyen-doi-ga4-800.webp 800w, https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/04-cai-dat-theo-doi-chuyen-doi-ga4.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Sơ đồ liên kết giữa biến Form ID, trình kích hoạt Form Submission có bật Check Validation và thẻ sự kiện GA4 trong" width="1600" height="900"><figcaption>Cơ chế phối hợp giữa biến Form ID, trình kích hoạt gửi biểu mẫu hợp lệ và thẻ sự kiện GA4 trên Google Tag Manager</figcaption></figure>
 <p>Bạn đánh dấu chọn cả hai ô đợi thẻ và kiểm tra hợp lệ, đặt điều kiện kích hoạt cho một số biểu mẫu khi biến Form ID khớp mã định danh vừa lấy rồi lưu lại. Tiếp theo, bạn vào mục <strong>Tags (Thẻ)</strong> để tạo thẻ sự kiện GA4 mới, điền mã đo lường, nhập tên sự kiện đăng ký biểu mẫu và gắn trình kích hoạt&nbsp;vừa&nbsp;tạo.</p>
 <p>Lưu ý kỹ thuật: một số biểu mẫu tự viết mã riêng hoặc nhúng từ bên thứ ba trên các <a href="../../../goc-kien-thuc/marketing/template-site-la-gi/">mẫu giao diện website</a> có sẵn sẽ không tự phát sinh sự kiện gửi biểu mẫu mặc định. Khi đó, bạn cần đổi sang trình kích hoạt theo dõi hiển thị phần tử (<strong>Element Visibility</strong>) để bắt thông báo hoàn tất, hoặc nhờ kỹ thuật đẩy sự kiện qua dataLayer (lớp dữ liệu trung gian) từ&nbsp;mã&nbsp;nguồn.</p>
 <p class="kb-out"><strong>Đầu ra:</strong> Hoàn tất một trình kích hoạt gửi biểu mẫu đã khóa theo mã Form ID kèm điều kiện kiểm tra hợp lệ và nối vào thẻ sự kiện&nbsp;trên&nbsp;GA4.</p>
 <h3 id="buoc-3-xac-minh-bang-gtm-preview-va-debugview" class="kb-h3-step">Bước 3: Xác minh bằng GTM Preview và DebugView</h3>
 <p>Trước khi xuất bản vùng chứa, bạn cần kiểm thử luồng dữ liệu trên môi trường trình duyệt web máy tính và di động theo quy trình rà soát tháng 11/2026. Theo tài liệu cập nhật giai đoạn 2024 đến 2026 của <a href="https://support.google.com/tagmanager/answer/6107056" target="_blank" rel="noopener">Google Tag Manager Help</a>, chế độ Xem trước qua Google Tag Assistant cho phép duyệt website thật đang gắn mã vùng chứa để xác nhận trình kích hoạt, biến và thẻ hoạt động đúng trước khi&nbsp;phát&nbsp;hành.</p>
-<figure class="kb-fig"><img loading="lazy" decoding="async" src="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/05-cai-dat-theo-doi-chuyen-doi-ga4.webp" srcset="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/05-cai-dat-theo-doi-chuyen-doi-ga4-800.webp 800w, https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/05-cai-dat-theo-doi-chuyen-doi-ga4.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Sơ đồ đối chiếu kiểm thử kép giữa trạng thái Tags Fired trên Google Tag Assistant và dòng thời gian sự kiện trên GA4 DebugView" width="1600" height="900"><figcaption>Kiểm chứng đồng thời thẻ kích hoạt trên GTM Preview và tín hiệu sự kiện quan trọng hiển thị trong GA4 DebugView</figcaption></figure>
+<figure class="kb-fig"><img loading="lazy" decoding="async" src="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/05-cai-dat-theo-doi-chuyen-doi-ga4.webp" srcset="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/05-cai-dat-theo-doi-chuyen-doi-ga4-800.webp 800w, https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/05-cai-dat-theo-doi-chuyen-doi-ga4.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Sơ đồ đối chiếu kiểm thử kép giữa trạng thái Tags Fired trên Google Tag Assistant và dòng thời gian sự kiện trên GA4" width="1600" height="900"><figcaption>Kiểm chứng đồng thời thẻ kích hoạt trên GTM Preview và tín hiệu sự kiện quan trọng hiển thị trong GA4 DebugView</figcaption></figure>
 <p>Hãy mở lại chế độ <strong>Preview</strong> trên GTM, gửi thử biểu mẫu hợp lệ và kiểm tra thẻ sự kiện GA4 đã nằm trong mục thẻ đã kích hoạt hay chưa. Tiếp theo, bạn vào mục <strong>DebugView</strong> trên GA4 để xác nhận sự kiện đăng ký biểu mẫu chỉ nổ một lần kèm sự kiện <code>session_start</code> trong phiên hiện tại, rồi nhấn xuất bản trên GTM và bật đánh dấu&nbsp;key&nbsp;event.</p>
 <p class="kb-out"><strong>Đầu ra:</strong> Phiên bản GTM đã được xuất bản chính thức trên môi trường web thật và sự kiện đăng ký hiển thị xanh lá theo thời gian thực trong&nbsp;DebugView.</p>
 
@@ -727,7 +681,7 @@
 <h2 id="ba-loi-gay-bao-cao-ao-va-cach-chan-dem-trung">Ba lỗi gây báo cáo ảo và cách chặn đếm trùng</h2>
 <p>Ba nguyên nhân chính gây ra tình trạng báo cáo chuyển đổi ảo trên Google Analytics 4 là bắt sự kiện theo thao tác nhấn nút gửi thay vì gửi thành công, người dùng tải lại trang cảm ơn trên trình duyệt và cài trùng thẻ giữa GA4 với GTM. Xử lý tận gốc các điểm nghẽn này là điều kiện tiên quyết để hạn chế báo&nbsp;cáo&nbsp;ảo.</p>
 <p>Tại sao đã thấy sự kiện nổ xanh trong DebugView mà cuối kỳ số liệu vẫn vênh lớn so với thực tế? Nút thắt nằm ở chỗ công cụ chỉ làm đúng mệnh lệnh kỹ thuật bạn giao: nếu điều kiện chặn lỏng lẻo, mọi thao tác bấm nhầm hoặc mở lại tab trình duyệt trên điện thoại đều bị quy thành khách hàng&nbsp;tiềm&nbsp;năng.</p>
-<figure class="kb-fig"><img loading="lazy" decoding="async" src="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/06-cai-dat-theo-doi-chuyen-doi-ga4.webp" srcset="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/06-cai-dat-theo-doi-chuyen-doi-ga4-800.webp 800w, https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/06-cai-dat-theo-doi-chuyen-doi-ga4.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Infographic so sánh lỗi gắn trình kích hoạt nhấp chuột gây chuyển đổi ảo với cách gắn trình kích hoạt gửi biểu mẫu hợp lệ trên GTM" width="1600" height="900"><figcaption>Đối chiếu cơ chế phát sinh chuyển đổi ảo khi dùng Click Trigger và cách chặn đếm sai bằng Check Validation</figcaption></figure>
+<figure class="kb-fig"><img loading="lazy" decoding="async" src="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/06-cai-dat-theo-doi-chuyen-doi-ga4.webp" srcset="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/06-cai-dat-theo-doi-chuyen-doi-ga4-800.webp 800w, https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/06-cai-dat-theo-doi-chuyen-doi-ga4.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Infographic so sánh lỗi gắn trình kích hoạt nhấp chuột gây chuyển đổi ảo với cách gắn trình kích hoạt gửi biểu mẫu hợp" width="1600" height="900"><figcaption>Đối chiếu cơ chế phát sinh chuyển đổi ảo khi dùng Click Trigger và cách chặn đếm sai bằng Check Validation</figcaption></figure>
 <h3 id="cau-hinh-dem-mot-lan-moi-phien-va-doi-tuong">Cấu hình đếm một lần mỗi phiên và đối tượng</h3>
 <p>Với sự kiện mua hàng thương mại điện tử, mỗi lần thanh toán là một đơn mới nên chế độ đếm mặc định <strong>Once per event (Mỗi lần sự kiện)</strong> là hợp lý. Ngược lại, với biểu mẫu đăng ký tư vấn, một khách hàng gửi lặp hai lần hoặc tải lại trang xác nhận trong cùng một lần truy cập vẫn chỉ là một đầu mối liên hệ cần&nbsp;ghi&nbsp;nhận.</p>
 <p>Để chặn đếm lặp, bạn vào mục <strong>Key events</strong> trong phần Quản trị GA4, mở tùy chọn ở dòng sự kiện đăng ký biểu mẫu và chọn thay đổi phương pháp đếm. Tại đây, hãy chuyển chế độ từ đếm mỗi lần phát sinh sang <strong>Once per session (Một lần mỗi phiên)</strong> rồi lưu lại để hệ thống bỏ qua các lượt bắn trùng trong&nbsp;cùng&nbsp;phiên.</p>
@@ -769,7 +723,7 @@
   <li><strong>Dữ liệu trùng lặp hoặc thông tin rác:</strong> Nhiều phiên truy cập khác nhau của cùng một người dùng trên điện thoại và máy tính sẽ tạo ra nhiều sự kiện trên GA4, nhưng CRM sẽ gộp chung theo một số&nbsp;điện&nbsp;thoại.</li>
   <li><strong>Độ lệch về cách quy kết nguồn:</strong> Nhiều khách hàng xem quảng cáo trên mạng xã hội, gửi đường dẫn qua tin nhắn riêng tư rồi mới mở trình duyệt đăng ký; lúc này bạn cần hiểu rõ <a href="../../../goc-kien-thuc/marketing/dark-social-la-gi/">nguồn direct traffic và dark social</a> để đánh giá đúng kênh&nbsp;đầu&nbsp;phễu.</li>
 </ul>
-<figure class="kb-fig"><img loading="lazy" decoding="async" src="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/07-cai-dat-theo-doi-chuyen-doi-ga4.webp" srcset="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/07-cai-dat-theo-doi-chuyen-doi-ga4-800.webp 800w, https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/07-cai-dat-theo-doi-chuyen-doi-ga4.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Sơ đồ đối chiếu các tầng dữ liệu từ kiểm thử GA4 DebugView, báo cáo Key events đến danh sách khách hàng tiềm năng đạt chuẩn trên CRM" width="1600" height="900"><figcaption>Quy trình đối chiếu các tầng dữ liệu giữa công cụ phân tích web và hệ thống quản lý khách hàng của bộ phận bán hàng</figcaption></figure>
+<figure class="kb-fig"><img loading="lazy" decoding="async" src="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/07-cai-dat-theo-doi-chuyen-doi-ga4.webp" srcset="https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/07-cai-dat-theo-doi-chuyen-doi-ga4-800.webp 800w, https://img.letuanviet.com/kb/cai-dat-theo-doi-chuyen-doi-ga4/28c041c691/cai-dat-theo-doi-chuyen-doi-ga4/07-cai-dat-theo-doi-chuyen-doi-ga4.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Sơ đồ đối chiếu các tầng dữ liệu từ kiểm thử GA4 DebugView, báo cáo Key events đến danh sách khách hàng tiềm năng đạt" width="1600" height="900"><figcaption>Quy trình đối chiếu các tầng dữ liệu giữa công cụ phân tích web và hệ thống quản lý khách hàng của bộ phận bán hàng</figcaption></figure>
 <p>Trong vận hành thực tế, việc chuẩn hóa luồng thu thập và định nghĩa dữ liệu khách hàng quyết định trực tiếp đến hiệu quả ngân sách. Chẳng hạn, trong dự án cố vấn Marketing cho Hệ thống Y Đa khoa TOMEC (tháng 8/2025 đến tháng 8/2026) do tôi phụ trách, việc tối ưu hệ thống đã giúp tăng 40% khách hàng tiềm năng và giảm 54% CPL (chi phí trên một khách hàng tiềm năng), từ 1,2 triệu xuống 550.000 đồng&nbsp;mỗi&nbsp;data. Với quảng cáo Facebook, <a href="../../../goc-kien-thuc/marketing/nguong-thanh-toan-facebook/">ngưỡng thanh toán Facebook</a> quyết định thời điểm Meta thu tiền, tách biệt với ngân sách.</p>
 <p>Khi toàn bộ <a href="../../../goc-kien-thuc/marketing/zero-party-data-va-first-party-data/">dữ liệu first-party thu từ biểu mẫu</a> được gắn nhãn nguồn rõ ràng và đối chiếu hàng tuần với phản hồi của đội bán hàng, bạn sẽ biết chính xác chiến dịch nào mang về doanh thu thật. Mọi quyết định phân bổ ngân sách đều cần dựa trên chi phí tạo ra một khách hàng đạt chuẩn trên CRM thay vì chỉ nhìn vào cột sự kiện&nbsp;trên&nbsp;GA4.</p>
 
@@ -812,7 +766,7 @@
               <img class="kb-authorbox__photo" src="../../../assets/kb/le-tuan-viet.webp" alt="Lê Tuấn Việt, Marketing Leader tại TAKI Group" width="96" height="96" loading="lazy" decoding="async">
               <div class="kb-authorbox__body">
                 <p class="kb-authorbox__name">Lê Tuấn Việt <svg aria-hidden="true"><use href="#i-verified"/></svg></p>
-                <p class="kb-authorbox__role">Marketing Leader tại <a href="https://taki.vn" target="_blank" rel="noopener">TAKI Group</a></p>
+                <p class="kb-authorbox__role">Marketing Leader tại <a href="https://takigroup.vn/" target="_blank" rel="noopener">TAKI Group</a></p>
                 <p class="kb-authorbox__slogan"><b class="kb-authorbox__pos">Marketing &amp; Growth Architect</b>Biến chiến lược thành hệ thống. Biến hệ thống thành tăng trưởng.</p>
                 <p class="kb-authorbox__bio"><a href="../../../">Lê Tuấn Việt</a> có hơn 4 năm kinh nghiệm trong Marketing, từng tư vấn chiến lược cho hơn 200 doanh nghiệp SME. Anh bắt đầu từ bài toán kinh doanh, chuyển mục tiêu thành kế hoạch, quy trình triển khai và hệ thống KPI rõ ràng. Từ đó, các hoạt động Marketing được phối hợp, đo lường và tối ưu để tạo ra tăng trưởng bền vững.</p>
                 <div class="kb-authorbox__links">
@@ -862,11 +816,11 @@
               <section class="kb-side__box" aria-labelledby="kb-side-new">
                 <p class="kb-side__t" id="kb-side-new">Kiến thức mới</p>
                 <ul class="kb-side__posts">
-                <li><a class="kb-side__post" href="../../../goc-kien-thuc/marketing/buzz-marketing-la-gi/"><span class="kb-side__img"><img src="https://img.letuanviet.com/kb/buzz-marketing-la-gi/102dcd2396/buzz-marketing-la-gi-320.webp" alt="" width="320" height="168" loading="lazy" decoding="async"></span><span class="kb-side__txt"><b title="Buzz Marketing là gì, cách làm cho SME"><span>Buzz Marketing là gì,</span> <span>cách làm cho SME</span></b><small><time datetime="2026-11-13">13/11/2026</time></small></span></a></li>
-                <li><a class="kb-side__post" href="../../../goc-kien-thuc/du-an-va-bai-hoc/chien-luoc-marketing-cua-highlands-coffee/"><span class="kb-side__img"><img src="https://img.letuanviet.com/kb/chien-luoc-marketing-cua-highlands-coffee/65bfa13726/chien-luoc-marketing-cua-highlands-coffee-320.webp" alt="" width="320" height="168" loading="lazy" decoding="async"></span><span class="kb-side__txt"><b title="Chiến lược marketing của Highlands Coffee: 7P"><span>Chiến lược marketing của</span> <span>Highlands Coffee: 7P</span></b><small><time datetime="2026-11-12">12/11/2026</time></small></span></a></li>
-                <li><a class="kb-side__post" href="../../../goc-kien-thuc/du-an-va-bai-hoc/chien-luoc-marketing-cua-kfc/"><span class="kb-side__img"><img src="https://img.letuanviet.com/kb/chien-luoc-marketing-cua-kfc/0ad685243e/chien-luoc-marketing-cua-kfc-320.webp" alt="" width="320" height="168" loading="lazy" decoding="async"></span><span class="kb-side__txt"><b title="Chiến lược marketing của KFC và cơ chế 7P"><span>Chiến lược marketing</span> <span>của KFC và cơ chế 7P</span></b><small><time datetime="2026-11-12">12/11/2026</time></small></span></a></li>
-                <li><a class="kb-side__post" href="../../../goc-kien-thuc/du-an-va-bai-hoc/chien-luoc-marketing-cua-th-true-milk/"><span class="kb-side__img"><img src="https://img.letuanviet.com/kb/chien-luoc-marketing-cua-th-true-milk/4f3f4fd5fa/chien-luoc-marketing-cua-th-true-milk-320.webp" alt="" width="320" height="168" loading="lazy" decoding="async"></span><span class="kb-side__txt"><b title="Chiến lược marketing của TH true MILK và hệ 4P"><span>Chiến lược marketing của</span> <span>TH true MILK và hệ 4P</span></b><small><time datetime="2026-11-12">12/11/2026</time></small></span></a></li>
-                <li><a class="kb-side__post" href="../../../goc-kien-thuc/du-an-va-bai-hoc/chien-luoc-marketing-cua-omo/"><span class="kb-side__img"><img src="https://img.letuanviet.com/kb/chien-luoc-marketing-cua-omo/d7d0576a35/chien-luoc-marketing-cua-omo-320.webp" alt="" width="320" height="168" loading="lazy" decoding="async"></span><span class="kb-side__txt"><b title="Chiến lược marketing của OMO và cơ chế 4P"><span>Chiến lược marketing</span> <span>của OMO và cơ chế 4P</span></b><small><time datetime="2026-11-11">11/11/2026</time></small></span></a></li>
+                <li><a class="kb-side__post" href="../../../goc-kien-thuc/marketing/buzz-marketing-la-gi/"><span class="kb-side__img"><img src="https://img.letuanviet.com/kb/buzz-marketing-la-gi/102dcd2396/buzz-marketing-la-gi-320.webp" alt="Sơ đồ cơ chế Buzz Marketing từ tác nhân mồi lửa, bộ lọc rủi ro thương hiệu đến phễu thu khách hàng tiềm năng đạt" width="320" height="168" loading="lazy" decoding="async"></span><span class="kb-side__txt"><b title="Buzz Marketing là gì, cách làm cho SME"><span>Buzz Marketing là gì,</span> <span>cách làm cho SME</span></b><small><time datetime="2026-11-13">13/11/2026</time></small></span></a></li>
+                <li><a class="kb-side__post" href="../../../goc-kien-thuc/du-an-va-bai-hoc/chien-luoc-marketing-cua-highlands-coffee/"><span class="kb-side__img"><img src="https://img.letuanviet.com/kb/chien-luoc-marketing-cua-highlands-coffee/65bfa13726/chien-luoc-marketing-cua-highlands-coffee-320.webp" alt="Sơ đồ hệ thống 7P trong chiến lược marketing của Highlands Coffee kết nối mặt bằng góc phố, thực đơn ba trụ cột và" width="320" height="168" loading="lazy" decoding="async"></span><span class="kb-side__txt"><b title="Chiến lược marketing của Highlands Coffee: 7P"><span>Chiến lược marketing của</span> <span>Highlands Coffee: 7P</span></b><small><time datetime="2026-11-12">12/11/2026</time></small></span></a></li>
+                <li><a class="kb-side__post" href="../../../goc-kien-thuc/du-an-va-bai-hoc/chien-luoc-marketing-cua-kfc/"><span class="kb-side__img"><img src="https://img.letuanviet.com/kb/chien-luoc-marketing-cua-kfc/0ad685243e/chien-luoc-marketing-cua-kfc-320.webp" alt="Sơ đồ chiến lược marketing của KFC tại Việt Nam kết nối thực đơn bản địa hóa, thang giá combo và hệ thống dịch vụ" width="320" height="168" loading="lazy" decoding="async"></span><span class="kb-side__txt"><b title="Chiến lược marketing của KFC và cơ chế 7P"><span>Chiến lược marketing</span> <span>của KFC và cơ chế 7P</span></b><small><time datetime="2026-11-12">12/11/2026</time></small></span></a></li>
+                <li><a class="kb-side__post" href="../../../goc-kien-thuc/du-an-va-bai-hoc/chien-luoc-marketing-cua-th-true-milk/"><span class="kb-side__img"><img src="https://img.letuanviet.com/kb/chien-luoc-marketing-cua-th-true-milk/4f3f4fd5fa/chien-luoc-marketing-cua-th-true-milk-320.webp" alt="Sơ đồ chiến lược marketing của TH true MILK kết nối vùng nguyên liệu sữa tươi sạch, hệ thống 4P và chuỗi cửa hàng" width="320" height="168" loading="lazy" decoding="async"></span><span class="kb-side__txt"><b title="Chiến lược marketing của TH true MILK và hệ 4P"><span>Chiến lược marketing của</span> <span>TH true MILK và hệ 4P</span></b><small><time datetime="2026-11-12">12/11/2026</time></small></span></a></li>
+                <li><a class="kb-side__post" href="../../../goc-kien-thuc/du-an-va-bai-hoc/chien-luoc-marketing-cua-omo/"><span class="kb-side__img"><img src="https://img.letuanviet.com/kb/chien-luoc-marketing-cua-omo/d7d0576a35/chien-luoc-marketing-cua-omo-320.webp" alt="Sơ đồ cấu trúc chiến lược marketing của OMO kết nối định vị cảm xúc Ngại gì vết bẩn với hệ thống 4P và túi vòi OMO" width="320" height="168" loading="lazy" decoding="async"></span><span class="kb-side__txt"><b title="Chiến lược marketing của OMO và cơ chế 4P"><span>Chiến lược marketing</span> <span>của OMO và cơ chế 4P</span></b><small><time datetime="2026-11-11">11/11/2026</time></small></span></a></li>
                 </ul>
               </section>
             </div>
@@ -902,63 +856,63 @@
         </header>
         <div class="kb-more__viewport" data-more-viewport>
           <div class="kb-more__track" data-more-track><article class="kb-post kb-post--slide">
-          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/google-analytics-4-la-gi/67671679cd/google-analytics-4-la-gi-320.webp 320w, https://img.letuanviet.com/kb/google-analytics-4-la-gi/67671679cd/google-analytics-4-la-gi-640.webp 640w, https://img.letuanviet.com/kb/google-analytics-4-la-gi/67671679cd/google-analytics-4-la-gi.webp 1200w, https://img.letuanviet.com/kb/google-analytics-4-la-gi/67671679cd/google-analytics-4-la-gi-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/google-analytics-4-la-gi/67671679cd/google-analytics-4-la-gi.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-11"><b>11</b> <span>11/2026</span></time></div>
+          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/google-analytics-4-la-gi/67671679cd/google-analytics-4-la-gi-320.webp 320w, https://img.letuanviet.com/kb/google-analytics-4-la-gi/67671679cd/google-analytics-4-la-gi-640.webp 640w, https://img.letuanviet.com/kb/google-analytics-4-la-gi/67671679cd/google-analytics-4-la-gi.webp 1200w, https://img.letuanviet.com/kb/google-analytics-4-la-gi/67671679cd/google-analytics-4-la-gi-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/google-analytics-4-la-gi/67671679cd/google-analytics-4-la-gi.jpg" alt="Sơ đồ cấu trúc Google Analytics 4 từ luồng dữ liệu, sự kiện đến khung báo cáo ba tầng cho doanh nghiệp vừa và nhỏ" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-11"><b>11</b> <span>11/2026</span></time></div>
           <div class="kb-post__body">
             
             <h3 class="kb-post__t"><a href="../../../goc-kien-thuc/marketing/google-analytics-4-la-gi/">Google Analytics 4 là gì và cách dùng&nbsp;GA4</a></h3>
             <p class="kb-post__x">Google Analytics 4 là nền tảng đo lường thế hệ mới của Google thu thập dữ liệu dựa trên sự kiện từ website và ứng dụng. Bài viết phân biệt GA4 với Universal Analytics, hướng dẫn cài đặt bốn bước có kiểm chứng và cung cấp khung đọc chỉ số ba tầng cho doanh nghiệp vừa và nhỏ.</p>
           </div>
         </article><article class="kb-post kb-post--slide">
-          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/google-tag-manager-la-gi/f1080cdbec/google-tag-manager-la-gi-320.webp 320w, https://img.letuanviet.com/kb/google-tag-manager-la-gi/f1080cdbec/google-tag-manager-la-gi-640.webp 640w, https://img.letuanviet.com/kb/google-tag-manager-la-gi/f1080cdbec/google-tag-manager-la-gi.webp 1200w, https://img.letuanviet.com/kb/google-tag-manager-la-gi/f1080cdbec/google-tag-manager-la-gi-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/google-tag-manager-la-gi/f1080cdbec/google-tag-manager-la-gi.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-13"><b>13</b> <span>11/2026</span></time></div>
+          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/google-tag-manager-la-gi/f1080cdbec/google-tag-manager-la-gi-320.webp 320w, https://img.letuanviet.com/kb/google-tag-manager-la-gi/f1080cdbec/google-tag-manager-la-gi-640.webp 640w, https://img.letuanviet.com/kb/google-tag-manager-la-gi/f1080cdbec/google-tag-manager-la-gi.webp 1200w, https://img.letuanviet.com/kb/google-tag-manager-la-gi/f1080cdbec/google-tag-manager-la-gi-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/google-tag-manager-la-gi/f1080cdbec/google-tag-manager-la-gi.jpg" alt="Sơ đồ kiến trúc Google Tag Manager kết nối lớp dữ liệu website với Google Analytics 4 và Google Ads qua bốn thành" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-13"><b>13</b> <span>11/2026</span></time></div>
           <div class="kb-post__body">
             
             <h3 class="kb-post__t"><a href="../../../goc-kien-thuc/marketing/google-tag-manager-la-gi/">Google Tag Manager là gì, cách cài đặt&nbsp;GTM</a></h3>
             <p class="kb-post__x">Google Tag Manager là hệ thống quản lý thẻ giúp doanh nghiệp cài đặt và điều phối mã đo lường trên website mà không cần sửa mã nguồn trực tiếp. Bài viết làm rõ ranh giới với GA4, quy chuẩn phân quyền, bốn bước cài đặt và cơ chế chống đếm trùng.</p>
           </div>
         </article><article class="kb-post kb-post--slide">
-          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/cach-doc-bao-cao-google-analytics/e31f9d7360/cach-doc-bao-cao-google-analytics-320.webp 320w, https://img.letuanviet.com/kb/cach-doc-bao-cao-google-analytics/e31f9d7360/cach-doc-bao-cao-google-analytics-640.webp 640w, https://img.letuanviet.com/kb/cach-doc-bao-cao-google-analytics/e31f9d7360/cach-doc-bao-cao-google-analytics.webp 1200w, https://img.letuanviet.com/kb/cach-doc-bao-cao-google-analytics/e31f9d7360/cach-doc-bao-cao-google-analytics-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/cach-doc-bao-cao-google-analytics/e31f9d7360/cach-doc-bao-cao-google-analytics.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-17"><b>17</b> <span>11/2026</span></time></div>
+          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/cach-doc-bao-cao-google-analytics/e31f9d7360/cach-doc-bao-cao-google-analytics-320.webp 320w, https://img.letuanviet.com/kb/cach-doc-bao-cao-google-analytics/e31f9d7360/cach-doc-bao-cao-google-analytics-640.webp 640w, https://img.letuanviet.com/kb/cach-doc-bao-cao-google-analytics/e31f9d7360/cach-doc-bao-cao-google-analytics.webp 1200w, https://img.letuanviet.com/kb/cach-doc-bao-cao-google-analytics/e31f9d7360/cach-doc-bao-cao-google-analytics-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/cach-doc-bao-cao-google-analytics/e31f9d7360/cach-doc-bao-cao-google-analytics.jpg" alt="Sơ đồ quy trình 5 bước đọc báo cáo Google Analytics 4 từ kiểm tra dữ liệu, thu nạp, tương tác đến chẩn đoán chuyển" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-17"><b>17</b> <span>11/2026</span></time></div>
           <div class="kb-post__body">
             
             <h3 class="kb-post__t"><a href="../../../goc-kien-thuc/marketing/cach-doc-bao-cao-google-analytics/">Cách đọc báo cáo Google Analytics chuẩn&nbsp;GA4</a></h3>
             <p class="kb-post__x">Cách đọc báo cáo Google Analytics trên giao diện GA4 bắt đầu từ bước kiểm tra độ sạch dữ liệu, chọn kỳ so sánh và đối chiếu hành trình từ nguồn thu nạp đến sự kiện quan trọng. Bài viết cung cấp bảng phân biệt chỉ số dễ nhầm, quy trình năm bước kèm đầu ra và khung chẩn đoán điểm nghẽn.</p>
           </div>
         </article><article class="kb-post kb-post--slide">
-          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/google-ads-la-gi/8131a4a4fe/google-ads-la-gi-320.webp 320w, https://img.letuanviet.com/kb/google-ads-la-gi/8131a4a4fe/google-ads-la-gi-640.webp 640w, https://img.letuanviet.com/kb/google-ads-la-gi/8131a4a4fe/google-ads-la-gi.webp 1200w, https://img.letuanviet.com/kb/google-ads-la-gi/8131a4a4fe/google-ads-la-gi-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/google-ads-la-gi/8131a4a4fe/google-ads-la-gi.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-16"><b>16</b> <span>11/2026</span></time></div>
+          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/google-ads-la-gi/8131a4a4fe/google-ads-la-gi-320.webp 320w, https://img.letuanviet.com/kb/google-ads-la-gi/8131a4a4fe/google-ads-la-gi-640.webp 640w, https://img.letuanviet.com/kb/google-ads-la-gi/8131a4a4fe/google-ads-la-gi.webp 1200w, https://img.letuanviet.com/kb/google-ads-la-gi/8131a4a4fe/google-ads-la-gi-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/google-ads-la-gi/8131a4a4fe/google-ads-la-gi.jpg" alt="Sơ đồ cơ chế hoạt động của Google Ads kết nối Điểm chất lượng, Xếp hạng quảng cáo, lựa chọn chiến dịch và khung đo" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-16"><b>16</b> <span>11/2026</span></time></div>
           <div class="kb-post__body">
             
             <h3 class="kb-post__t"><a href="../../../goc-kien-thuc/marketing/google-ads-la-gi/">Google Ads là gì, cách chọn và đo cho&nbsp;SME</a></h3>
             <p class="kb-post__x">Google Ads là nền tảng quảng cáo trả phí của Google vận hành theo cơ chế đấu giá thời gian thực. Bài viết làm rõ công thức tính phí thực trả, bảng chọn loại chiến dịch, quy trình 5 bước kiểm soát ngân sách và khung đo lường ba tầng.</p>
           </div>
         </article><article class="kb-post kb-post--slide">
-          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/ga4-va-gsc/dea77abea2/ga4-va-gsc-320.webp 320w, https://img.letuanviet.com/kb/ga4-va-gsc/dea77abea2/ga4-va-gsc-640.webp 640w, https://img.letuanviet.com/kb/ga4-va-gsc/dea77abea2/ga4-va-gsc.webp 1200w, https://img.letuanviet.com/kb/ga4-va-gsc/dea77abea2/ga4-va-gsc-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/ga4-va-gsc/dea77abea2/ga4-va-gsc.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-16"><b>16</b> <span>11/2026</span></time></div>
+          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/ga4-va-gsc/dea77abea2/ga4-va-gsc-320.webp 320w, https://img.letuanviet.com/kb/ga4-va-gsc/dea77abea2/ga4-va-gsc-640.webp 640w, https://img.letuanviet.com/kb/ga4-va-gsc/dea77abea2/ga4-va-gsc.webp 1200w, https://img.letuanviet.com/kb/ga4-va-gsc/dea77abea2/ga4-va-gsc-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/ga4-va-gsc/dea77abea2/ga4-va-gsc.jpg" alt="Sơ đồ phân biệt phạm vi đo lường trước lượt nhấp của Google Search Console và sau lượt nhấp của Google Analytics 4" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-16"><b>16</b> <span>11/2026</span></time></div>
           <div class="kb-post__body">
             
             <h3 class="kb-post__t"><a href="../../../goc-kien-thuc/marketing/ga4-va-gsc/">GA4 và GSC: Khác nhau ở đâu và cách kết&nbsp;nối</a></h3>
             <p class="kb-post__x">Google Search Console đo lường hiệu suất hiển thị trước lượt nhấp trên trang tìm kiếm, còn Google Analytics 4 theo dõi hành vi và chuyển đổi sau khi khách vào website. Bài viết giải thích lý do lệch số liệu và hướng dẫn bốn bước liên kết kèm bảng chẩn đoán trang đích.</p>
           </div>
         </article><article class="kb-post kb-post--slide">
-          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/cac-chi-so-google-analytics-4/d7d6aad83c/cac-chi-so-google-analytics-4-320.webp 320w, https://img.letuanviet.com/kb/cac-chi-so-google-analytics-4/d7d6aad83c/cac-chi-so-google-analytics-4-640.webp 640w, https://img.letuanviet.com/kb/cac-chi-so-google-analytics-4/d7d6aad83c/cac-chi-so-google-analytics-4.webp 1200w, https://img.letuanviet.com/kb/cac-chi-so-google-analytics-4/d7d6aad83c/cac-chi-so-google-analytics-4-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/cac-chi-so-google-analytics-4/d7d6aad83c/cac-chi-so-google-analytics-4.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-14"><b>14</b> <span>11/2026</span></time></div>
+          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/cac-chi-so-google-analytics-4/d7d6aad83c/cac-chi-so-google-analytics-4-320.webp 320w, https://img.letuanviet.com/kb/cac-chi-so-google-analytics-4/d7d6aad83c/cac-chi-so-google-analytics-4-640.webp 640w, https://img.letuanviet.com/kb/cac-chi-so-google-analytics-4/d7d6aad83c/cac-chi-so-google-analytics-4.webp 1200w, https://img.letuanviet.com/kb/cac-chi-so-google-analytics-4/d7d6aad83c/cac-chi-so-google-analytics-4-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/cac-chi-so-google-analytics-4/d7d6aad83c/cac-chi-so-google-analytics-4.jpg" alt="Sơ đồ phân nhóm các chỉ số Google Analytics 4 theo phễu quyết định marketing và quy trình 3 bước chẩn đoán trang" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-14"><b>14</b> <span>11/2026</span></time></div>
           <div class="kb-post__body">
             
             <h3 class="kb-post__t"><a href="../../../goc-kien-thuc/marketing/cac-chi-so-google-analytics-4/">Các chỉ số Google Analytics 4 và cách&nbsp;đọc</a></h3>
             <p class="kb-post__x">Hiểu đúng bản chất và mẫu số của các chỉ số Google Analytics 4 giúp doanh nghiệp vừa và nhỏ tách bạch tín hiệu tương tác với kết quả chuyển đổi thực tế, tránh đọc lệch báo cáo và khoanh vùng chính xác điểm nghẽn trên trang đích.</p>
           </div>
         </article><article class="kb-post kb-post--slide">
-          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/bao-cao-kham-pha-pheu-trong-ga4/8628d5aed9/bao-cao-kham-pha-pheu-trong-ga4-320.webp 320w, https://img.letuanviet.com/kb/bao-cao-kham-pha-pheu-trong-ga4/8628d5aed9/bao-cao-kham-pha-pheu-trong-ga4-640.webp 640w, https://img.letuanviet.com/kb/bao-cao-kham-pha-pheu-trong-ga4/8628d5aed9/bao-cao-kham-pha-pheu-trong-ga4.webp 1200w, https://img.letuanviet.com/kb/bao-cao-kham-pha-pheu-trong-ga4/8628d5aed9/bao-cao-kham-pha-pheu-trong-ga4-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/bao-cao-kham-pha-pheu-trong-ga4/8628d5aed9/bao-cao-kham-pha-pheu-trong-ga4.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-14"><b>14</b> <span>11/2026</span></time></div>
+          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/bao-cao-kham-pha-pheu-trong-ga4/8628d5aed9/bao-cao-kham-pha-pheu-trong-ga4-320.webp 320w, https://img.letuanviet.com/kb/bao-cao-kham-pha-pheu-trong-ga4/8628d5aed9/bao-cao-kham-pha-pheu-trong-ga4-640.webp 640w, https://img.letuanviet.com/kb/bao-cao-kham-pha-pheu-trong-ga4/8628d5aed9/bao-cao-kham-pha-pheu-trong-ga4.webp 1200w, https://img.letuanviet.com/kb/bao-cao-kham-pha-pheu-trong-ga4/8628d5aed9/bao-cao-kham-pha-pheu-trong-ga4-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/bao-cao-kham-pha-pheu-trong-ga4/8628d5aed9/bao-cao-kham-pha-pheu-trong-ga4.jpg" alt="Sơ đồ cấu trúc báo cáo khám phá phễu trong GA4 gồm phễu mở, phễu đóng, quy trình 4 bước cấu hình và khung chẩn" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-14"><b>14</b> <span>11/2026</span></time></div>
           <div class="kb-post__body">
             
             <h3 class="kb-post__t"><a href="../../../goc-kien-thuc/marketing/bao-cao-kham-pha-pheu-trong-ga4/">Báo cáo khám phá phễu trong GA4 và cách&nbsp;tạo</a></h3>
             <p class="kb-post__x">Báo cáo khám phá phễu trong GA4 giúp trực quan hóa chuỗi bước người dùng đi qua trước khi gửi biểu mẫu hoặc thanh toán. Bài viết hướng dẫn cách chọn phễu mở hay đóng, cấu hình bốn bước chuẩn cho SME và đọc tỷ lệ rời phễu để tối ưu trang đích.</p>
           </div>
         </article><article class="kb-post kb-post--slide">
-          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/cach-tiep-can-khach-hang/ff25130b46/cach-tiep-can-khach-hang-320.webp 320w, https://img.letuanviet.com/kb/cach-tiep-can-khach-hang/ff25130b46/cach-tiep-can-khach-hang-640.webp 640w, https://img.letuanviet.com/kb/cach-tiep-can-khach-hang/ff25130b46/cach-tiep-can-khach-hang.webp 1200w, https://img.letuanviet.com/kb/cach-tiep-can-khach-hang/ff25130b46/cach-tiep-can-khach-hang-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/cach-tiep-can-khach-hang/ff25130b46/cach-tiep-can-khach-hang.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-21"><b>21</b> <span>11/2026</span></time></div>
+          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/cach-tiep-can-khach-hang/ff25130b46/cach-tiep-can-khach-hang-320.webp 320w, https://img.letuanviet.com/kb/cach-tiep-can-khach-hang/ff25130b46/cach-tiep-can-khach-hang-640.webp 640w, https://img.letuanviet.com/kb/cach-tiep-can-khach-hang/ff25130b46/cach-tiep-can-khach-hang.webp 1200w, https://img.letuanviet.com/kb/cach-tiep-can-khach-hang/ff25130b46/cach-tiep-can-khach-hang-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/cach-tiep-can-khach-hang/ff25130b46/cach-tiep-can-khach-hang.jpg" alt="Sơ đồ hệ thống cách tiếp cận khách hàng B2B và B2C từ nghiên cứu chân dung đến quy trình bốn bước bàn giao cơ hội" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-21"><b>21</b> <span>11/2026</span></time></div>
           <div class="kb-post__body">
             
             <h3 class="kb-post__t"><a href="../../../goc-kien-thuc/marketing/cach-tiep-can-khach-hang/">Cách tiếp cận khách hàng B2B và B2C cho&nbsp;SME</a></h3>
             <p class="kb-post__x">Cách tiếp cận khách hàng hiệu quả đòi hỏi doanh nghiệp tách biệt kịch bản B2B với B2C, chọn đúng nhóm kênh theo giới hạn nguồn lực và chuẩn hóa điểm bàn giao giữa Marketing với Sales.</p>
           </div>
         </article><article class="kb-post kb-post--slide">
-          <div class="kb-post__fig"><picture><source type="image/webp" srcset="../../../assets/kb/marketing-online-google-320.webp 320w, ../../../assets/kb/marketing-online-google-640.webp 640w, ../../../assets/kb/marketing-online-google.webp 1200w, ../../../assets/kb/marketing-online-google-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="../../../assets/kb/marketing-online-google.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-10-27"><b>27</b> <span>10/2026</span></time></div>
+          <div class="kb-post__fig"><picture><source type="image/webp" srcset="../../../assets/kb/marketing-online-google-320.webp 320w, ../../../assets/kb/marketing-online-google-640.webp 640w, ../../../assets/kb/marketing-online-google.webp 1200w, ../../../assets/kb/marketing-online-google-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="../../../assets/kb/marketing-online-google.jpg" alt="Sơ đồ lựa chọn kênh marketing online Google giữa SEO và Google Ads theo mục tiêu doanh nghiệp" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-10-27"><b>27</b> <span>10/2026</span></time></div>
           <div class="kb-post__body">
             
             <h3 class="kb-post__t"><a href="../../../goc-kien-thuc/marketing/marketing-online-google/">Marketing online Google: Chọn SEO hay&nbsp;Ads?</a></h3>

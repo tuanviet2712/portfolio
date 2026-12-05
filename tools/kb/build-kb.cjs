@@ -200,9 +200,23 @@ function footerSocial() {
    Thành phần dùng chung: menu, menu thả xuống, footer
    rel = đường dẫn tương đối về gốc website ('' ở trang chủ, '../../' ở trang con…)
 ---------------------------------------------------------------------------- */
+function shortAlt(s, max = 115) {
+  const clean = String(s || '').replace(/\s+/g, ' ').trim();
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max);
+  const sp = cut.lastIndexOf(' ');
+  return (sp > 40 ? cut.slice(0, sp) : cut).replace(/[,;:\-–—]+$/, '').trim();
+}
+
 function cover(a, rel, { sizes = '100vw', lazy = true, alt = '', priority = false } = {}) {
   const b = kbImg(a, a.cover.base, rel);
-  return `<picture><source type="image/webp" srcset="${b}-320.webp 320w, ${b}-640.webp 640w, ${b}.webp 1200w, ${b}-1600.webp 1600w" sizes="${sizes}"><img src="${b}.jpg" alt="${esc(alt)}" width="1200" height="630"${lazy ? ' loading="lazy"' : ''} decoding="async"${priority ? ' fetchpriority="high"' : ''}></picture>`;
+  const altText = alt || shortAlt((a.cover && a.cover.alt) || a.title);
+  return `<picture><source type="image/webp" srcset="${b}-320.webp 320w, ${b}-640.webp 640w, ${b}.webp 1200w, ${b}-1600.webp 1600w" sizes="${sizes}"><img src="${b}.jpg" alt="${esc(altText)}" width="1200" height="630"${lazy ? ' loading="lazy"' : ' loading="eager"'} decoding="async"${priority ? ' fetchpriority="high"' : ''}></picture>`;
+}
+
+function coverPreload(a, rel, sizes) {
+  if (!a || !a.cover || !a.cover.base) return '';
+  return `\n  <link rel="preload" as="image" href="${kbImg(a, `${a.cover.base}.webp`, rel)}" imagesrcset="${kbImg(a, `${a.cover.base}-320.webp`, rel)} 320w, ${kbImg(a, `${a.cover.base}-640.webp`, rel)} 640w, ${kbImg(a, `${a.cover.base}.webp`, rel)} 1200w, ${kbImg(a, `${a.cover.base}-1600.webp`, rel)} 1600w" imagesizes="${sizes}" type="image/webp" fetchpriority="high">`;
 }
 
 function countLabel(n) {
@@ -211,17 +225,16 @@ function countLabel(n) {
 
 function dropdown(rel, lang = 'vi') {
   const isEn = lang === 'en';
-  const suf = isEn ? '?lang=en' : '';
   const items = SITE.pillars.map(p => {
-    return `<li><a class="kbdd__item" href="${rel}${pillarPath(p)}${suf}"><span class="kbdd__ico">${ico(p.icon)}</span><span class="kbdd__txt"><b data-en="${esc(p.en.name)}">${esc(isEn ? p.en.name : p.name)}</b><small data-en="${esc(p.en.short)}">${esc(isEn ? p.en.short : p.short)}</small></span>${ico('i-arrow', 'kbdd__go')}</a></li>`;
+    return `<li><a class="kbdd__item" href="${rel}${pillarPath(p)}"><span class="kbdd__ico">${ico(p.icon)}</span><span class="kbdd__txt"><b data-en="${esc(p.en.name)}">${esc(isEn ? p.en.name : p.name)}</b><small data-en="${esc(p.en.short)}">${esc(isEn ? p.en.short : p.short)}</small></span>${ico('i-arrow', 'kbdd__go')}</a></li>`;
   }).join('\n            ');
   return `
         <div class="kbdd" id="kb-dd" role="region" aria-label="${isEn ? esc(SITE.hub.en.name) : 'Góc kiến thức'}" data-en-label="${esc(SITE.hub.en.name)}">
           <div class="kbdd__intro">
             <p class="kbdd__title" data-en="${esc(SITE.hub.en.name)}">${isEn ? esc(SITE.hub.en.name) : 'Góc kiến thức'}</p>
             <p class="kbdd__desc" data-en="${esc(SITE.hub.en.lead)}">${isEn ? esc(SITE.hub.en.lead) : 'Góc nhìn Marketing, ứng dụng AI và bài học thực chiến giúp biến chiến lược thành hệ thống tăng trưởng.'}</p>
-            <div class="kbdd__by"><img src="${rel}${A.avatar}.webp" alt="" width="38" height="38" loading="lazy" decoding="async"><span><b>${A.name}</b><small>${A.jobTitle}</small></span></div>
-            <a class="kbdd__all" href="${rel}${hubPath}${suf}"><span data-en="View all articles">${isEn ? 'View all articles' : 'Xem tất cả bài viết'}</span>${ico('i-arrow')}</a>
+            <div class="kbdd__by"><img src="${rel}${A.avatar}.webp" alt="${A.name}" width="38" height="38" loading="lazy" decoding="async"><span><b>${A.name}</b><small>${A.jobTitle}</small></span></div>
+            <a class="kbdd__all" href="${rel}${hubPath}"><span data-en="View all articles">${isEn ? 'View all articles' : 'Xem tất cả bài viết'}</span>${ico('i-arrow')}</a>
           </div>
           <div class="kbdd__main">
             <ul class="kbdd__list">
@@ -238,14 +251,13 @@ function trigger(href, lang = 'vi') {
 
 function menuKb(rel, num, open, lang = 'vi') {
   const isEn = lang === 'en';
-  const suf = isEn ? '?lang=en' : '';
-  const items = SITE.pillars.map(p => `<a href="${rel}${pillarPath(p)}${suf}"><span class="menu-kb__ico">${ico(p.icon)}</span><span data-en="${esc(p.en.name)}">${esc(isEn ? p.en.name : p.name)}</span></a>`).join('\n            ');
+  const items = SITE.pillars.map(p => `<a href="${rel}${pillarPath(p)}"><span class="menu-kb__ico">${ico(p.icon)}</span><span data-en="${esc(p.en.name)}">${esc(isEn ? p.en.name : p.name)}</span></a>`).join('\n            ');
   return `<div class="menu-kb${open ? ' is-open' : ''}">
         <button class="menu-kb__btn" type="button" aria-expanded="${open ? 'true' : 'false'}" aria-controls="menu-kb-list"><small>${num}</small><span data-en="${esc(SITE.hub.en.name)}">${isEn ? esc(SITE.hub.en.name) : 'Góc kiến thức'}</span><svg class="menu-kb__chev" aria-hidden="true"><use href="#i-chev"/></svg></button>
         <div class="menu-kb__panel" id="menu-kb-list">
           <div class="menu-kb__inner">
             ${items}
-            <a class="menu-kb__all" href="${rel}${hubPath}${suf}"><span data-en="View all articles">${isEn ? 'View all articles' : 'Tất cả bài viết'}</span>${ico('i-arrow')}</a>
+            <a class="menu-kb__all" href="${rel}${hubPath}"><span data-en="View all articles">${isEn ? 'View all articles' : 'Tất cả bài viết'}</span>${ico('i-arrow')}</a>
           </div>
         </div>
       </div>`;
@@ -253,23 +265,23 @@ function menuKb(rel, num, open, lang = 'vi') {
 
 function navBar(rel, articles, lang = 'vi') {
   const isEn = lang === 'en';
-  const h = hash => isEn ? `${rel}?lang=en${hash}` : `${rel}${hash}`;
-  const kbSuf = isEn ? '?lang=en' : '';
+  const h = hash => `${rel}${hash}`;
+  const enHome = isEn ? ' data-en-home' : '';
   return `<header class="nav" id="nav">
     <div class="nav__inner">
-      <a class="nav__brand" href="${h('')}" aria-label="${isEn ? 'Lê Tuấn Việt, back to home' : 'Lê Tuấn Việt, về trang chủ'}">
+      <a class="nav__brand" href="${h('')}"${enHome} aria-label="${isEn ? 'Lê Tuấn Việt, back to home' : 'Lê Tuấn Việt, về trang chủ'}">
         <span class="nav__logo"><img src="${rel}assets/img/logo.svg" alt="" width="28" height="28"></span><span class="nav__name">Lê Tuấn Việt</span><span class="nav__badge">${A.jobTitle}</span>
       </a>
       <nav class="nav__links" aria-label="${isEn ? 'Main navigation' : 'Điều hướng chính'}" data-en-label="Main navigation">
         <span class="nav__pill" aria-hidden="true"></span>
-        <a href="${h('')}" data-nav="trang-chu" data-en="Home">${isEn ? 'Home' : 'Trang chủ'}</a>
-        <a href="${h('#gioi-thieu')}" data-nav="gioi-thieu" data-en="About">${isEn ? 'About' : 'Giới thiệu'}</a>
-        <a href="${h('#nang-luc')}" data-nav="nang-luc" data-en="Expertise">${isEn ? 'Expertise' : 'Năng lực'}</a>
-        <a href="${h('#du-an')}" data-nav="du-an" data-en="Projects">${isEn ? 'Projects' : 'Dự án'}</a>
-        <a href="${h('#doi-tac')}" data-nav="doi-tac" data-en="Partners">${isEn ? 'Partners' : 'Đối tác'}</a>
-        <a href="${h('#feedback')}" data-nav="feedback">Feedback</a>
-        ${trigger(`${rel}${hubPath}${kbSuf}`, lang)}${dropdown(rel, lang)}
-        <a href="${h('#lien-he')}" data-nav="lien-he" data-en="Contact">${isEn ? 'Contact' : 'Liên hệ'}</a>
+        <a href="${h('')}"${enHome} data-nav="trang-chu" data-en="Home">${isEn ? 'Home' : 'Trang chủ'}</a>
+        <a href="${h('#gioi-thieu')}"${enHome} data-nav="gioi-thieu" data-en="About">${isEn ? 'About' : 'Giới thiệu'}</a>
+        <a href="${h('#nang-luc')}"${enHome} data-nav="nang-luc" data-en="Expertise">${isEn ? 'Expertise' : 'Năng lực'}</a>
+        <a href="${h('#du-an')}"${enHome} data-nav="du-an" data-en="Projects">${isEn ? 'Projects' : 'Dự án'}</a>
+        <a href="${h('#doi-tac')}"${enHome} data-nav="doi-tac" data-en="Partners">${isEn ? 'Partners' : 'Đối tác'}</a>
+        <a href="${h('#feedback')}"${enHome} data-nav="feedback">Feedback</a>
+        ${trigger(`${rel}${hubPath}`, lang)}${dropdown(rel, lang)}
+        <a href="${h('#lien-he')}"${enHome} data-nav="lien-he" data-en="Contact">${isEn ? 'Contact' : 'Liên hệ'}</a>
       </nav>
       <div class="nav__actions">
         <button class="nav__search" type="button" data-search-open aria-haspopup="dialog" aria-controls="kb-search" aria-label="${isEn ? 'Search articles' : 'Tìm kiếm bài viết'}" title="${isEn ? 'Search articles (press /)' : 'Tìm kiếm bài viết (phím /)'}">${ico('i-search')}</button>
@@ -281,15 +293,15 @@ function navBar(rel, articles, lang = 'vi') {
 
   <div class="menu" id="menu" aria-hidden="true">
     <nav class="menu__links" aria-label="${isEn ? 'Mobile menu' : 'Menu di động'}">
-      <a href="${h('')}"><small>01</small><span data-en="Home">${isEn ? 'Home' : 'Trang chủ'}</span></a>
-      <a href="${h('#gioi-thieu')}"><small>02</small><span data-en="About">${isEn ? 'About' : 'Giới thiệu'}</span></a>
-      <a href="${h('#nang-luc')}"><small>03</small><span data-en="Expertise">${isEn ? 'Expertise' : 'Năng lực'}</span></a>
-      <a href="${h('#du-an')}"><small>04</small><span data-en="Projects">${isEn ? 'Projects' : 'Dự án'}</span></a>
-      <a href="${h('#doi-tac')}"><small>05</small><span data-en="Partners">${isEn ? 'Partners' : 'Đối tác'}</span></a>
-      <a href="${h('#feedback')}"><small>06</small>Feedback</a>
+      <a href="${h('')}"${enHome}><small>01</small><span data-en="Home">${isEn ? 'Home' : 'Trang chủ'}</span></a>
+      <a href="${h('#gioi-thieu')}"${enHome}><small>02</small><span data-en="About">${isEn ? 'About' : 'Giới thiệu'}</span></a>
+      <a href="${h('#nang-luc')}"${enHome}><small>03</small><span data-en="Expertise">${isEn ? 'Expertise' : 'Năng lực'}</span></a>
+      <a href="${h('#du-an')}"${enHome}><small>04</small><span data-en="Projects">${isEn ? 'Projects' : 'Dự án'}</span></a>
+      <a href="${h('#doi-tac')}"${enHome}><small>05</small><span data-en="Partners">${isEn ? 'Partners' : 'Đối tác'}</span></a>
+      <a href="${h('#feedback')}"${enHome}><small>06</small>Feedback</a>
       ${menuKb(rel, '07', true, lang)}
       <a href="${rel}${A.cv}" download="CV_Marketing Leader_Lê Tuấn Việt.pdf" data-cv><small>08</small><span data-en="Download CV">${isEn ? 'Download CV' : 'Tải CV'}</span></a>
-      <a href="${h('#lien-he')}"><small>09</small><span data-en="Contact">${isEn ? 'Contact' : 'Liên hệ'}</span></a>
+      <a href="${h('#lien-he')}"${enHome}><small>09</small><span data-en="Contact">${isEn ? 'Contact' : 'Liên hệ'}</span></a>
     </nav>
     <div class="menu__foot">
       <a class="menu__contact" href="mailto:${A.email}">${ico('i-mail')}<span>${A.email}</span></a>
@@ -300,11 +312,11 @@ function navBar(rel, articles, lang = 'vi') {
 
 function footer(rel, lang = 'vi') {
   const isEn = lang === 'en';
-  const h = hash => isEn ? `${rel}?lang=en${hash}` : `${rel}${hash}`;
-  const kbSuf = isEn ? '?lang=en' : '';
+  const h = hash => `${rel}${hash}`;
+  const enHome = isEn ? ' data-en-home' : '';
   const privHref = `${rel}${isEn ? 'en/privacy-policy/' : 'chinh-sach-bao-mat/'}`;
   const termsHref = `${rel}${isEn ? 'en/terms-of-use/' : 'dieu-khoan-su-dung/'}`;
-  const pillars = SITE.pillars.map(p => `<li><a href="${rel}${pillarPath(p)}${kbSuf}" data-en="${esc(p.en.name)}">${esc(isEn ? p.en.name : p.name)}</a></li>`).join('');
+  const pillars = SITE.pillars.map(p => `<li><a href="${rel}${pillarPath(p)}" data-en="${esc(p.en.name)}">${esc(isEn ? p.en.name : p.name)}</a></li>`).join('');
   return `<footer class="footer">
     <div class="container">
       <div class="footer__grid footer__grid--kb">
@@ -317,17 +329,17 @@ function footer(rel, lang = 'vi') {
         <div>
           <p class="footer__h" data-en="Quick links">${isEn ? 'Quick links' : 'Menu nhanh'}</p>
           <ul class="footer__list footer__list--2">
-            <li><a href="${h('')}" data-en="Home">${isEn ? 'Home' : 'Trang chủ'}</a></li><li><a href="${h('#gioi-thieu')}" data-en="About">${isEn ? 'About' : 'Giới thiệu'}</a></li>
-            <li><a href="${h('#nang-luc')}" data-en="Expertise">${isEn ? 'Expertise' : 'Năng lực'}</a></li><li><a href="${h('#du-an')}" data-en="Projects">${isEn ? 'Projects' : 'Dự án'}</a></li>
-            <li><a href="${h('#doi-tac')}" data-en="Partners">${isEn ? 'Partners' : 'Đối tác'}</a></li><li><a href="${h('#feedback')}">Feedback</a></li>
-            <li><a href="${rel}${hubPath}${kbSuf}" data-en="Knowledge Hub">${isEn ? 'Knowledge Hub' : 'Góc kiến thức'}</a></li><li><a href="${h('#lien-he')}" data-en="Contact">${isEn ? 'Contact' : 'Liên hệ'}</a></li>
+            <li><a href="${h('')}"${enHome} data-en="Home">${isEn ? 'Home' : 'Trang chủ'}</a></li><li><a href="${h('#gioi-thieu')}"${enHome} data-en="About">${isEn ? 'About' : 'Giới thiệu'}</a></li>
+            <li><a href="${h('#nang-luc')}"${enHome} data-en="Expertise">${isEn ? 'Expertise' : 'Năng lực'}</a></li><li><a href="${h('#du-an')}"${enHome} data-en="Projects">${isEn ? 'Projects' : 'Dự án'}</a></li>
+            <li><a href="${h('#doi-tac')}"${enHome} data-en="Partners">${isEn ? 'Partners' : 'Đối tác'}</a></li><li><a href="${h('#feedback')}"${enHome}>Feedback</a></li>
+            <li><a href="${rel}${hubPath}" data-en="Knowledge Hub">${isEn ? 'Knowledge Hub' : 'Góc kiến thức'}</a></li><li><a href="${h('#lien-he')}"${enHome} data-en="Contact">${isEn ? 'Contact' : 'Liên hệ'}</a></li>
             <li><a href="${privHref}" data-en="Privacy Policy" data-en-href="${rel}en/privacy-policy/">${isEn ? 'Privacy Policy' : 'Chính sách bảo mật'}</a></li><li><a href="${termsHref}" data-en="Terms of Use" data-en-href="${rel}en/terms-of-use/">${isEn ? 'Terms of Use' : 'Điều khoản sử dụng'}</a></li>
           </ul>
         </div>
         <div>
           <p class="footer__h" data-en="Knowledge Hub">${isEn ? 'Knowledge Hub' : 'Góc kiến thức'}</p>
           <ul class="footer__list footer__list--kb-topics">
-            <li><a href="${rel}${hubPath}${kbSuf}" data-en="All articles">${isEn ? 'All articles' : 'Tất cả bài viết'}</a></li>${pillars}
+            <li><a href="${rel}${hubPath}" data-en="All articles">${isEn ? 'All articles' : 'Tất cả bài viết'}</a></li>${pillars}
           </ul>
         </div>
         <div class="footer__cv">
@@ -419,7 +431,7 @@ function personLd(lang = 'vi') {
     email: `mailto:${A.email}`,
     telephone: '+84' + A.phoneRaw.replace(/^0/, ''),
     address: { '@type': 'PostalAddress', addressLocality: E.locality || A.locality, addressRegion: E.region || A.region, addressCountry: 'VN' },
-    worksFor: orgLd(lang),
+    worksFor: { '@id': `${ORIGIN}/#taki-group` },
     alumniOf: { '@type': 'CollegeOrUniversity', name: (E.alumniOf || A.alumniOf).name, alternateName: A.alumniOf.alternateName, url: A.alumniOf.url, sameAs: A.alumniOf.sameAs },
     // Bằng cấp lấy từ A.education (cùng dữ kiện với CV); bản EN chỉ ghi bậc học để không tự dịch tên ngành
     hasCredential: {
@@ -566,19 +578,19 @@ const COVER_SIZES = {
 };
 /* Tiêu đề hiển thị trên thẻ: lấy từ titleHtml để giữ &nbsp; chống rớt chữ ("có thể&nbsp;sai?"), bỏ span màu gradient của H1. */
 const cardTitle = a => a.titleHtml ? a.titleHtml.replace(/<\/?span[^>]*>/g, '') : esc(a.title);
-function postCard(a, rel, { variant = 'grid', headingTag = 'h3' } = {}) {
+function postCard(a, rel, { variant = 'grid', headingTag = 'h3', priority = false } = {}) {
   const href = `${rel}${articlePath(a)}`;
   const [y, m, d] = day(a.published).split('-');
   const badge = variant === 'grid' || variant === 'main' || variant === 'slide';
   const foot = variant === 'feature' ? `
             <div class="kb-post__foot">
-              <span class="kb-post__by"><img src="${rel}${A.avatar}.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><span><b>${A.name}</b><small>${esc(A.role)}</small></span></span>
+              <span class="kb-post__by"><img src="${rel}${A.avatar}.webp" alt="${A.name}" width="44" height="44" loading="lazy" decoding="async"><span><b>${A.name}</b><small>${esc(A.role)}</small></span></span>
               <span class="kb-post__go" aria-hidden="true">${ico('i-arrow')}</span>
             </div>` : '';
   // Bài không khai "cover": thẻ không có khung ảnh, ngày đăng chuyển xuống dòng thông tin
   const hasCover = !!(a.cover && a.cover.base);
   const fig = hasCover
-    ? `<div class="kb-post__fig">${cover(a, rel, { sizes: COVER_SIZES[variant] || COVER_SIZES.grid })}${badge ? `<time class="kb-post__date" datetime="${day(a.published)}"><b>${d}</b> <span>${m}/${y}</span></time>` : ''}</div>`
+    ? `<div class="kb-post__fig">${cover(a, rel, { sizes: COVER_SIZES[variant] || COVER_SIZES.grid, lazy: !priority, priority })}${badge ? `<time class="kb-post__date" datetime="${day(a.published)}"><b>${d}</b> <span>${m}/${y}</span></time>` : ''}</div>`
     : '';
   // Thẻ bài viết không hiện tên chủ đề và thời gian đọc phía trên tiêu đề (bỏ 29/09/2026).
   // Ngày đăng vẫn giữ: thẻ nào có huy hiệu ngày trên ảnh thì thôi, còn lại hiện ở dòng này.
@@ -594,14 +606,14 @@ function postCard(a, rel, { variant = 'grid', headingTag = 'h3' } = {}) {
 }
 
 /* 1 bài → thẻ lớn; 2 bài → 2 cột; 3+ bài → 1 bài lớn + tối đa 3 bài nhỏ, phần còn lại xuống lưới 3 cột */
-function postList(list, rel, headingTag = 'h3') {
+function postList(list, rel, headingTag = 'h3', priorityFirst = false) {
   if (!list.length) return '';
-  if (list.length === 1) return postCard(list[0], rel, { variant: 'feature', headingTag });
-  if (list.length === 2) return `<div class="kb-grid kb-grid--2">${list.map(a => postCard(a, rel, { headingTag })).join('')}</div>`;
+  if (list.length === 1) return postCard(list[0], rel, { variant: 'feature', headingTag, priority: priorityFirst });
+  if (list.length === 2) return `<div class="kb-grid kb-grid--2">${list.map((a, i) => postCard(a, rel, { headingTag, priority: priorityFirst && i === 0 })).join('')}</div>`;
   const [first, ...more] = list;
   const rest = more.slice(3);
   return `<div class="kb-mag">
-          ${postCard(first, rel, { variant: 'main', headingTag })}
+          ${postCard(first, rel, { variant: 'main', headingTag, priority: priorityFirst })}
           <div class="kb-mag__side">${more.slice(0, 3).map(a => postCard(a, rel, { variant: 'row', headingTag })).join('')}</div>
         </div>${rest.length ? `
         <div class="kb-grid">${rest.map(a => postCard(a, rel, { headingTag })).join('')}</div>` : ''}`;
@@ -743,7 +755,7 @@ function ctaBlock(kind, a, rel) {
   if (kind === 'mid') {
     const c = a.ctaMid || { title: 'Bạn cần trao đổi về Marketing?', text: 'Nhắn cho tôi để trao đổi về mục tiêu và nguồn lực của doanh nghiệp' };
     return `<aside class="kb-cta kb-cta--mid" aria-label="Trao đổi với ${A.name}">
-  <img class="kb-cta__ava" src="${rel}${A.avatar}.webp" alt="" width="52" height="52" loading="lazy" decoding="async">
+  <img class="kb-cta__ava" src="${rel}${A.avatar}.webp" alt="${A.name}" width="52" height="52" loading="lazy" decoding="async">
   <div class="kb-cta__txt">
     <p class="kb-cta__t">${esc(c.title)}</p>
     <p class="kb-cta__d">${esc(trim(c.text))}</p>
@@ -886,7 +898,11 @@ function processArticle(a) {
     .replace(/src="\/([^"]*)"/g, (_, p) => `src="${rel}${p}"`)
     .replace(/srcset="([^"]*)"/g, (_, s) => `srcset="${s.replace(/(^|,\s*)\/([^\s,]+)/g, (_2, sep, p) => `${sep}${rel}${p}`)}"`)
     .replace(/<a href="(https?:\/\/[^"]+)"(?![^>]*target=)/g, (all, u) => u.startsWith(ORIGIN) ? all : `<a href="${u}" target="_blank" rel="noopener"`)
-    .replace(/<img(?![^>]*loading=)/g, '<img loading="lazy" decoding="async"');
+    .replace(/<img(?![^>]*loading=)/g, '<img loading="lazy" decoding="async"')
+    .replace(/<img\b[^>]*>/gi, tag => tag.replace(/\balt="([^"]*)"/i, (_, alt) => {
+      const dec = alt.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+      return dec.length > 125 ? `alt="${esc(shortAlt(dec, 120))}"` : `alt="${alt}"`;
+    }));
 
   const readMin = Math.max(1, Math.round(total / WPM));
   return { ...a, rel, bodyHtml: body, sapoHtml, toc, total, readMin, ctaPos, steps };
@@ -1085,7 +1101,7 @@ function articleSide(a, allNow, rel) {
   if (others.length < SIDE_POSTS) others = allNow.slice(-(SIDE_POSTS + 1)).filter(x => x.slug !== a.slug).slice(0, SIDE_POSTS);
   const posts = (others.length ? others : [a]).map(x => {
     const self = x.slug === a.slug;
-    return `<li><a class="kb-side__post" href="${rel}${articlePath(x)}"${self ? ' aria-current="page"' : ''}>${x.cover && x.cover.base ? `<span class="kb-side__img"><img src="${kbImg(x, `${x.cover.base}-320.webp`, rel)}" alt="" width="320" height="168" loading="lazy" decoding="async"></span>` : ''}<span class="kb-side__txt"><b title="${esc(x.title)}">${sideTitleLines(x).map(l => `<span>${esc(l)}</span>`).join(' ')}</b><small>${self ? 'Bạn đang đọc' : `<time datetime="${day(x.published)}">${vnDate(x.published)}</time>`}</small></span></a></li>`;
+    return `<li><a class="kb-side__post" href="${rel}${articlePath(x)}"${self ? ' aria-current="page"' : ''}>${x.cover && x.cover.base ? `<span class="kb-side__img"><img src="${kbImg(x, `${x.cover.base}-320.webp`, rel)}" alt="${esc(shortAlt((x.cover && x.cover.alt) || x.title))}" width="320" height="168" loading="lazy" decoding="async"></span>` : ''}<span class="kb-side__txt"><b title="${esc(x.title)}">${sideTitleLines(x).map(l => `<span>${esc(l)}</span>`).join(' ')}</b><small>${self ? 'Bạn đang đọc' : `<time datetime="${day(x.published)}">${vnDate(x.published)}</time>`}</small></span></a></li>`;
   }).join('\n                ');
   return `<aside class="kb-art__aside" aria-label="Tìm kiếm, chuyên mục và bài viết mới">
             <div class="kb-side" data-kb-recent="${rel}${RECENT}" data-kb-self="${articlePath(a)}">
@@ -1162,7 +1178,7 @@ function articlePage(a, all) {
             </header>
 
 ${hasCover ? `<figure class="kb-art__cover">
-              ${cover(a, rel, { sizes: COVER_ART, lazy: false, alt: a.cover.alt, priority: true })}
+              ${cover(a, rel, { sizes: COVER_ART, lazy: false, alt: shortAlt(a.cover.alt, 120), priority: true })}
               <figcaption>${esc(a.cover.caption)}</figcaption>
             </figure>` : ''}
 
@@ -1238,19 +1254,16 @@ ${related.length ? `
     mainEntity: a.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } }))
   }] : [];
 
-  // HowTo: các H3 "Bước n: …" hiển thị trên trang (schema khớp nội dung nhìn thấy)
-  const howtoLd = (a.howto && a.steps.length) ? [{
-    '@type': 'HowTo', '@id': `${url}#howto`, name: a.howto.name, description: a.howto.description, inLanguage: SITE.lang,
-    isPartOf: { '@id': `${url}#webpage` }, image: { '@id': `${url}#primaryimage` },
-    step: a.steps.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s.name, text: s.text, url: `${url}#${s.id}` }))
-  }] : [];
-
+  // Google đã ngừng kết quả giàu định dạng HowTo từ 2023 nên không xuất schema HowTo nữa.
+  const pillarUrl = abs(pillarPath(p));
   const ld = [
     websiteLd(),
     personLd(),
+    orgLd(),
+    { '@type': 'CollectionPage', '@id': `${pillarUrl}#webpage`, url: pillarUrl, name: p.name, isPartOf: { '@id': `${ORIGIN}/#website` } },
     {
       '@type': 'WebPage', '@id': `${url}#webpage`, url, name: a.seoTitle || a.title, description: a.description,
-      isPartOf: [{ '@id': `${ORIGIN}/#website` }, { '@id': `${abs(pillarPath(pillarBySlug(a.pillar)))}#webpage` }], primaryImageOfPage: { '@id': `${url}#primaryimage` },
+      isPartOf: [{ '@id': `${ORIGIN}/#website` }, { '@id': `${pillarUrl}#webpage` }], primaryImageOfPage: { '@id': `${url}#primaryimage` },
       breadcrumb: { '@id': `${url}#breadcrumb` }, inLanguage: SITE.lang, datePublished: a.published, dateModified: a.modified,
       author: { '@id': `${ORIGIN}/#person` },
       ...(related.length ? { relatedLink: related.map(r => abs(articlePath(r))) } : {})
@@ -1264,13 +1277,12 @@ ${related.length ? `
       datePublished: a.published, dateModified: a.modified, inLanguage: SITE.lang,
       articleSection: p.name, keywords: (a.keywords || []).join(', '), wordCount: a.total, timeRequired: `PT${a.readMin}M`,
       about: (a.about || []).map(x => ({ '@type': 'Thing', name: x.name, sameAs: x.sameAs })),
-      // Nơi làm việc của tác giả được trỏ về đúng thực thể đã khai báo trong Person.worksFor
+      // Nơi làm việc của tác giả được trỏ về đúng thực thể đã khai báo ở cấp gốc @graph
       mentions: (a.mentions || []).map(x => x.name === A.worksFor.name ? { '@id': `${ORIGIN}/#taki-group` }
         : ({ '@type': x.type || 'Thing', name: x.name, ...(x.url ? { url: x.url } : {}), ...(x.sameAs ? { sameAs: x.sameAs } : {}) })),
       citation: (a.references || []).filter(r => !String(r.url || '').startsWith(ORIGIN)).map(r => ({ '@type': 'CreativeWork', name: r.text, ...(r.url ? { url: r.url } : {}) }))
     },
     breadcrumbLd(url, crumbItems),
-    ...howtoLd,
     ...faqLd
   ];
 
@@ -1388,7 +1400,7 @@ function legalPage(doc, all) {
   const img = abs('assets/frames/frame-08.jpg');
 
   const crumbItems = [
-    { name: isEn ? 'Home' : 'Trang chủ', href: isEn ? `${rel}?lang=en` : rel, url: isEn ? `${ORIGIN}/?lang=en` : `${ORIGIN}/` },
+    { name: isEn ? 'Home' : 'Trang chủ', href: rel, url: `${ORIGIN}/` },
     { name: doc.title, url }
   ];
 
@@ -1405,7 +1417,7 @@ function legalPage(doc, all) {
   const sapoHtml = (doc.sapo || []).filter(p => String(p).trim()).map(p => `<p class="kb-art__sapo">${p}</p>`).join('\n              ');
 
   const authorBio = isEn
-    ? `<a href="${rel}?lang=en">${A.name}</a> has over 6 years of experience leading In-house Marketing and Agency teams, advising more than 200 SMEs on brand strategy, multi-channel marketing operations, and AI-powered workflow systems.`
+    ? `<a href="${rel}" data-en-home>${A.name}</a> has over 6 years of experience leading In-house Marketing and Agency teams, advising more than 200 SMEs on brand strategy, multi-channel marketing operations, and AI-powered workflow systems.`
     : esc(A.bio).replace(A.name, `<a href="${rel}">${A.name}</a>`);
   const authorSlogan = isEn
     ? 'Right strategy – Right system – Measurable outcomes.'
@@ -1431,7 +1443,7 @@ function legalPage(doc, all) {
               <h1 class="kb-art__h1" data-fit data-fit-min="20">${esc(doc.title)}</h1>
               ${sapoHtml}
               <div class="kb-art__by">
-                <a class="kb-art__who" href="${isEn ? `${rel}?lang=en` : rel}" rel="author"><img src="${rel}${A.avatar}.webp" alt="${A.name}" width="48" height="48"><span><b>${A.name} ${ico('i-verified')}</b><small>${esc(isEn ? A.jobTitle : A.role)}</small></span></a>
+                <a class="kb-art__who" href="${rel}"${isEn ? ' data-en-home' : ''} rel="author"><img src="${rel}${A.avatar}.webp" alt="${A.name}" width="48" height="48"><span><b>${A.name} ${ico('i-verified')}</b><small>${esc(isEn ? A.jobTitle : A.role)}</small></span></a>
                 <ul class="kb-art__dates">
                   <li>${ico('i-refresh')}<span>${esc(doc.updatedLabel)}: <time datetime="${doc.updatedIso}">${esc(doc.updatedText)}</time></span></li>
                 </ul>
@@ -1455,9 +1467,9 @@ ${body}
                 <p class="kb-authorbox__slogan"><b class="kb-authorbox__pos">${esc(A.positioning)}</b>${authorSlogan}</p>
                 <p class="kb-authorbox__bio">${authorBio}</p>
                 <div class="kb-authorbox__links">
-                  <a href="${isEn ? `${rel}?lang=en` : rel}" rel="author">${isEn ? 'View Portfolio' : 'Xem Portfolio'} ${ico('i-arrow')}</a>
+                  <a href="${rel}"${isEn ? ' data-en-home' : ''} rel="author">${isEn ? 'View Portfolio' : 'Xem Portfolio'} ${ico('i-arrow')}</a>
                   ${doc.siblingPath ? `<a href="${rel}${doc.siblingPath}">${esc(doc.siblingName)} ${ico('i-arrow')}</a>` : ''}
-                  <a href="${isEn ? `${rel}?lang=en#lien-he` : `${rel}#lien-he`}">${isEn ? 'Contact' : 'Liên hệ'} ${ico('i-arrow')}</a>
+                  <a href="${rel}#lien-he"${isEn ? ' data-en-home' : ''}>${isEn ? 'Contact' : 'Liên hệ'} ${ico('i-arrow')}</a>
                 </div>
               </div>
             </section>
@@ -1491,6 +1503,7 @@ ${body}
   const ld = [
     websiteLd(),
     personLd(doc.lang),
+    orgLd(doc.lang),
     {
       '@type': 'WebPage', '@id': `${url}#webpage`, url, name: doc.seoTitle || doc.title, description: doc.description,
       isPartOf: { '@id': `${ORIGIN}/#website` }, about: { '@id': `${ORIGIN}/#person` }, author: { '@id': `${ORIGIN}/#person` },
@@ -1546,7 +1559,7 @@ function hubPage(all) {
       <div class="container">
         <header class="kb-head">
           <h2 class="kb-head__t" id="kb-b-${p.slug}" data-fit data-split>${p.h1Html}</h2>
-          <a class="btn btn--dark btn--sm magnetic" href="${rel}${pillarPath(p)}">Xem thêm ${ico('i-arrow', 'ico ico--arrow')}</a>
+          <a class="btn btn--dark btn--sm magnetic" href="${rel}${pillarPath(p)}">Xem thêm<span class="sr-only"> bài viết ${esc(p.name)}</span> ${ico('i-arrow', 'ico ico--arrow')}</a>
         </header>
         ${postList(list, rel)}
       </div>
@@ -1568,14 +1581,14 @@ function hubPage(all) {
         <header class="kb-head">
           <h2 class="kb-head__t" id="kb-latest-title" data-fit data-split>Bài viết <span class="grad">mới nhất</span></h2>
         </header>
-        ${all.length ? postList(latest, rel) : '<p class="kb-none">Bài viết đầu tiên đang được biên soạn</p>'}
+        ${all.length ? postList(latest, rel, 'h3', true) : '<p class="kb-none">Bài viết đầu tiên đang được biên soạn</p>'}
       </div>
     </section>
 ${blocks}
     ${ctaPanel(rel)}`;
 
   const ld = [
-    websiteLd(), personLd(),
+    websiteLd(), personLd(), orgLd(),
     {
       '@type': 'CollectionPage', '@id': `${url}#webpage`, url, name: SITE.hub.title, description: SITE.hub.description,
       isPartOf: { '@id': `${ORIGIN}/#website` }, about: { '@id': `${ORIGIN}/#person` }, author: { '@id': `${ORIGIN}/#person` },
@@ -1590,9 +1603,12 @@ ${blocks}
     breadcrumbLd(url, crumbItems)
   ];
 
+  const hubFirstSizes = latest.length === 1 ? COVER_SIZES.feature : latest.length === 2 ? COVER_SIZES.grid : COVER_SIZES.main;
   return page({
     rel, pagePath: hubPath, articles: all, title: SITE.hub.title, description: SITE.hub.description,
-    image: img, imageAlt: 'Góc kiến thức Marketing của Lê Tuấn Việt', ld, bodyClass: 'kb--hub', main
+    image: img, imageAlt: 'Góc kiến thức Marketing của Lê Tuấn Việt',
+    preload: coverPreload(latest[0], rel, hubFirstSizes),
+    ld, bodyClass: 'kb--hub', main
   });
 }
 
@@ -1637,7 +1653,7 @@ function pillarPage(p, all, pageNum = 1) {
         <header class="kb-head">
           <h2 class="kb-head__t" id="kb-feat-title" data-fit data-split>Bài viết <span class="grad">nổi bật</span></h2>
         </header>
-        ${postList(list.slice(0, FEATURED_MAX), rel)}
+        ${postList(list.slice(0, FEATURED_MAX), rel, 'h3', true)}
       </div>
     </section>` : ''}
     <section class="section kb-sec kb-sec--soft${pageNum === 1 ? '' : ' kb-sec--first'}" aria-labelledby="kb-list-title">
@@ -1645,7 +1661,7 @@ function pillarPage(p, all, pageNum = 1) {
         <header class="kb-head">
           <h2 class="kb-head__t" id="kb-list-title" data-fit data-split>Bài viết <span class="grad">mới nhất</span></h2>
         </header>
-        <div class="kb-grid">${pageItems.map(a => postCard(a, rel, { headingTag: 'h3' })).join('')}</div>
+        <div class="kb-grid">${pageItems.map((a, i) => postCard(a, rel, { headingTag: 'h3', priority: pageNum > 1 && i === 0 })).join('')}</div>
         ${totalPages > 1 ? pager(p, rel, pageNum, totalPages) : ''}
       </div>
     </section>`;
@@ -1655,17 +1671,21 @@ function pillarPage(p, all, pageNum = 1) {
     ${body}
     ${ctaPanel(rel)}`;
 
+  const hubAbs = abs(hubPath);
   const ld = [
-    websiteLd(), personLd(),
+    websiteLd(), personLd(), orgLd(),
+    { '@type': 'CollectionPage', '@id': `${hubAbs}#webpage`, url: hubAbs, name: SITE.hub.name, isPartOf: { '@id': `${ORIGIN}/#website` } },
     {
       '@type': 'CollectionPage', '@id': `${url}#webpage`, url, name: p.title, description: p.description,
-      isPartOf: { '@id': `${abs(hubPath)}#webpage` }, about: { '@type': 'Thing', name: p.name }, author: { '@id': `${ORIGIN}/#person` },
+      isPartOf: { '@id': `${hubAbs}#webpage` }, about: { '@type': 'Thing', name: p.name }, author: { '@id': `${ORIGIN}/#person` },
       breadcrumb: { '@id': `${url}#breadcrumb` }, inLanguage: SITE.lang,
       ...(list.length ? { mainEntity: { '@type': 'ItemList', numberOfItems: list.length, itemListElement: pageItems.map((a, i) => ({ '@type': 'ListItem', position: (pageNum - 1) * LATEST_PER_PAGE + i + 1, url: abs(articlePath(a)), name: a.title })) } } : {})
     },
     breadcrumbLd(url, crumbItems)
   ];
 
+  const firstItem = pageNum === 1 ? list[0] : pageItems[0];
+  const firstSizes = pageNum > 1 ? COVER_SIZES.grid : (list.length === 1 ? COVER_SIZES.feature : list.length === 2 ? COVER_SIZES.grid : COVER_SIZES.main);
   return page({
     rel, pagePath: pPath, articles: all,
     title: pageNum > 1 ? `${p.title} (Trang ${pageNum})` : p.title,
@@ -1673,7 +1693,9 @@ function pillarPage(p, all, pageNum = 1) {
     flexTitle: pageNum > 1,
     // Chủ đề chưa có bài: chưa cho Google lập chỉ mục (tránh trang mỏng), vẫn cho đi theo liên kết
     robots: list.length ? undefined : 'noindex, follow',
-    image: img, imageAlt: `${p.name}, Góc kiến thức của Lê Tuấn Việt`, ld, bodyClass: 'kb--pillar', main
+    image: img, imageAlt: `${p.name}, Góc kiến thức của Lê Tuấn Việt`,
+    preload: coverPreload(firstItem, rel, firstSizes),
+    ld, bodyClass: 'kb--pillar', main
   });
 }
 
@@ -1693,7 +1715,7 @@ function homeSection(all) {
               <h3 class="kbh-post__title"><a href="${articlePath(a)}" data-en="${esc(a.en ? a.en.title : a.title)}">${homeTitle}</a></h3>
               <p class="kbh-post__excerpt" data-en="${esc(a.en ? a.en.excerpt : a.excerpt)}">${esc(a.excerpt || a.description)}</p>
               <div class="kbh-post__foot">
-                <span class="kbh-post__by"><img src="${A.avatar}.webp" alt="" width="36" height="36" loading="lazy" decoding="async"><span><b>${A.name}</b><small>${A.jobTitle}</small></span></span>
+                <span class="kbh-post__by"><img src="${A.avatar}.webp" alt="${A.name}" width="36" height="36" loading="lazy" decoding="async"><span><b>${A.name}</b><small>${A.jobTitle}</small></span></span>
                 <a class="kbh-post__more" href="${articlePath(a)}"><span data-en="Read article">Đọc bài viết</span>${ico('i-arrow')}</a>
               </div>
             </div>

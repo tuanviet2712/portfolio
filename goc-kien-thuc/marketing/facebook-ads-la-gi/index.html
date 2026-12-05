@@ -113,18 +113,7 @@
         "addressCountry": "VN"
       },
       "worksFor": {
-        "@type": "Organization",
-        "@id": "https://letuanviet.com/#taki-group",
-        "name": "TAKI Group",
-        "alternateName": "TAKI",
-        "legalName": "Công ty Cổ phần TAKI GROUP",
-        "url": "https://takigroup.vn/",
-        "description": "Công ty tư vấn và cố vấn doanh nghiệp tại Việt Nam",
-        "sameAs": [
-          "https://taki.vn/",
-          "https://www.facebook.com/takigroup.vn",
-          "https://www.facebook.com/takiacademy.daotaokinhdoanhtmdtai"
-        ]
+        "@id": "https://letuanviet.com/#taki-group"
       },
       "alumniOf": {
         "@type": "CollegeOrUniversity",
@@ -175,6 +164,28 @@
         "https://careerviet.vn/cb-vi/letuanviet",
         "https://github.com/tuanviet2712"
       ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://letuanviet.com/#taki-group",
+      "name": "TAKI Group",
+      "alternateName": "TAKI",
+      "legalName": "Công ty Cổ phần TAKI GROUP",
+      "url": "https://takigroup.vn/",
+      "description": "Công ty tư vấn và cố vấn doanh nghiệp tại Việt Nam",
+      "sameAs": [
+        "https://www.facebook.com/takigroup.vn",
+        "https://www.facebook.com/takiacademy.daotaokinhdoanhtmdtai"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://letuanviet.com/goc-kien-thuc/marketing/#webpage",
+      "url": "https://letuanviet.com/goc-kien-thuc/marketing/",
+      "name": "Marketing",
+      "isPartOf": {
+        "@id": "https://letuanviet.com/#website"
+      }
     },
     {
       "@type": "WebPage",
@@ -373,56 +384,6 @@
       ]
     },
     {
-      "@type": "HowTo",
-      "@id": "https://letuanviet.com/goc-kien-thuc/marketing/facebook-ads-la-gi/#howto",
-      "name": "Cách chạy quảng cáo Facebook 5 bước cho SME",
-      "description": "Quy trình 5 bước thiết lập và vận hành chiến dịch Facebook Ads trong Trình quản lý quảng cáo từ chuẩn bị Meta Pixel và Conversions API, chọn mục tiêu ODAX, cấu hình Nhóm quảng cáo, dựng mẫu quảng cáo đến kiểm chứng giai đoạn máy học.",
-      "inLanguage": "vi-VN",
-      "isPartOf": {
-        "@id": "https://letuanviet.com/goc-kien-thuc/marketing/facebook-ads-la-gi/#webpage"
-      },
-      "image": {
-        "@id": "https://letuanviet.com/goc-kien-thuc/marketing/facebook-ads-la-gi/#primaryimage"
-      },
-      "step": [
-        {
-          "@type": "HowToStep",
-          "position": 1,
-          "name": "Chuẩn bị tài nguyên và dữ liệu theo dõi",
-          "text": "Khởi tạo Business Portfolio (danh mục tài sản kinh doanh của Meta) gồm Fanpage, tài khoản quảng cáo, thẻ thanh toán và thiết lập theo dõi chuyển đổi . Với website, cài Meta Pixel (mã ghi nhận hành vi trình duyệt) cùng Conversions API (giao thức truyền dữ liệu máy chủ) nối với CRM (phần mềm quản lý khách hàng), khớp tham số event_id (mã định danh sự kiện) để tránh đếm gộp 2 lần một đơn và gắn thẻ UTM (tham số theo dõi nguồn chiến dịch) theo Google Analytics Help để so sánh chéo.",
-          "url": "https://letuanviet.com/goc-kien-thuc/marketing/facebook-ads-la-gi/#buoc-1-chuan-bi-tai-nguyen-va-du-lieu-theo-doi"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 2,
-          "name": "Tạo quảng cáo Facebook ở cấp chiến dịch",
-          "text": "Từ bài toán kinh doanh và tầng phễu đã chốt, bạn mở Trình quản lý quảng cáo, bấm Tạo để bắt đầu tạo quảng cáo Facebook và chọn 1 trong 6 mục tiêu ODAX. Trên giao diện tính đến tháng 11/2026, hãy bật Advantage+ Campaign Budget (ngân sách chiến dịch tự phân bổ) hoặc đặt vốn riêng cho mỗi nhóm.",
-          "url": "https://letuanviet.com/goc-kien-thuc/marketing/facebook-ads-la-gi/#buoc-2-tao-quang-cao-facebook-o-cap-chien-dich"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 3,
-          "name": "Thiết lập ngân sách, lịch và tệp đối tượng",
-          "text": "Ở cấp Nhóm quảng cáo, chọn vị trí chuyển đổi, tính ngân sách tuần theo chi phí mục tiêu, đặt lịch chạy liên tục mỗi ngày và lọc tệp từ bước xác định khách hàng mục tiêu kèm loại trừ khách cũ. Tôi ưu tiên giữ tệp đủ rộng theo khu vực và độ tuổi cốt lõi thay vì chồng nhiều lớp sở thích hẹp làm nghẹt không gian của máy học.",
-          "url": "https://letuanviet.com/goc-kien-thuc/marketing/facebook-ads-la-gi/#buoc-3-thiet-lap-ngan-sach-lich-va-tep-doi-tuong"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 4,
-          "name": "Dựng nội dung, định dạng và kiểm duyệt",
-          "text": "Đầu vào của bước này là lợi điểm bán hàng cốt lõi, rào cản người mua, hình ảnh hoặc video thực tế cùng ưu đãi từ chiến lược khuyến mãi . Bạn thiết lập hai đến ba mẫu quảng cáo khác góc tiếp cận kèm CTA (nút kêu gọi hành động) khớp trang đích; từ phản hồi xem và nhấp đầu tiên trên từng mẫu, tín hiệu nội dung sáng tạo sẽ giúp máy học tự sàng lọc người có nhu cầu mua.",
-          "url": "https://letuanviet.com/goc-kien-thuc/marketing/facebook-ads-la-gi/#buoc-4-dung-noi-dung-dinh-dang-va-kiem-duyet"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 5,
-          "name": "Kiểm chứng dữ liệu máy học trước khi tối ưu",
-          "text": "Khi mẫu quảng cáo bắt đầu phân phối, hãy giữ nguyên cấu hình thay vì chỉnh giá thầu quá sớm. Hướng dẫn năm 2026 tại Meta Business Help Center nêu rõ mỗi Nhóm quảng cáo mới hoặc vừa sửa lớn thường cần khoảng 50 sự kiện tối ưu trong 7 ngày để ổn định chi phí trước khi tắt mẫu yếu hay tăng vốn.",
-          "url": "https://letuanviet.com/goc-kien-thuc/marketing/facebook-ads-la-gi/#buoc-5-kiem-chung-du-lieu-may-hoc-truoc-khi-toi-uu"
-        }
-      ]
-    },
-    {
       "@type": "FAQPage",
       "@id": "https://letuanviet.com/goc-kien-thuc/marketing/facebook-ads-la-gi/#faq",
       "isPartOf": {
@@ -541,7 +502,7 @@
           <div class="kbdd__intro">
             <p class="kbdd__title" data-en="Knowledge Hub">Góc kiến thức</p>
             <p class="kbdd__desc" data-en="Marketing insights, AI tools, and real project lessons that turn strategy into measurable growth.">Góc nhìn Marketing, ứng dụng AI và bài học thực chiến giúp biến chiến lược thành hệ thống tăng trưởng.</p>
-            <div class="kbdd__by"><img src="../../../assets/kb/le-tuan-viet.webp" alt="" width="38" height="38" loading="lazy" decoding="async"><span><b>Lê Tuấn Việt</b><small>Marketing Leader</small></span></div>
+            <div class="kbdd__by"><img src="../../../assets/kb/le-tuan-viet.webp" alt="Lê Tuấn Việt" width="38" height="38" loading="lazy" decoding="async"><span><b>Lê Tuấn Việt</b><small>Marketing Leader</small></span></div>
             <a class="kbdd__all" href="../../../goc-kien-thuc/"><span data-en="View all articles">Xem tất cả bài viết</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
           <div class="kbdd__main">
@@ -612,7 +573,7 @@
             </header>
 
 <figure class="kb-art__cover">
-              <picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/facebook-ads-la-gi/9817b3bdae/facebook-ads-la-gi-320.webp 320w, https://img.letuanviet.com/kb/facebook-ads-la-gi/9817b3bdae/facebook-ads-la-gi-640.webp 640w, https://img.letuanviet.com/kb/facebook-ads-la-gi/9817b3bdae/facebook-ads-la-gi.webp 1200w, https://img.letuanviet.com/kb/facebook-ads-la-gi/9817b3bdae/facebook-ads-la-gi-1600.webp 1600w" sizes="(min-width: 840px) 760px, 100vw"><img src="https://img.letuanviet.com/kb/facebook-ads-la-gi/9817b3bdae/facebook-ads-la-gi.jpg" alt="Sơ đồ cấu trúc 3 cấp độ của Facebook Ads, 6 mục tiêu chiến dịch và khung đo lường chuyển đổi 3 tầng cho doanh nghiệp vừa và nhỏ" width="1200" height="630" decoding="async" fetchpriority="high"></picture>
+              <picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/facebook-ads-la-gi/9817b3bdae/facebook-ads-la-gi-320.webp 320w, https://img.letuanviet.com/kb/facebook-ads-la-gi/9817b3bdae/facebook-ads-la-gi-640.webp 640w, https://img.letuanviet.com/kb/facebook-ads-la-gi/9817b3bdae/facebook-ads-la-gi.webp 1200w, https://img.letuanviet.com/kb/facebook-ads-la-gi/9817b3bdae/facebook-ads-la-gi-1600.webp 1600w" sizes="(min-width: 840px) 760px, 100vw"><img src="https://img.letuanviet.com/kb/facebook-ads-la-gi/9817b3bdae/facebook-ads-la-gi.jpg" alt="Sơ đồ cấu trúc 3 cấp độ của Facebook Ads, 6 mục tiêu chiến dịch và khung đo lường chuyển đổi 3 tầng cho doanh nghiệp" width="1200" height="630" loading="eager" decoding="async" fetchpriority="high"></picture>
               <figcaption>Vận hành Facebook Ads trong Trình quản lý quảng cáo giúp kết nối mục tiêu chiến dịch với dữ liệu chuyển đổi thật</figcaption>
             </figure>
 
@@ -640,7 +601,7 @@
 <figure class="kb-fig"><img loading="lazy" decoding="async" src="https://img.letuanviet.com/kb/facebook-ads-la-gi/9817b3bdae/facebook-ads-la-gi/01-facebook-ads-la-gi.webp" srcset="https://img.letuanviet.com/kb/facebook-ads-la-gi/9817b3bdae/facebook-ads-la-gi/01-facebook-ads-la-gi-800.webp 800w, https://img.letuanviet.com/kb/facebook-ads-la-gi/9817b3bdae/facebook-ads-la-gi/01-facebook-ads-la-gi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Sơ đồ phân cấp 3 cấp độ chiến dịch của Meta gồm Chiến dịch, Nhóm quảng cáo và Quảng cáo kèm phạm vi thiết lập từng tầng" width="1600" height="900"><figcaption>Cấu trúc ba cấp độ tách bạch việc chọn mục tiêu ở tầng Chiến dịch khỏi việc thử nghiệm đối tượng và mẫu quảng cáo bên dưới</figcaption></figure>
 <h3 id="co-che-dau-gia-gia-tri-tong-va-may-hoc-phan-phoi">Cơ chế đấu giá Giá trị tổng và máy học phân phối</h3>
 <p>Vậy vì sao nhiều đơn vị tăng giá thầu mà chi phí vẫn đắt đỏ? Tài liệu <a href="https://developers.facebook.com/docs/marketing-apis/" target="_blank" rel="noopener">cơ chế đấu giá của Meta</a> giải thích hệ thống xếp hạng theo Giá trị tổng từ ba thành phần: giá thầu của nhà quảng cáo, tỷ lệ hành động ước tính và chất lượng mỗi mẫu quảng cáo ở&nbsp;phiên&nbsp;đấu.</p>
-<figure class="kb-fig"><img loading="lazy" decoding="async" src="https://img.letuanviet.com/kb/facebook-ads-la-gi/9817b3bdae/facebook-ads-la-gi/02-facebook-ads-la-gi.webp" srcset="https://img.letuanviet.com/kb/facebook-ads-la-gi/9817b3bdae/facebook-ads-la-gi/02-facebook-ads-la-gi-800.webp 800w, https://img.letuanviet.com/kb/facebook-ads-la-gi/9817b3bdae/facebook-ads-la-gi/02-facebook-ads-la-gi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Mô hình công thức đấu giá Giá trị tổng của Meta kết hợp giá thầu nhà quảng cáo, tỷ lệ hành động ước tính và chất lượng mẫu quảng cáo" width="1600" height="900"><figcaption>Phiên đấu giá trao vị trí hiển thị theo Giá trị tổng nên nội dung sát nhu cầu giúp giảm áp lực nâng giá thầu</figcaption></figure>
+<figure class="kb-fig"><img loading="lazy" decoding="async" src="https://img.letuanviet.com/kb/facebook-ads-la-gi/9817b3bdae/facebook-ads-la-gi/02-facebook-ads-la-gi.webp" srcset="https://img.letuanviet.com/kb/facebook-ads-la-gi/9817b3bdae/facebook-ads-la-gi/02-facebook-ads-la-gi-800.webp 800w, https://img.letuanviet.com/kb/facebook-ads-la-gi/9817b3bdae/facebook-ads-la-gi/02-facebook-ads-la-gi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Mô hình công thức đấu giá Giá trị tổng của Meta kết hợp giá thầu nhà quảng cáo, tỷ lệ hành động ước tính và chất lượng" width="1600" height="900"><figcaption>Phiên đấu giá trao vị trí hiển thị theo Giá trị tổng nên nội dung sát nhu cầu giúp giảm áp lực nâng giá thầu</figcaption></figure>
 <p>Khi thông điệp chạm đúng nhu cầu và trang đích tải mượt, xác suất hành động tăng lên giúp doanh nghiệp thắng phiên đấu với mức chi thấp hơn. Khi rà soát tài khoản, tôi luôn kiểm tra độ khớp giữa mẫu quảng cáo và trang đích trước khi nâng thầu. Khác biệt nằm ở giá trị&nbsp;phiên&nbsp;đấu.</p>
 <h2 id="phan-biet-boost-post-va-trinh-quan-ly-quang-cao">Phân biệt Boost Post và Trình quản lý quảng cáo</h2>
 <p>Boost Post (nút quảng cáo bài viết) là thao tác đẩy nhanh bài đăng Fanpage (trang thương hiệu) để tăng tiếp cận bề nổi. Ngược lại, Trình quản lý quảng cáo (Meta Ads Manager) giúp kiểm soát mục tiêu, dữ liệu chuyển đổi và chi phí&nbsp;mỗi&nbsp;đơn.</p>
@@ -682,7 +643,7 @@
 <figure class="kb-fig"><img loading="lazy" decoding="async" src="https://img.letuanviet.com/kb/facebook-ads-la-gi/9817b3bdae/facebook-ads-la-gi/04-facebook-ads-la-gi.webp" srcset="https://img.letuanviet.com/kb/facebook-ads-la-gi/9817b3bdae/facebook-ads-la-gi/04-facebook-ads-la-gi-800.webp 800w, https://img.letuanviet.com/kb/facebook-ads-la-gi/9817b3bdae/facebook-ads-la-gi/04-facebook-ads-la-gi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Sơ đồ xếp 6 mục tiêu chiến dịch ODAX tương ứng với ba giai đoạn nhận biết, cân nhắc và chuyển đổi trên hành trình mua hàng" width="1600" height="900"><figcaption>Chọn mục tiêu ODAX khớp giai đoạn mua hàng giúp máy học tìm đúng nhóm người có lịch sử thực hiện hành vi đó</figcaption></figure>
 <p>Lưu ý khi đọc bảng: kết quả còn phụ thuộc vào vị trí chuyển đổi ở cấp Nhóm quảng cáo như hộp thư Messenger, Lead Form (biểu mẫu điền nhanh trên Facebook) hay website. Vậy nếu vốn tuần còn mỏng và chưa tạo đủ lượt mua cho Learning Phase (giai đoạn máy học) theo hướng dẫn của <a href="https://www.facebook.com/business/help" target="_blank" rel="noopener">Meta Business Help Center</a> thì xử lý sao? Khi đó, tôi ưu tiên lùi sự kiện tối ưu lên bước Thêm vào giỏ hàng để thuật toán đủ mẫu học. Đã tối ưu chuyển đổi là phải đủ&nbsp;dữ&nbsp;liệu.</p>
 <aside class="kb-cta kb-cta--mid" aria-label="Trao đổi với Lê Tuấn Việt">
-  <img class="kb-cta__ava" src="../../../assets/kb/le-tuan-viet.webp" alt="" width="52" height="52" loading="lazy" decoding="async">
+  <img class="kb-cta__ava" src="../../../assets/kb/le-tuan-viet.webp" alt="Lê Tuấn Việt" width="52" height="52" loading="lazy" decoding="async">
   <div class="kb-cta__txt">
     <p class="kb-cta__t">Chi phí mỗi khách tiềm năng đang tăng cao?</p>
     <p class="kb-cta__d">Nhắn tôi cùng rà soát cấu trúc chiến dịch</p>
@@ -789,7 +750,7 @@
               <img class="kb-authorbox__photo" src="../../../assets/kb/le-tuan-viet.webp" alt="Lê Tuấn Việt, Marketing Leader tại TAKI Group" width="96" height="96" loading="lazy" decoding="async">
               <div class="kb-authorbox__body">
                 <p class="kb-authorbox__name">Lê Tuấn Việt <svg aria-hidden="true"><use href="#i-verified"/></svg></p>
-                <p class="kb-authorbox__role">Marketing Leader tại <a href="https://taki.vn" target="_blank" rel="noopener">TAKI Group</a></p>
+                <p class="kb-authorbox__role">Marketing Leader tại <a href="https://takigroup.vn/" target="_blank" rel="noopener">TAKI Group</a></p>
                 <p class="kb-authorbox__slogan"><b class="kb-authorbox__pos">Marketing &amp; Growth Architect</b>Biến chiến lược thành hệ thống. Biến hệ thống thành tăng trưởng.</p>
                 <p class="kb-authorbox__bio"><a href="../../../">Lê Tuấn Việt</a> có hơn 4 năm kinh nghiệm trong Marketing, từng tư vấn chiến lược cho hơn 200 doanh nghiệp SME. Anh bắt đầu từ bài toán kinh doanh, chuyển mục tiêu thành kế hoạch, quy trình triển khai và hệ thống KPI rõ ràng. Từ đó, các hoạt động Marketing được phối hợp, đo lường và tối ưu để tạo ra tăng trưởng bền vững.</p>
                 <div class="kb-authorbox__links">
@@ -839,11 +800,11 @@
               <section class="kb-side__box" aria-labelledby="kb-side-new">
                 <p class="kb-side__t" id="kb-side-new">Kiến thức mới</p>
                 <ul class="kb-side__posts">
-                <li><a class="kb-side__post" href="../../../goc-kien-thuc/tin-tuc-goc-nhin/nhan-vien-nvidia-muon-jensen-huang-tro-lai/"><span class="kb-side__img"><img src="https://img.letuanviet.com/kb/nhan-vien-nvidia-muon-jensen-huang-tro-lai/548f218f5a/nhan-vien-nvidia-muon-jensen-huang-tro-lai-320.webp" alt="" width="320" height="168" loading="lazy" decoding="async"></span><span class="kb-side__txt"><b title="Nhân viên Nvidia muốn Jensen Huang trở lại: bạn cần để ý gì?"><span>Nhân viên Nvidia muốn Jensen</span> <span>Huang trở lại: bạn cần để ý gì?</span></b><small><time datetime="2026-11-23">23/11/2026</time></small></span></a></li>
-                <li><a class="kb-side__post" href="../../../goc-kien-thuc/du-an-va-bai-hoc/chien-luoc-marketing-cua-chinsu/"><span class="kb-side__img"><img src="https://img.letuanviet.com/kb/chien-luoc-marketing-cua-chinsu/dd108c74bd/chien-luoc-marketing-cua-chinsu-320.webp" alt="" width="320" height="168" loading="lazy" decoding="async"></span><span class="kb-side__txt"><b title="Chiến lược marketing của Chinsu và cơ chế 4P"><span>Chiến lược marketing</span> <span>của Chinsu và cơ chế 4P</span></b><small><time datetime="2026-11-23">23/11/2026</time></small></span></a></li>
-                <li><a class="kb-side__post" href="../../../goc-kien-thuc/marketing/trinh-quan-ly-quang-cao-la-gi/"><span class="kb-side__img"><img src="https://img.letuanviet.com/kb/trinh-quan-ly-quang-cao-la-gi/abccb9b71a/trinh-quan-ly-quang-cao-la-gi-320.webp" alt="" width="320" height="168" loading="lazy" decoding="async"></span><span class="kb-side__txt"><b title="Trình quản lý quảng cáo là gì và cách dùng"><span>Trình quản lý quảng</span> <span>cáo là gì và cách dùng</span></b><small><time datetime="2026-11-23">23/11/2026</time></small></span></a></li>
-                <li><a class="kb-side__post" href="../../../goc-kien-thuc/du-an-va-bai-hoc/chien-luoc-marketing-cua-starbucks/"><span class="kb-side__img"><img src="https://img.letuanviet.com/kb/chien-luoc-marketing-cua-starbucks/4342814b13/chien-luoc-marketing-cua-starbucks-320.webp" alt="" width="320" height="168" loading="lazy" decoding="async"></span><span class="kb-side__txt"><b title="Chiến lược marketing của Starbucks và hệ 7P"><span>Chiến lược marketing</span> <span>của Starbucks và hệ 7P</span></b><small><time datetime="2026-11-22">22/11/2026</time></small></span></a></li>
-                <li><a class="kb-side__post" href="../../../goc-kien-thuc/du-an-va-bai-hoc/chien-luoc-marketing-cua-milo/"><span class="kb-side__img"><img src="https://img.letuanviet.com/kb/chien-luoc-marketing-cua-milo/4bc8e99527/chien-luoc-marketing-cua-milo-320.webp" alt="" width="320" height="168" loading="lazy" decoding="async"></span><span class="kb-side__txt"><b title="Chiến lược marketing của Milo và cơ chế 4P"><span>Chiến lược marketing</span> <span>của Milo và cơ chế 4P</span></b><small><time datetime="2026-11-22">22/11/2026</time></small></span></a></li>
+                <li><a class="kb-side__post" href="../../../goc-kien-thuc/tin-tuc-goc-nhin/nhan-vien-nvidia-muon-jensen-huang-tro-lai/"><span class="kb-side__img"><img src="https://img.letuanviet.com/kb/nhan-vien-nvidia-muon-jensen-huang-tro-lai/548f218f5a/nhan-vien-nvidia-muon-jensen-huang-tro-lai-320.webp" alt="Sơ đồ phân biệt tiếng nói ủng hộ trên mạng với quyền bổ nhiệm CEO của hội đồng quản trị Nvidia" width="320" height="168" loading="lazy" decoding="async"></span><span class="kb-side__txt"><b title="Nhân viên Nvidia muốn Jensen Huang trở lại: bạn cần để ý gì?"><span>Nhân viên Nvidia muốn Jensen</span> <span>Huang trở lại: bạn cần để ý gì?</span></b><small><time datetime="2026-11-23">23/11/2026</time></small></span></a></li>
+                <li><a class="kb-side__post" href="../../../goc-kien-thuc/du-an-va-bai-hoc/chien-luoc-marketing-cua-chinsu/"><span class="kb-side__img"><img src="https://img.letuanviet.com/kb/chien-luoc-marketing-cua-chinsu/dd108c74bd/chien-luoc-marketing-cua-chinsu-320.webp" alt="Sơ đồ chiến lược marketing của Chinsu kết nối khẩu vị đại chúng, phân tầng giá với Nam Ngư và độ phủ kênh bán lẻ" width="320" height="168" loading="lazy" decoding="async"></span><span class="kb-side__txt"><b title="Chiến lược marketing của Chinsu và cơ chế 4P"><span>Chiến lược marketing</span> <span>của Chinsu và cơ chế 4P</span></b><small><time datetime="2026-11-23">23/11/2026</time></small></span></a></li>
+                <li><a class="kb-side__post" href="../../../goc-kien-thuc/marketing/trinh-quan-ly-quang-cao-la-gi/"><span class="kb-side__img"><img src="https://img.letuanviet.com/kb/trinh-quan-ly-quang-cao-la-gi/abccb9b71a/trinh-quan-ly-quang-cao-la-gi-320.webp" alt="Sơ đồ cấu trúc ba cấp của trình quản lý quảng cáo kết nối Meta Pixel và khung đo lường ba tầng cho doanh nghiệp" width="320" height="168" loading="lazy" decoding="async"></span><span class="kb-side__txt"><b title="Trình quản lý quảng cáo là gì và cách dùng"><span>Trình quản lý quảng</span> <span>cáo là gì và cách dùng</span></b><small><time datetime="2026-11-23">23/11/2026</time></small></span></a></li>
+                <li><a class="kb-side__post" href="../../../goc-kien-thuc/du-an-va-bai-hoc/chien-luoc-marketing-cua-starbucks/"><span class="kb-side__img"><img src="https://img.letuanviet.com/kb/chien-luoc-marketing-cua-starbucks/4342814b13/chien-luoc-marketing-cua-starbucks-320.webp" alt="Sơ đồ chiến lược marketing của Starbucks kết nối định vị không gian thứ ba, hệ dịch vụ 7P và ứng dụng trả trước" width="320" height="168" loading="lazy" decoding="async"></span><span class="kb-side__txt"><b title="Chiến lược marketing của Starbucks và hệ 7P"><span>Chiến lược marketing</span> <span>của Starbucks và hệ 7P</span></b><small><time datetime="2026-11-22">22/11/2026</time></small></span></a></li>
+                <li><a class="kb-side__post" href="../../../goc-kien-thuc/du-an-va-bai-hoc/chien-luoc-marketing-cua-milo/"><span class="kb-side__img"><img src="https://img.letuanviet.com/kb/chien-luoc-marketing-cua-milo/4bc8e99527/chien-luoc-marketing-cua-milo-320.webp" alt="Sơ đồ chiến lược marketing của Milo tại Việt Nam kết nối cơ chế thuyết phục kép, điểm chạm học đường và bậc thang" width="320" height="168" loading="lazy" decoding="async"></span><span class="kb-side__txt"><b title="Chiến lược marketing của Milo và cơ chế 4P"><span>Chiến lược marketing</span> <span>của Milo và cơ chế 4P</span></b><small><time datetime="2026-11-22">22/11/2026</time></small></span></a></li>
                 </ul>
               </section>
             </div>
@@ -879,63 +840,63 @@
         </header>
         <div class="kb-more__viewport" data-more-viewport>
           <div class="kb-more__track" data-more-track><article class="kb-post kb-post--slide">
-          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/google-ads-la-gi-2/1414d51b64/google-ads-la-gi-2-320.webp 320w, https://img.letuanviet.com/kb/google-ads-la-gi-2/1414d51b64/google-ads-la-gi-2-640.webp 640w, https://img.letuanviet.com/kb/google-ads-la-gi-2/1414d51b64/google-ads-la-gi-2.webp 1200w, https://img.letuanviet.com/kb/google-ads-la-gi-2/1414d51b64/google-ads-la-gi-2-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/google-ads-la-gi-2/1414d51b64/google-ads-la-gi-2.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-12-01"><b>01</b> <span>12/2026</span></time></div>
+          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/google-ads-la-gi-2/1414d51b64/google-ads-la-gi-2-320.webp 320w, https://img.letuanviet.com/kb/google-ads-la-gi-2/1414d51b64/google-ads-la-gi-2-640.webp 640w, https://img.letuanviet.com/kb/google-ads-la-gi-2/1414d51b64/google-ads-la-gi-2.webp 1200w, https://img.letuanviet.com/kb/google-ads-la-gi-2/1414d51b64/google-ads-la-gi-2-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/google-ads-la-gi-2/1414d51b64/google-ads-la-gi-2.jpg" alt="Sơ đồ cơ chế đấu giá Google Ads, bảng chọn 5 loại chiến dịch và quy trình chạy 5 bước kiểm soát chuyển đổi cho" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-12-01"><b>01</b> <span>12/2026</span></time></div>
           <div class="kb-post__body">
             
             <h3 class="kb-post__t"><a href="../../../goc-kien-thuc/marketing/google-ads-la-gi-2/">Google Ads là gì, cách chạy quảng cáo&nbsp;Google</a></h3>
             <p class="kb-post__x">Google Ads kết nối doanh nghiệp với nhu cầu tìm kiếm chủ động qua cơ chế đấu giá thời gian thực kết hợp giá thầu và chất lượng trang đích. Bài viết đối chiếu kênh trả phí với tìm kiếm tự nhiên, hướng dẫn chọn chiến dịch, thiết lập năm bước và đọc chỉ số ba tầng.</p>
           </div>
         </article><article class="kb-post kb-post--slide">
-          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/chay-quang-cao-la-gi/fd3cce07ac/chay-quang-cao-la-gi-320.webp 320w, https://img.letuanviet.com/kb/chay-quang-cao-la-gi/fd3cce07ac/chay-quang-cao-la-gi-640.webp 640w, https://img.letuanviet.com/kb/chay-quang-cao-la-gi/fd3cce07ac/chay-quang-cao-la-gi.webp 1200w, https://img.letuanviet.com/kb/chay-quang-cao-la-gi/fd3cce07ac/chay-quang-cao-la-gi-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/chay-quang-cao-la-gi/fd3cce07ac/chay-quang-cao-la-gi.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-12-03"><b>03</b> <span>12/2026</span></time></div>
+          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/chay-quang-cao-la-gi/fd3cce07ac/chay-quang-cao-la-gi-320.webp 320w, https://img.letuanviet.com/kb/chay-quang-cao-la-gi/fd3cce07ac/chay-quang-cao-la-gi-640.webp 640w, https://img.letuanviet.com/kb/chay-quang-cao-la-gi/fd3cce07ac/chay-quang-cao-la-gi.webp 1200w, https://img.letuanviet.com/kb/chay-quang-cao-la-gi/fd3cce07ac/chay-quang-cao-la-gi-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/chay-quang-cao-la-gi/fd3cce07ac/chay-quang-cao-la-gi.jpg" alt="Sơ đồ ba kênh Google, Meta, TikTok nối với hành vi khách hàng và chỉ số khách đạt chuẩn" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-12-03"><b>03</b> <span>12/2026</span></time></div>
           <div class="kb-post__body">
             
             <h3 class="kb-post__t"><a href="../../../goc-kien-thuc/marketing/chay-quang-cao-la-gi/">Chạy quảng cáo là gì, cách chọn&nbsp;kênh</a></h3>
             <p class="kb-post__x">Chạy quảng cáo chỉ phát huy khi sản phẩm, trang đích, cách đo và người tiếp nhận đã sẵn sàng. Bài viết đối chiếu quảng cáo trả phí với tiếp cận tự nhiên, hướng dẫn chọn kênh theo hành vi khách hàng và đọc kết quả theo khách hàng đạt chuẩn.</p>
           </div>
         </article><article class="kb-post kb-post--slide">
-          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/tiktok-ads-la-gi/cdfc12199c/tiktok-ads-la-gi-320.webp 320w, https://img.letuanviet.com/kb/tiktok-ads-la-gi/cdfc12199c/tiktok-ads-la-gi-640.webp 640w, https://img.letuanviet.com/kb/tiktok-ads-la-gi/cdfc12199c/tiktok-ads-la-gi.webp 1200w, https://img.letuanviet.com/kb/tiktok-ads-la-gi/cdfc12199c/tiktok-ads-la-gi-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/tiktok-ads-la-gi/cdfc12199c/tiktok-ads-la-gi.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-25"><b>25</b> <span>11/2026</span></time></div>
+          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/tiktok-ads-la-gi/cdfc12199c/tiktok-ads-la-gi-320.webp 320w, https://img.letuanviet.com/kb/tiktok-ads-la-gi/cdfc12199c/tiktok-ads-la-gi-640.webp 640w, https://img.letuanviet.com/kb/tiktok-ads-la-gi/cdfc12199c/tiktok-ads-la-gi.webp 1200w, https://img.letuanviet.com/kb/tiktok-ads-la-gi/cdfc12199c/tiktok-ads-la-gi-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/tiktok-ads-la-gi/cdfc12199c/tiktok-ads-la-gi.jpg" alt="Sơ đồ phối hợp phễu quảng cáo giữa TikTok Ads mở rộng tiếp cận bằng video ngắn và Zalo Ads định danh khách hàng" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-25"><b>25</b> <span>11/2026</span></time></div>
           <div class="kb-post__body">
             
             <h3 class="kb-post__t"><a href="../../../goc-kien-thuc/marketing/tiktok-ads-la-gi/">TikTok Ads là gì, cách kết hợp Zalo&nbsp;Ads</a></h3>
             <p class="kb-post__x">TikTok Ads phân phối video ngắn theo tín hiệu tương tác để mở phễu nhu cầu, còn Zalo Ads giúp định danh và chăm sóc khách hàng qua số điện thoại. Bài viết phân tích ngưỡng ngân sách, quy trình bốn bước phối hợp hai kênh và khung đo ba tầng cho doanh nghiệp vừa và nhỏ.</p>
           </div>
         </article><article class="kb-post kb-post--slide">
-          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/dich-vu-quang-cao-google-tieu-chi-lua-chon/4a1b51b561/dich-vu-quang-cao-google-tieu-chi-lua-chon-320.webp 320w, https://img.letuanviet.com/kb/dich-vu-quang-cao-google-tieu-chi-lua-chon/4a1b51b561/dich-vu-quang-cao-google-tieu-chi-lua-chon-640.webp 640w, https://img.letuanviet.com/kb/dich-vu-quang-cao-google-tieu-chi-lua-chon/4a1b51b561/dich-vu-quang-cao-google-tieu-chi-lua-chon.webp 1200w, https://img.letuanviet.com/kb/dich-vu-quang-cao-google-tieu-chi-lua-chon/4a1b51b561/dich-vu-quang-cao-google-tieu-chi-lua-chon-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/dich-vu-quang-cao-google-tieu-chi-lua-chon/4a1b51b561/dich-vu-quang-cao-google-tieu-chi-lua-chon.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-12-05"><b>05</b> <span>12/2026</span></time></div>
+          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/dich-vu-quang-cao-google-tieu-chi-lua-chon/4a1b51b561/dich-vu-quang-cao-google-tieu-chi-lua-chon-320.webp 320w, https://img.letuanviet.com/kb/dich-vu-quang-cao-google-tieu-chi-lua-chon/4a1b51b561/dich-vu-quang-cao-google-tieu-chi-lua-chon-640.webp 640w, https://img.letuanviet.com/kb/dich-vu-quang-cao-google-tieu-chi-lua-chon/4a1b51b561/dich-vu-quang-cao-google-tieu-chi-lua-chon.webp 1200w, https://img.letuanviet.com/kb/dich-vu-quang-cao-google-tieu-chi-lua-chon/4a1b51b561/dich-vu-quang-cao-google-tieu-chi-lua-chon-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/dich-vu-quang-cao-google-tieu-chi-lua-chon/4a1b51b561/dich-vu-quang-cao-google-tieu-chi-lua-chon.jpg" alt="Sơ đồ so sánh dịch vụ quản lý chiến dịch với chỉ thuê tài khoản, kèm bốn tiêu chí chọn đơn vị chạy quảng cáo Google" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-12-05"><b>05</b> <span>12/2026</span></time></div>
           <div class="kb-post__body">
             
             <h3 class="kb-post__t"><a href="../../../goc-kien-thuc/marketing/dich-vu-quang-cao-google-tieu-chi-lua-chon/">Dịch vụ quảng cáo Google nên chọn theo bằng chứng hay báo&nbsp;giá?</a></h3>
             <p class="kb-post__x">Chọn dịch vụ quảng cáo Google theo bằng chứng về quyền tài khoản, phạm vi công việc, phí và cách đo thay vì chỉ nhìn báo giá thấp. Bài có bảng chọn nhà cung cấp, checklist sẵn sàng thuê và khung đo ba tầng từ lượt nhấp đến doanh thu.</p>
           </div>
         </article><article class="kb-post kb-post--slide">
-          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/google-ads-la-gi/8131a4a4fe/google-ads-la-gi-320.webp 320w, https://img.letuanviet.com/kb/google-ads-la-gi/8131a4a4fe/google-ads-la-gi-640.webp 640w, https://img.letuanviet.com/kb/google-ads-la-gi/8131a4a4fe/google-ads-la-gi.webp 1200w, https://img.letuanviet.com/kb/google-ads-la-gi/8131a4a4fe/google-ads-la-gi-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/google-ads-la-gi/8131a4a4fe/google-ads-la-gi.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-16"><b>16</b> <span>11/2026</span></time></div>
+          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/google-ads-la-gi/8131a4a4fe/google-ads-la-gi-320.webp 320w, https://img.letuanviet.com/kb/google-ads-la-gi/8131a4a4fe/google-ads-la-gi-640.webp 640w, https://img.letuanviet.com/kb/google-ads-la-gi/8131a4a4fe/google-ads-la-gi.webp 1200w, https://img.letuanviet.com/kb/google-ads-la-gi/8131a4a4fe/google-ads-la-gi-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/google-ads-la-gi/8131a4a4fe/google-ads-la-gi.jpg" alt="Sơ đồ cơ chế hoạt động của Google Ads kết nối Điểm chất lượng, Xếp hạng quảng cáo, lựa chọn chiến dịch và khung đo" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-16"><b>16</b> <span>11/2026</span></time></div>
           <div class="kb-post__body">
             
             <h3 class="kb-post__t"><a href="../../../goc-kien-thuc/marketing/google-ads-la-gi/">Google Ads là gì, cách chọn và đo cho&nbsp;SME</a></h3>
             <p class="kb-post__x">Google Ads là nền tảng quảng cáo trả phí của Google vận hành theo cơ chế đấu giá thời gian thực. Bài viết làm rõ công thức tính phí thực trả, bảng chọn loại chiến dịch, quy trình 5 bước kiểm soát ngân sách và khung đo lường ba tầng.</p>
           </div>
         </article><article class="kb-post kb-post--slide">
-          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/trinh-quan-ly-quang-cao-la-gi/abccb9b71a/trinh-quan-ly-quang-cao-la-gi-320.webp 320w, https://img.letuanviet.com/kb/trinh-quan-ly-quang-cao-la-gi/abccb9b71a/trinh-quan-ly-quang-cao-la-gi-640.webp 640w, https://img.letuanviet.com/kb/trinh-quan-ly-quang-cao-la-gi/abccb9b71a/trinh-quan-ly-quang-cao-la-gi.webp 1200w, https://img.letuanviet.com/kb/trinh-quan-ly-quang-cao-la-gi/abccb9b71a/trinh-quan-ly-quang-cao-la-gi-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/trinh-quan-ly-quang-cao-la-gi/abccb9b71a/trinh-quan-ly-quang-cao-la-gi.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-23"><b>23</b> <span>11/2026</span></time></div>
+          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/trinh-quan-ly-quang-cao-la-gi/abccb9b71a/trinh-quan-ly-quang-cao-la-gi-320.webp 320w, https://img.letuanviet.com/kb/trinh-quan-ly-quang-cao-la-gi/abccb9b71a/trinh-quan-ly-quang-cao-la-gi-640.webp 640w, https://img.letuanviet.com/kb/trinh-quan-ly-quang-cao-la-gi/abccb9b71a/trinh-quan-ly-quang-cao-la-gi.webp 1200w, https://img.letuanviet.com/kb/trinh-quan-ly-quang-cao-la-gi/abccb9b71a/trinh-quan-ly-quang-cao-la-gi-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/trinh-quan-ly-quang-cao-la-gi/abccb9b71a/trinh-quan-ly-quang-cao-la-gi.jpg" alt="Sơ đồ cấu trúc ba cấp của trình quản lý quảng cáo kết nối Meta Pixel và khung đo lường ba tầng cho doanh nghiệp" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-23"><b>23</b> <span>11/2026</span></time></div>
           <div class="kb-post__body">
             
             <h3 class="kb-post__t"><a href="../../../goc-kien-thuc/marketing/trinh-quan-ly-quang-cao-la-gi/">Trình quản lý quảng cáo là gì và cách&nbsp;dùng</a></h3>
             <p class="kb-post__x">Trình quản lý quảng cáo là nền tảng điều hành chiến dịch trả phí theo cấu trúc ba cấp. Bài viết đối chiếu công cụ này với Trung tâm quảng cáo, hướng dẫn bốn bước thiết lập có đầu ra và khung đối soát chỉ số ba tầng cho doanh nghiệp vừa và nhỏ.</p>
           </div>
         </article><article class="kb-post kb-post--slide">
-          <div class="kb-post__fig"><picture><source type="image/webp" srcset="../../../assets/kb/ke-hoach-chay-quang-cao-facebook-320.webp 320w, ../../../assets/kb/ke-hoach-chay-quang-cao-facebook-640.webp 640w, ../../../assets/kb/ke-hoach-chay-quang-cao-facebook.webp 1200w, ../../../assets/kb/ke-hoach-chay-quang-cao-facebook-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="../../../assets/kb/ke-hoach-chay-quang-cao-facebook.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-10-27"><b>27</b> <span>10/2026</span></time></div>
+          <div class="kb-post__fig"><picture><source type="image/webp" srcset="../../../assets/kb/ke-hoach-chay-quang-cao-facebook-320.webp 320w, ../../../assets/kb/ke-hoach-chay-quang-cao-facebook-640.webp 640w, ../../../assets/kb/ke-hoach-chay-quang-cao-facebook.webp 1200w, ../../../assets/kb/ke-hoach-chay-quang-cao-facebook-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="../../../assets/kb/ke-hoach-chay-quang-cao-facebook.jpg" alt="Cấu trúc bản kế hoạch chạy quảng cáo Facebook nối mục tiêu kinh doanh với đối tượng, ngân sách và đo lường cho SME" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-10-27"><b>27</b> <span>10/2026</span></time></div>
           <div class="kb-post__body">
             
             <h3 class="kb-post__t"><a href="../../../goc-kien-thuc/marketing/ke-hoach-chay-quang-cao-facebook/">Kế hoạch chạy quảng cáo Facebook cho&nbsp;SME</a></h3>
             <p class="kb-post__x">Bản kế hoạch chạy quảng cáo Facebook giúp doanh nghiệp vừa và nhỏ nối mục tiêu kinh doanh với đối tượng, ngân sách, ngưỡng điều chỉnh và trách nhiệm xử lý khách hàng trước khi chi tiêu.</p>
           </div>
         </article><article class="kb-post kb-post--slide">
-          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/nguong-thanh-toan-facebook/66d39cabf1/nguong-thanh-toan-facebook-320.webp 320w, https://img.letuanviet.com/kb/nguong-thanh-toan-facebook/66d39cabf1/nguong-thanh-toan-facebook-640.webp 640w, https://img.letuanviet.com/kb/nguong-thanh-toan-facebook/66d39cabf1/nguong-thanh-toan-facebook.webp 1200w, https://img.letuanviet.com/kb/nguong-thanh-toan-facebook/66d39cabf1/nguong-thanh-toan-facebook-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/nguong-thanh-toan-facebook/66d39cabf1/nguong-thanh-toan-facebook.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-28"><b>28</b> <span>11/2026</span></time></div>
+          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/nguong-thanh-toan-facebook/66d39cabf1/nguong-thanh-toan-facebook-320.webp 320w, https://img.letuanviet.com/kb/nguong-thanh-toan-facebook/66d39cabf1/nguong-thanh-toan-facebook-640.webp 640w, https://img.letuanviet.com/kb/nguong-thanh-toan-facebook/66d39cabf1/nguong-thanh-toan-facebook.webp 1200w, https://img.letuanviet.com/kb/nguong-thanh-toan-facebook/66d39cabf1/nguong-thanh-toan-facebook-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/nguong-thanh-toan-facebook/66d39cabf1/nguong-thanh-toan-facebook.jpg" alt="Sơ đồ phân biệt ngưỡng thanh toán Facebook với ngân sách, giới hạn chi tiêu và hạn mức thẻ trong quy trình kiểm" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-11-28"><b>28</b> <span>11/2026</span></time></div>
           <div class="kb-post__body">
             
             <h3 class="kb-post__t"><a href="../../../goc-kien-thuc/marketing/nguong-thanh-toan-facebook/">Ngưỡng thanh toán Facebook và cách kiểm&nbsp;soát</a></h3>
             <p class="kb-post__x">Ngưỡng thanh toán Facebook quyết định thời điểm Meta thu tiền, không giữ tổng chi trong một mức nào. Bài tách ngưỡng khỏi ngân sách và giới hạn chi tiêu, dựng khung dự toán một tháng và so sánh trả trước với trả sau cho doanh nghiệp vừa và nhỏ.</p>
           </div>
         </article><article class="kb-post kb-post--slide">
-          <div class="kb-post__fig"><picture><source type="image/webp" srcset="../../../assets/kb/chien-luoc-digital-marketing-320.webp 320w, ../../../assets/kb/chien-luoc-digital-marketing-640.webp 640w, ../../../assets/kb/chien-luoc-digital-marketing.webp 1200w, ../../../assets/kb/chien-luoc-digital-marketing-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="../../../assets/kb/chien-luoc-digital-marketing.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-10-27"><b>27</b> <span>10/2026</span></time></div>
+          <div class="kb-post__fig"><picture><source type="image/webp" srcset="../../../assets/kb/chien-luoc-digital-marketing-320.webp 320w, ../../../assets/kb/chien-luoc-digital-marketing-640.webp 640w, ../../../assets/kb/chien-luoc-digital-marketing.webp 1200w, ../../../assets/kb/chien-luoc-digital-marketing-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="../../../assets/kb/chien-luoc-digital-marketing.jpg" alt="Sơ đồ chiến lược Digital Marketing kết nối mục tiêu kinh doanh, điểm nghẽn, phân vai kênh và khung đo lường cho" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-10-27"><b>27</b> <span>10/2026</span></time></div>
           <div class="kb-post__body">
             
             <h3 class="kb-post__t"><a href="../../../goc-kien-thuc/marketing/chien-luoc-digital-marketing/">Chiến lược Digital Marketing là gì, cách xây cho&nbsp;SME</a></h3>

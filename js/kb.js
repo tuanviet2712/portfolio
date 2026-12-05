@@ -270,7 +270,7 @@
       const a = tag('a', { class: 'kb-side__post', href: rel + p.u });
       if (p.img) {
         const fig = tag('span', { class: 'kb-side__img' });
-        fig.appendChild(tag('img', { src: /^https?:/.test(p.img) ? p.img : rel + p.img, alt: '', width: '320', height: '168', loading: 'lazy', decoding: 'async' }));
+        fig.appendChild(tag('img', { src: /^https?:/.test(p.img) ? p.img : rel + p.img, alt: p.title || '', width: '320', height: '168', loading: 'lazy', decoding: 'async' }));
         a.appendChild(fig);
       }
       const txt = tag('span', { class: 'kb-side__txt' });
@@ -753,4 +753,11 @@
     }, { passive: true });
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitCaseTitles);
   }
+
+  /* Trang tiếng Anh (/en/privacy-policy/, /en/terms-of-use/): bấm về trang chủ vẫn giữ ngôn ngữ EN mà không cần ?lang=en trong href */
+  document.addEventListener('click', e => {
+    const a = e.target && e.target.closest && e.target.closest('a[data-en-home]');
+    if (!a) return;
+    try { sessionStorage.setItem('ltv-goto-lang', 'en'); } catch (_) {}
+  });
 })();

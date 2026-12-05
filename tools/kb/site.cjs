@@ -46,9 +46,9 @@ const SITE_CONFIG = {
     cv: 'assets/cv/CV-Le-Tuan-Viet.pdf',
     locality: 'Hà Đông',
     region: 'Hà Nội',
-    // url: liên kết hiển thị trong hộp tác giả (giữ nguyên). site: website chính thức của công ty, chỉ dùng trong JSON-LD
-    worksFor: { name: 'TAKI Group', alternateName: 'TAKI', legalName: 'Công ty Cổ phần TAKI GROUP', url: 'https://taki.vn', site: 'https://takigroup.vn/', description: 'Công ty tư vấn và cố vấn doanh nghiệp tại Việt Nam',
-      sameAs: ['https://taki.vn/', 'https://www.facebook.com/takigroup.vn', 'https://www.facebook.com/takiacademy.daotaokinhdoanhtmdtai'] },
+    // url: liên kết hiển thị trong hộp tác giả (dùng takigroup.vn vì taki.vn đang bảo trì 503). site: website chính thức của công ty trong JSON-LD
+    worksFor: { name: 'TAKI Group', alternateName: 'TAKI', legalName: 'Công ty Cổ phần TAKI GROUP', url: 'https://takigroup.vn/', site: 'https://takigroup.vn/', description: 'Công ty tư vấn và cố vấn doanh nghiệp tại Việt Nam',
+      sameAs: ['https://www.facebook.com/takigroup.vn', 'https://www.facebook.com/takiacademy.daotaokinhdoanhtmdtai'] },
     // sameAs: Wikidata Q10829026 (nhãn trên Wikidata vẫn là tên cũ HUFI, cùng một trường) + Wikipedia tiếng Việt
     alumniOf: { name: 'Đại học Công Thương TP.HCM', alternateName: 'HUIT', url: 'https://huit.edu.vn/',
       sameAs: ['https://www.wikidata.org/wiki/Q10829026', 'https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_C%C3%B4ng_Th%C6%B0%C6%A1ng_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh'] },

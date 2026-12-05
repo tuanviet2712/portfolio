@@ -316,11 +316,12 @@ html.is-pt-in.is-pt-out .pt__mark { opacity: 0; transform: translateY(26px); tra
     flex: none; display: inline-flex; align-items: center; height: 48px; padding: 4px; border-radius: 999px;
     background: rgb(255 255 255 / .62); border: 1px solid rgb(255 255 255 / .92); box-shadow: 0 12px 26px -20px rgb(var(--blue-rgb) / .6);
   }
-  .menu__lang a {
-    min-width: 42px; height: 38px; padding-inline: 12px; display: grid; place-items: center; border-radius: 999px;
+  .menu__lang :is(a, button) {
+    min-width: 42px; height: 38px; padding-inline: 12px; display: grid; place-items: center; border: 0; border-radius: 999px;
+    background: transparent; cursor: pointer; font-family: inherit;
     font-size: 12px; font-weight: 800; letter-spacing: .08em; line-height: 1; color: var(--ink-3); transition: color .25s, background .25s, box-shadow .25s;
   }
-  .menu__lang a.is-active { color: #fff; background: var(--grad-btn); box-shadow: 0 8px 16px -10px rgb(var(--blue-rgb) / .8); }
+  .menu__lang :is(a, button).is-active { color: #fff; background: var(--grad-btn); box-shadow: 0 8px 16px -10px rgb(var(--blue-rgb) / .8); }
 
   /* nút đổi ngôn ngữ nổi (dưới trái) không chồng lên chân menu khi menu đang mở */
   body:has(.menu.is-open) .lang-float { opacity: 0; pointer-events: none; transform: translateY(12px) scale(.9); }
@@ -330,7 +331,7 @@ html.is-pt-in.is-pt-out .pt__mark { opacity: 0; transform: translateY(26px); tra
   @media (display-mode: standalone), (display-mode: fullscreen) { .menu { padding-top: calc(env(safe-area-inset-top, 0px) + 84px); } }
   .menu__links > a, .menu-kb__btn { padding-block: 8px; font-size: clamp(1.4rem, 6.8vw, 2.1rem); }
   .menu__contact, .menu__lang { height: 44px; }
-  .menu__lang a { height: 34px; }
+  .menu__lang :is(a, button) { height: 34px; }
 }
 @media (max-width: 360px) {
   .nav__name { font-size: 14.5px; }

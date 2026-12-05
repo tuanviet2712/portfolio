@@ -9,7 +9,12 @@
 
   const KEY = 'ltv-lang';
   const params = new URLSearchParams(location.search);
-  let lang = params.get('lang') === 'en' ? 'en' : 'vi';
+  let gotoLang = null;
+  try {
+    gotoLang = sessionStorage.getItem('ltv-goto-lang');
+    if (gotoLang) sessionStorage.removeItem('ltv-goto-lang');
+  } catch (_) {}
+  let lang = (params.get('lang') === 'en' || (!params.has('lang') && gotoLang === 'en')) ? 'en' : 'vi';
 
   function setEnglishGreeting() {
     const greeting = document.querySelector('#preloader .hello');
@@ -706,11 +711,12 @@
 
   let switchBound = false;
   function bindSwitcher() {
-    document.querySelectorAll('a[data-lang]').forEach(link => {
+    document.querySelectorAll('a[data-lang], button[data-lang]').forEach(link => {
       const code = link.dataset.lang;
-      link.href = languageUrl(code, true);
+      if (link.tagName === 'A') link.href = languageUrl(code, true);
       const active = code === lang;
       link.classList.toggle('is-active', active);
+      if (link.tagName === 'BUTTON') link.setAttribute('aria-pressed', active ? 'true' : 'false');
       if (active) link.setAttribute('aria-current', 'true');
       else link.removeAttribute('aria-current');
     });
@@ -719,7 +725,7 @@
       switchBound = true;
       document.addEventListener('click', e => {
         if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-        const link = e.target.closest && e.target.closest('a[data-lang]');
+        const link = e.target.closest && e.target.closest('a[data-lang], button[data-lang]');
         if (!link) return;
         e.preventDefault();
         e.stopImmediatePropagation();
