@@ -54,9 +54,42 @@
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/amazon-siet-do-choi-ai/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/amazon-siet-do-choi-ai/72927d016b/amazon-siet-do-choi-ai.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/amazon-siet-do-choi-ai/72927d016b/amazon-siet-do-choi-ai/01-amazon-siet-do-choi-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/amazon-siet-do-choi-ai/72927d016b/amazon-siet-do-choi-ai/02-amazon-siet-do-choi-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/amazon-siet-do-choi-ai/72927d016b/amazon-siet-do-choi-ai/03-amazon-siet-do-choi-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/amazon-siet-do-choi-ai/72927d016b/amazon-siet-do-choi-ai/04-amazon-siet-do-choi-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/amazon-siet-do-choi-ai/72927d016b/amazon-siet-do-choi-ai/05-amazon-siet-do-choi-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/amazon-siet-do-choi-ai/72927d016b/amazon-siet-do-choi-ai/06-amazon-siet-do-choi-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/amazon-siet-do-choi-ai/72927d016b/amazon-siet-do-choi-ai/07-amazon-siet-do-choi-ai.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/du-an-va-bai-hoc/phan-tich-marketing-the-gioi-di-dong/</loc>
