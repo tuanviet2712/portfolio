@@ -30,13 +30,13 @@
   <!-- KB:SITEMAP (tạo bởi tools/kb/build-kb.cjs) -->
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/marketing/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -57,6 +57,39 @@
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/marketing/dich-vu-quang-cao-google-tieu-chi-lua-chon/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/dich-vu-quang-cao-google-tieu-chi-lua-chon/4a1b51b561/dich-vu-quang-cao-google-tieu-chi-lua-chon.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/dich-vu-quang-cao-google-tieu-chi-lua-chon/4a1b51b561/dich-vu-quang-cao-google-tieu-chi-lua-chon/01-dich-vu-quang-cao-google-tieu-chi-lua-chon.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/dich-vu-quang-cao-google-tieu-chi-lua-chon/4a1b51b561/dich-vu-quang-cao-google-tieu-chi-lua-chon/02-dich-vu-quang-cao-google-tieu-chi-lua-chon.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/dich-vu-quang-cao-google-tieu-chi-lua-chon/4a1b51b561/dich-vu-quang-cao-google-tieu-chi-lua-chon/03-dich-vu-quang-cao-google-tieu-chi-lua-chon.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/dich-vu-quang-cao-google-tieu-chi-lua-chon/4a1b51b561/dich-vu-quang-cao-google-tieu-chi-lua-chon/04-dich-vu-quang-cao-google-tieu-chi-lua-chon.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/dich-vu-quang-cao-google-tieu-chi-lua-chon/4a1b51b561/dich-vu-quang-cao-google-tieu-chi-lua-chon/05-dich-vu-quang-cao-google-tieu-chi-lua-chon.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/dich-vu-quang-cao-google-tieu-chi-lua-chon/4a1b51b561/dich-vu-quang-cao-google-tieu-chi-lua-chon/06-dich-vu-quang-cao-google-tieu-chi-lua-chon.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/dich-vu-quang-cao-google-tieu-chi-lua-chon/4a1b51b561/dich-vu-quang-cao-google-tieu-chi-lua-chon/07-dich-vu-quang-cao-google-tieu-chi-lua-chon.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/jensen-huang-dieu-tran-chip-nvidia-chuyen-huong/</loc>
