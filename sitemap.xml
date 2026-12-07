@@ -30,13 +30,13 @@
   <!-- KB:SITEMAP (tạo bởi tools/kb/build-kb.cjs) -->
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/marketing/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -57,6 +57,39 @@
     <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/marketing/agency-la-gi-tieu-chi-chon-agency-marketing/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/agency-la-gi-tieu-chi-chon-agency-marketing/4cdbccc78e/agency-la-gi-tieu-chi-chon-agency-marketing.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/agency-la-gi-tieu-chi-chon-agency-marketing/4cdbccc78e/agency-la-gi-tieu-chi-chon-agency-marketing/01-agency-la-gi-tieu-chi-chon-agency-marketing.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/agency-la-gi-tieu-chi-chon-agency-marketing/4cdbccc78e/agency-la-gi-tieu-chi-chon-agency-marketing/02-agency-la-gi-tieu-chi-chon-agency-marketing.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/agency-la-gi-tieu-chi-chon-agency-marketing/4cdbccc78e/agency-la-gi-tieu-chi-chon-agency-marketing/03-agency-la-gi-tieu-chi-chon-agency-marketing.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/agency-la-gi-tieu-chi-chon-agency-marketing/4cdbccc78e/agency-la-gi-tieu-chi-chon-agency-marketing/04-agency-la-gi-tieu-chi-chon-agency-marketing.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/agency-la-gi-tieu-chi-chon-agency-marketing/4cdbccc78e/agency-la-gi-tieu-chi-chon-agency-marketing/05-agency-la-gi-tieu-chi-chon-agency-marketing.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/agency-la-gi-tieu-chi-chon-agency-marketing/4cdbccc78e/agency-la-gi-tieu-chi-chon-agency-marketing/06-agency-la-gi-tieu-chi-chon-agency-marketing.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/agency-la-gi-tieu-chi-chon-agency-marketing/4cdbccc78e/agency-la-gi-tieu-chi-chon-agency-marketing/07-agency-la-gi-tieu-chi-chon-agency-marketing.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/eric-schmidt-cham-giai-ai-viet-nam/</loc>
