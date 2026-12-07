@@ -389,9 +389,9 @@ function ctaPanel(rel, headingTag = 'h2') {
           </div>
           <div class="cta__side">
             <div class="bio tilt" data-tilt="6">
-              <div class="bio__photo reveal-img"><img src="${rel}${A.photo}" alt="${A.name}, ${esc(A.role)}" loading="lazy" decoding="async" width="760" height="760"></div>
+              <div class="bio__photo reveal-img"><img src="${rel}${A.photo}" srcset="${rel}${A.photo.replace(/\.webp$/, '-380.webp')} 380w, ${rel}${A.photo} 760w" sizes="(min-width: 961px) 340px, 90vw" alt="${A.name}, ${esc(A.role)}" loading="lazy" decoding="async" width="760" height="760"></div>
               <div class="bio__body">
-                <div class="bio__sig"><img src="${rel}assets/img/signature.png" alt="Chữ ký ${A.name}" width="984" height="346" loading="lazy" decoding="async"></div>
+                <div class="bio__sig"><img src="${rel}assets/img/signature.webp" srcset="${rel}assets/img/signature-480.webp 480w, ${rel}assets/img/signature.webp 984w" sizes="(min-width: 961px) 220px, 50vw" alt="Chữ ký ${A.name}" width="984" height="346" loading="lazy" decoding="async"></div>
                 <div class="bio__links">
                   <button class="bio__link" type="button" data-copy="${A.email}"><span>${ico('i-mail')}<em>${A.email}</em></span><small>Sao chép</small></button>
                   <a class="bio__link" href="tel:${A.phoneRaw}"><span>${ico('i-phone')}<em>${A.phone}</em></span><small>Gọi</small></a>
@@ -1120,9 +1120,9 @@ function articleSide(a, allNow, rel) {
               </section>
             </div>
             <div class="kb-side__cta bio">
-              <div class="bio__photo"><img src="${rel}${A.photo}" alt="${A.name}, ${esc(A.role)}" loading="lazy" decoding="async" width="760" height="760"></div>
+              <div class="bio__photo"><img src="${rel}${A.photo}" srcset="${rel}${A.photo.replace(/\.webp$/, '-380.webp')} 380w, ${rel}${A.photo} 760w" sizes="(min-width: 961px) 340px, 90vw" alt="${A.name}, ${esc(A.role)}" loading="lazy" decoding="async" width="760" height="760"></div>
               <div class="bio__body">
-                <div class="bio__sig"><img src="${rel}assets/img/signature.png" alt="Chữ ký ${A.name}" width="984" height="346" loading="lazy" decoding="async"></div>
+                <div class="bio__sig"><img src="${rel}assets/img/signature.webp" srcset="${rel}assets/img/signature-480.webp 480w, ${rel}assets/img/signature.webp 984w" sizes="(min-width: 961px) 220px, 50vw" alt="Chữ ký ${A.name}" width="984" height="346" loading="lazy" decoding="async"></div>
                 <div class="bio__links">
                   <button class="bio__link" type="button" data-copy="${A.email}"><span>${ico('i-mail')}<em>${A.email}</em></span><small>Sao chép</small></button>
                   <a class="bio__link" href="tel:${A.phoneRaw}"><span>${ico('i-phone')}<em>${A.phone}</em></span><small>Gọi</small></a>
@@ -1372,9 +1372,9 @@ function legalSide(doc, all, rel) {
               </nav>
             </div>
             <div class="kb-side__cta bio">
-              <div class="bio__photo"><img src="${rel}${A.photo}" alt="${A.name}, ${esc(isEn ? A.jobTitle : A.role)}" loading="lazy" decoding="async" width="760" height="760"></div>
+              <div class="bio__photo"><img src="${rel}${A.photo}" srcset="${rel}${A.photo.replace(/\.webp$/, '-380.webp')} 380w, ${rel}${A.photo} 760w" sizes="(min-width: 961px) 340px, 90vw" alt="${A.name}, ${esc(isEn ? A.jobTitle : A.role)}" loading="lazy" decoding="async" width="760" height="760"></div>
               <div class="bio__body">
-                <div class="bio__sig"><img src="${rel}assets/img/signature.png" alt="${isEn ? `Signature of ${A.name}` : `Chữ ký ${A.name}`}" width="984" height="346" loading="lazy" decoding="async"></div>
+                <div class="bio__sig"><img src="${rel}assets/img/signature.webp" srcset="${rel}assets/img/signature-480.webp 480w, ${rel}assets/img/signature.webp 984w" sizes="(min-width: 961px) 220px, 50vw" alt="${isEn ? `Signature of ${A.name}` : `Chữ ký ${A.name}`}" width="984" height="346" loading="lazy" decoding="async"></div>
                 <div class="bio__links">
                   <button class="bio__link" type="button" data-copy="${A.email}"><span>${ico('i-mail')}<em>${A.email}</em></span><small>${isEn ? 'Copy' : 'Sao chép'}</small></button>
                   <a class="bio__link" href="tel:${A.phoneRaw}"><span>${ico('i-phone')}<em>${A.phone}</em></span><small>${isEn ? 'Call' : 'Gọi'}</small></a>
@@ -1671,12 +1671,31 @@ function pillarPage(p, all, pageNum = 1) {
     ${body}
     ${ctaPanel(rel)}`;
 
+  const PILLAR_SHORT_TITLE = {
+    'marketing': 'Kiến thức Marketing cho SME',
+    'ai-marketing': 'Ứng dụng AI Marketing cho SME',
+    'du-an-va-bai-hoc': 'Case Marketing thực tế SME',
+    'tin-tuc-goc-nhin': 'Tin tức và Góc nhìn AI Marketing'
+  };
+  const pageTitle = pageNum > 1
+    ? `${PILLAR_SHORT_TITLE[p.slug] || shortAlt(p.name, 34)} — Trang ${pageNum} | ${SITE.siteName}`
+    : p.title;
+  const pageDesc = (() => {
+    if (pageNum <= 1) return p.description;
+    const prefix = `Trang ${pageNum}/${totalPages}: `;
+    const base = p.description
+      .replace(/,\s*(chia sẻ bởi|bởi|từ)\s+Lê Tuấn Việt\.?$/, '.')
+      .replace(/đo lường và tối ưu, cùng những bài học có thể ứng dụng từ dự án thực tế\.?$/, 'đo lường, tối ưu và bài học ứng dụng từ dự án thực tế.');
+    const raw = `${prefix}${base}`;
+    return [...raw].length <= 160 ? raw : `${shortAlt(raw, 159)}.`;
+  })();
+
   const hubAbs = abs(hubPath);
   const ld = [
     websiteLd(), personLd(), orgLd(),
     { '@type': 'CollectionPage', '@id': `${hubAbs}#webpage`, url: hubAbs, name: SITE.hub.name, isPartOf: { '@id': `${ORIGIN}/#website` } },
     {
-      '@type': 'CollectionPage', '@id': `${url}#webpage`, url, name: p.title, description: p.description,
+      '@type': 'CollectionPage', '@id': `${url}#webpage`, url, name: pageTitle, description: pageDesc,
       isPartOf: { '@id': `${hubAbs}#webpage` }, about: { '@type': 'Thing', name: p.name }, author: { '@id': `${ORIGIN}/#person` },
       breadcrumb: { '@id': `${url}#breadcrumb` }, inLanguage: SITE.lang,
       ...(list.length ? { mainEntity: { '@type': 'ItemList', numberOfItems: list.length, itemListElement: pageItems.map((a, i) => ({ '@type': 'ListItem', position: (pageNum - 1) * LATEST_PER_PAGE + i + 1, url: abs(articlePath(a)), name: a.title })) } } : {})
@@ -1688,8 +1707,8 @@ function pillarPage(p, all, pageNum = 1) {
   const firstSizes = pageNum > 1 ? COVER_SIZES.grid : (list.length === 1 ? COVER_SIZES.feature : list.length === 2 ? COVER_SIZES.grid : COVER_SIZES.main);
   return page({
     rel, pagePath: pPath, articles: all,
-    title: pageNum > 1 ? `${p.title} (Trang ${pageNum})` : p.title,
-    description: p.description,
+    title: pageTitle,
+    description: pageDesc,
     flexTitle: pageNum > 1,
     // Chủ đề chưa có bài: chưa cho Google lập chỉ mục (tránh trang mỏng), vẫn cho đi theo liên kết
     robots: list.length ? undefined : 'noindex, follow',
