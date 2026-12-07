@@ -710,16 +710,36 @@
     });
   })();
 
-  /* ---------- 9. Tiêu đề ô số liệu (.kb-case__m dt): luôn 1 dòng, cùng một cỡ trong cả bài ----------
+  /* ---------- 9. Tiêu đề ô số liệu (.kb-case__m dt, .kb-stats dt): luôn 1 dòng, cùng một cỡ trong cả bài ----------
      Yêu cầu 03/12/2026. Cỡ mặc định ở css/kb-article.css (máy tính 1.35rem − 2px, điện thoại 1.25rem − 2px). Tiêu đề nào
      dài hơn bề ngang ô của nó thì MỌI tiêu đề xanh của bài (mọi khối trong bài) cùng co về một cỡ, vừa đủ để tiêu đề
      dài nhất nằm 1 dòng: trong một bài luôn đồng bộ, chỉ khác cỡ giữa các bài. Không bao giờ nhỏ hơn chữ mô tả trong ô
      (dd, đọc từ CSS): nhãn dài tới mức đó vẫn không vừa thì mới cho xuống dòng. Đo lại khi đổi khổ màn hình và khi tải
      xong font; mục 8 gọi trước khi xếp chồng ô trên điện thoại. */
   function fitCaseTitles() {
-    const dts = $$('.kb-prose .kb-case__m dt');
+    fitTitles('.kb-prose .kb-case__m');
+    // Khối "con số nổi bật" (dl.kb-stats) theo cùng luật (07/12/2026). Điện thoại: tiêu đề nằm ở cột 88px bên trái, chỉ cần
+    // một tiêu đề không vừa 1 dòng là mọi khối số liệu của bài chuyển sang tiêu đề trên, mô tả dưới
+    const dls = $$('.kb-prose .kb-stats');
+    if (!dls.length) return;
+    dls.forEach(dl => { dl.classList.remove('kj-stack'); $$('dt', dl).forEach(dt => { dt.style.fontSize = ''; }); });
+    if (matchMedia('(max-width: 760px)').matches) {
+      const r = document.createRange();
+      const over = $$('.kb-prose .kb-stats dt').some(dt => {
+        dt.style.whiteSpace = 'nowrap';
+        r.selectNodeContents(dt);
+        const o = dt.clientWidth > 0 && r.getBoundingClientRect().width > dt.clientWidth + .5;
+        dt.style.whiteSpace = '';
+        return o;
+      });
+      if (over) dls.forEach(dl => dl.classList.add('kj-stack'));
+    }
+    fitTitles('.kb-prose .kb-stats');
+  }
+  function fitTitles(block) {
+    const dts = $$(block + ' dt');
     if (!dts.length) return;
-    const dd = $('.kb-prose .kb-case__m dd');
+    const dd = $(block + ' dd');
     const FIT_MIN = (dd && parseFloat(getComputedStyle(dd).fontSize)) || 13;   // sàn = cỡ chữ mô tả (03/12/2026)
     dts.forEach(dt => { dt.style.fontSize = ''; });
     const base = parseFloat(getComputedStyle(dts[0]).fontSize) || 19.6;
