@@ -24,6 +24,15 @@
 .kb-crumbs svg { width: 15px; height: 15px; }
 .kb-crumbs [aria-current] { min-width: 0; flex: 0 1 auto; }
 .kb-crumbs [aria-current] span { display: block; max-width: 46ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink-3); }
+/* Điện thoại hẹp (07/12/2026): chuyên mục tên dài ("Tin tức và Góc nhìn") đẩy đường dẫn tràn màn 360px. Thu khoảng cách quanh
+   dấu mũi tên và cỡ chữ để vẫn 1 hàng, đủ tên chuyên mục */
+@media (max-width: 389.98px) {
+  .kb-crumbs ol { font-size: 12px; }
+  .kb-crumbs li + li::before { margin: 0 7px 0 4px; }
+}
+@media (max-width: 339.98px) {
+  .kb-crumbs li:first-child a { font-size: 0; gap: 0; }   /* màn 320px: "Trang chủ" chỉ còn biểu tượng ngôi nhà */
+}
 
 /* ---------- Khối nội dung ---------- */
 .kb-sec { padding-block: clamp(64px, 8vw, 112px); }
