@@ -54,9 +54,42 @@
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/anh-tuc-thi-tren-messenger/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/anh-tuc-thi-tren-messenger/9a771feb02/anh-tuc-thi-tren-messenger.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/anh-tuc-thi-tren-messenger/9a771feb02/anh-tuc-thi-tren-messenger/01-anh-tuc-thi-tren-messenger.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/anh-tuc-thi-tren-messenger/9a771feb02/anh-tuc-thi-tren-messenger/02-anh-tuc-thi-tren-messenger.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/anh-tuc-thi-tren-messenger/9a771feb02/anh-tuc-thi-tren-messenger/03-anh-tuc-thi-tren-messenger.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/anh-tuc-thi-tren-messenger/9a771feb02/anh-tuc-thi-tren-messenger/04-anh-tuc-thi-tren-messenger.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/anh-tuc-thi-tren-messenger/9a771feb02/anh-tuc-thi-tren-messenger/05-anh-tuc-thi-tren-messenger.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/anh-tuc-thi-tren-messenger/9a771feb02/anh-tuc-thi-tren-messenger/06-anh-tuc-thi-tren-messenger.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/anh-tuc-thi-tren-messenger/9a771feb02/anh-tuc-thi-tren-messenger/07-anh-tuc-thi-tren-messenger.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/ai-marketing/agentic-ai-la-gi/</loc>
