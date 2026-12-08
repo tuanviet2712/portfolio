@@ -30,13 +30,13 @@
   <!-- KB:SITEMAP (tạo bởi tools/kb/build-kb.cjs) -->
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/marketing/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -57,6 +57,39 @@
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/marketing/landing-page-thiet-ke-chuyen-doi/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/landing-page-thiet-ke-chuyen-doi/52bbec5e36/landing-page-thiet-ke-chuyen-doi.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/landing-page-thiet-ke-chuyen-doi/52bbec5e36/landing-page-thiet-ke-chuyen-doi/01-landing-page-thiet-ke-chuyen-doi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/landing-page-thiet-ke-chuyen-doi/52bbec5e36/landing-page-thiet-ke-chuyen-doi/02-landing-page-thiet-ke-chuyen-doi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/landing-page-thiet-ke-chuyen-doi/52bbec5e36/landing-page-thiet-ke-chuyen-doi/03-landing-page-thiet-ke-chuyen-doi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/landing-page-thiet-ke-chuyen-doi/52bbec5e36/landing-page-thiet-ke-chuyen-doi/04-landing-page-thiet-ke-chuyen-doi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/landing-page-thiet-ke-chuyen-doi/52bbec5e36/landing-page-thiet-ke-chuyen-doi/05-landing-page-thiet-ke-chuyen-doi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/landing-page-thiet-ke-chuyen-doi/52bbec5e36/landing-page-thiet-ke-chuyen-doi/06-landing-page-thiet-ke-chuyen-doi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/landing-page-thiet-ke-chuyen-doi/52bbec5e36/landing-page-thiet-ke-chuyen-doi/07-landing-page-thiet-ke-chuyen-doi.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/ai-hay-goi-von-hon-26-trieu-usd/</loc>
