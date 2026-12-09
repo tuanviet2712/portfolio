@@ -30,13 +30,13 @@
   <!-- KB:SITEMAP (tạo bởi tools/kb/build-kb.cjs) -->
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/marketing/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -57,6 +57,39 @@
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/marketing/dinh-vi-thuong-hieu-quy-trinh/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/dinh-vi-thuong-hieu-quy-trinh/59fcaa284e/dinh-vi-thuong-hieu-quy-trinh.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/dinh-vi-thuong-hieu-quy-trinh/59fcaa284e/dinh-vi-thuong-hieu-quy-trinh/01-dinh-vi-thuong-hieu-quy-trinh.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/dinh-vi-thuong-hieu-quy-trinh/59fcaa284e/dinh-vi-thuong-hieu-quy-trinh/02-dinh-vi-thuong-hieu-quy-trinh.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/dinh-vi-thuong-hieu-quy-trinh/59fcaa284e/dinh-vi-thuong-hieu-quy-trinh/03-dinh-vi-thuong-hieu-quy-trinh.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/dinh-vi-thuong-hieu-quy-trinh/59fcaa284e/dinh-vi-thuong-hieu-quy-trinh/04-dinh-vi-thuong-hieu-quy-trinh.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/dinh-vi-thuong-hieu-quy-trinh/59fcaa284e/dinh-vi-thuong-hieu-quy-trinh/05-dinh-vi-thuong-hieu-quy-trinh.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/dinh-vi-thuong-hieu-quy-trinh/59fcaa284e/dinh-vi-thuong-hieu-quy-trinh/06-dinh-vi-thuong-hieu-quy-trinh.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/dinh-vi-thuong-hieu-quy-trinh/59fcaa284e/dinh-vi-thuong-hieu-quy-trinh/07-dinh-vi-thuong-hieu-quy-trinh.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/anh-tuc-thi-tren-messenger/</loc>
