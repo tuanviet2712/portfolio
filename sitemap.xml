@@ -30,13 +30,13 @@
   <!-- KB:SITEMAP (tạo bởi tools/kb/build-kb.cjs) -->
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/marketing/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -57,6 +57,39 @@
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/marketing/cong-cu-phan-tich-website/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cong-cu-phan-tich-website/7233e94666/cong-cu-phan-tich-website.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cong-cu-phan-tich-website/7233e94666/cong-cu-phan-tich-website/01-cong-cu-phan-tich-website.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cong-cu-phan-tich-website/7233e94666/cong-cu-phan-tich-website/02-cong-cu-phan-tich-website.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cong-cu-phan-tich-website/7233e94666/cong-cu-phan-tich-website/03-cong-cu-phan-tich-website.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cong-cu-phan-tich-website/7233e94666/cong-cu-phan-tich-website/04-cong-cu-phan-tich-website.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cong-cu-phan-tich-website/7233e94666/cong-cu-phan-tich-website/05-cong-cu-phan-tich-website.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cong-cu-phan-tich-website/7233e94666/cong-cu-phan-tich-website/06-cong-cu-phan-tich-website.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cong-cu-phan-tich-website/7233e94666/cong-cu-phan-tich-website/07-cong-cu-phan-tich-website.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/nano-banana-3-ra-mat-chi-phi-anh-quang-cao/</loc>

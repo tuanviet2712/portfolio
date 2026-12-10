@@ -2,9 +2,321 @@
 
 > Toàn văn các bài viết của Lê Tuấn Việt, Marketing Leader tại TAKI Group. Mỗi bài ghi rõ địa chỉ gốc; khi trích dẫn, hãy dẫn về địa chỉ đó. Hồ sơ tác giả: https://letuanviet.com/llms.txt
 
-Tệp này chứa 96 bài mới nhất. Bài cũ hơn nằm ở các phần lưu trữ (đánh số từ bài cũ nhất):
+Tệp này chứa 97 bài mới nhất. Bài cũ hơn nằm ở các phần lưu trữ (đánh số từ bài cũ nhất):
 
 - [Phần 1: 29/09/2026 đến 07/11/2026, 50 bài](https://letuanviet.com/goc-kien-thuc/llms-full/phan-1.txt)
+
+---
+
+## 8 công cụ phân tích website giúp hiểu khách và tăng chuyển đổi
+
+- URL: https://letuanviet.com/goc-kien-thuc/marketing/cong-cu-phan-tich-website/
+- Chủ đề: Marketing
+- Tác giả: Lê Tuấn Việt
+- Xuất bản: 2026-12-10; cập nhật: 2026-12-10
+- Tóm tắt: Ghép tám công cụ phân tích website với bốn câu hỏi về lưu lượng, tìm kiếm, hành vi và chuyển đổi, kèm bộ khởi đầu theo nguồn lực và lúc chưa nên cài thêm.
+
+Công cụ phân tích website là phần mềm thu thập hoặc ước tính dữ liệu truy cập để trả lời một câu hỏi kinh doanh cụ thể, chẳng hạn khách đến từ đâu và dừng ở bước nào. Với doanh nghiệp vừa và nhỏ, quyết định khó nhất không phải là phần mềm nào mạnh nhất mà là câu hỏi nào cần trả lời trước, vì mỗi công cụ chỉ nhìn được một phần hành trình và số ước tính về đối thủ khác hẳn dữ liệu thực đo của chính mình. Khi chọn theo tên công cụ, website dễ cài chồng nhiều mã đo mà vẫn không biết khách rời đi ở bước nào. Tôi là Lê Tuấn Việt, Marketing Leader tại TAKI Group. Trong bài viết này, tôi cùng bạn xác định bốn câu hỏi cần trả lời trước, tách số liệu thực đo khỏi số ước tính và cân nhắc lúc nào bộ miễn phí đã đủ, lúc nào cần trả phí hoặc chưa nên cài thêm công cụ.
+
+### Tóm tắt nhanh
+
+- Chọn công cụ phân tích website theo câu hỏi cần trả lời, không theo tên phần mềm, vì mỗi công cụ chỉ nhìn được một phần hành trình của khách.
+- GA4, Matomo, Mixpanel và Search Console đo trên tài sản bạn kiểm soát, còn số về đối thủ từ Ahrefs và Semrush là ước tính nên không thay được dữ liệu nội bộ.
+- Công cụ giúp hiểu khách và tìm ra điểm nghẽn chuyển đổi, còn việc tăng chuyển đổi đến từ thay đổi bạn thực hiện sau khi đọc dữ liệu.
+- Website mới nên bắt đầu bằng bộ tối thiểu và chỉ trả phí khi giới hạn dữ liệu cản trở một quyết định cụ thể.
+- Chưa nên cài thêm công cụ khi mã đo chưa được kiểm tra, chuyển đổi chưa có định nghĩa hoặc chưa có người đọc báo cáo theo lịch.
+
+### 8 công cụ phân tích website gồm những gì?
+
+Phân tích website là việc thu thập dữ liệu truy cập để trả lời một câu hỏi kinh doanh cụ thể. Tám công cụ phân tích website trong bài gồm Google Analytics 4, Matomo, Mixpanel, Google Search Console, Ahrefs, Semrush, Contentsquare và Crazy Egg, xếp theo bốn câu hỏi về lưu lượng, tìm kiếm, hành vi và chuyển đổi.
+
+Bảng tổng quan dưới đây trả lời câu hỏi các công cụ khác nhau ở đâu: mỗi dòng ghép một công cụ với việc chính nó làm được và người dùng phù hợp. SEO (tối ưu website để xuất hiện tốt hơn trên công cụ tìm kiếm) là nhóm việc cần cả dữ liệu tìm kiếm lẫn dữ liệu đối thủ.
+
+Bảng tổng quan 8 công cụ phân tích website theo việc làm được và người dùng phù hợp
+
+| Công cụ | Làm được gì | Hợp với ai |
+| 1. Google Analytics 4 | Đo lưu lượng, nguồn truy cập và tương tác trên website, ứng dụng | Doanh nghiệp cần một nền đo chung cho mọi trang và chiến dịch |
+| 2. Matomo | Đo truy cập trên hạ tầng tự quản hoặc bản Cloud do nhà cung cấp vận hành | Tổ chức ưu tiên kiểm soát dữ liệu và có người lo vận hành kỹ thuật |
+| 3. Mixpanel | Đo chuyển đổi theo chuỗi sự kiện mà người dùng thực hiện | Nhóm đã có quy ước đặt tên sự kiện và người chịu trách nhiệm dữ liệu |
+| 4. Google Search Console | Đọc lượt hiển thị, lượt nhấp và truy vấn của website trên Google | Chủ website cần biết người dùng tìm thấy mình bằng truy vấn nào |
+| 5. Ahrefs | Nghiên cứu từ khóa, liên kết trỏ về và lưu lượng ước tính của đối thủ | Đội SEO cần so sánh với đối thủ và có người đọc dữ liệu ước tính |
+| 6. Semrush | Nghiên cứu từ khóa, theo dõi vị trí, kiểm tra website và đối thủ | Chủ doanh nghiệp nhỏ, người làm tự do và người mới làm SEO |
+| 7. Contentsquare (Hotjar) | Xem bản đồ nhiệt và phiên truy cập; Hotjar đã nhập vào nền tảng này | Người làm website cần thấy khách bấm và cuộn ở đâu trên trang |
+| 8. Crazy Egg | Tạo bản đồ nhiệt cho những trang bạn chọn theo dõi | Đội cần bản đồ nhiệt ghi toàn bộ lượt xem trên trang mục tiêu |
+
+Bảng chỉ tóm tắt việc chính và nhóm người dùng điển hình, chưa đánh giá chất lượng triển khai hay độ chính xác dữ liệu của từng công cụ. Giá và hạn mức nêu trong bài tính đến 07/12/2026 và có thể thay đổi sau ngày này.
+
+[Hình: Mỗi công cụ trả lời một phần của bốn câu hỏi, không công cụ nào trả lời trọn cả bốn]
+
+Ranh giới đầu tiên cần vẽ là nguồn dữ liệu. Google Analytics 4 (GA4, phiên bản hiện hành của Google Analytics), Matomo và Mixpanel đo trên website hoặc ứng dụng mà doanh nghiệp có quyền cài mã đo, còn báo cáo hiệu suất của Search Console chỉ hiển thị dữ liệu của property (website đã xác minh quyền sở hữu) đang xem.
+
+Ahrefs và Semrush thuộc nhóm khác. Tài liệu trợ giúp của Ahrefs cho biết Site Explorer chủ yếu hiển thị lưu lượng organic (tự nhiên) và paid (trả phí) ở dạng ước tính, còn Semrush ghi rõ dữ liệu Traffic Analytics không lấy từ hệ thống analytics nội bộ của website được phân tích. Số về đối thủ vì vậy chỉ để so xu hướng, không thay dữ liệu thực đo của chính bạn.
+
+Bảng thứ hai đảo trục: thay vì đi từ tên công cụ, nó đi từ bốn câu hỏi kinh doanh và chỉ ra công cụ nào trả lời được, phần nào vẫn cần nguồn khác.
+
+Bảng đối chiếu bốn câu hỏi kinh doanh với công cụ trả lời được và phần còn thiếu
+
+| Câu hỏi | Công cụ trả lời được | Phần vẫn cần nguồn khác |
+| Khách đến từ đâu? | GA4 và Matomo đo trên website; Mixpanel đếm theo sự kiện | Chưa nói lý do khách rời đi; cần thêm dữ liệu hành vi |
+| Hiện diện trên tìm kiếm? | Search Console cho website của bạn; Ahrefs, Semrush cho đối thủ | Số của đối thủ là ước tính, không phải lượt truy cập thật của họ |
+| Khách làm gì trên trang? | Contentsquare và Crazy Egg cho thấy vị trí bấm, cuộn và phiên truy cập | Không tự giải thích động cơ; cần đối chiếu với dữ liệu sự kiện |
+| Khách chuyển đổi ở bước nào? | GA4, Matomo hoặc Mixpanel, khi chuyển đổi đã được định nghĩa rõ | Hợp đồng và doanh thu nằm ở CRM (phần mềm quản lý khách hàng) |
+
+Bảng chỉ giúp chọn theo câu hỏi, không xếp hạng độ chính xác giữa các công cụ, vì mỗi công cụ đo trên nguồn dữ liệu và phạm vi khác nhau. Mỗi dòng cũng chỉ đúng khi mã đo đã được cài và kiểm tra trên đúng trang.
+
+[Hình: Số ước tính chỉ nên dùng để so xu hướng, không thay dữ liệu nội bộ]
+
+Câu hỏi phân tích website là gì thường dừng ở định nghĩa, nhưng quyết định thật nằm ở cặp đối lập: chọn theo tên công cụ khác với chọn theo câu hỏi cần trả lời, và thu thập nhiều dữ liệu khác với tạo ra được một quyết định điều chỉnh. Nhóm công cụ email, mạng xã hội hay thiết kế nằm ngoài phạm vi bài này, bạn có thể xem trong bộ công cụ Digital Marketing.
+
+### Công cụ nào đo lưu lượng và chuyển đổi?
+
+Ba công cụ đo lưu lượng và chuyển đổi gồm: Google Analytics 4 cho hành trình trên website và ứng dụng, Matomo cho tổ chức cần kiểm soát dữ liệu, và Mixpanel khi chuyển đổi được mô tả bằng chuỗi sự kiện. Cả ba đo trên tài sản bạn có quyền cài mã, nên cho dữ liệu thực đo.
+
+#### 1. Google Analytics 4 cho lưu lượng
+
+Google Analytics 4 giúp hiểu cách khách tương tác trên website và ứng dụng trong suốt hành trình, theo mô tả của Google. Công cụ hợp với website cần một nền đo chung về lưu lượng, nguồn truy cập và sự kiện, nhất là khi ngân sách phần mềm còn hạn chế.
+
+Google cung cấp bộ công cụ tiêu chuẩn mà không thu phí sử dụng, tính đến 07/12/2026, nhưng chi phí thật nằm ở việc gắn thẻ, đặt tên sự kiện và kiểm tra dữ liệu. Rủi ro cần để ý là quyền quản trị cấp quá rộng và sự kiện chuyển đổi chưa có định nghĩa. Cách đọc báo cáo đã có ở bài cách đọc báo cáo GA4, nên mục này chỉ giữ phần chọn công cụ.
+
+#### 2. Matomo cho quyền kiểm soát dữ liệu
+
+Matomo đo truy cập trên hạ tầng bạn tự quản hoặc trên bản Cloud do nhà cung cấp vận hành. Công cụ hợp với tổ chức muốn giữ dữ liệu trong phạm vi mình kiểm soát và đã có người phụ trách kỹ thuật. Matomo tuyên bố mọi lựa chọn lưu trữ đều trao 100% quyền sở hữu dữ liệu cho khách hàng, nhưng đó là tuyên bố của nhà cung cấp, chưa phải kiểm định độc lập.
+
+Về chi phí, bản Community tự lưu trữ được niêm yết là miễn phí lâu dài tính đến 07/12/2026, nhưng chưa gồm máy chủ, vận hành, hỗ trợ hay plugin trả phí. Bản Cloud tăng phí theo bậc lưu lượng, nên cần so với chi phí nhân lực tự vận hành. Máy chủ tự quản đồng nghĩa bạn tự vá lỗi bảo mật và sao lưu dữ liệu.
+
+#### 3. Mixpanel cho chuyển đổi theo sự kiện
+
+Mixpanel đo chuyển đổi theo chuỗi sự kiện mà người dùng thực hiện, thay vì chỉ đếm lượt xem trang. Công cụ hợp với nhóm đã có danh sách sự kiện, quy ước đặt tên và người chịu trách nhiệm dữ liệu, chẳng hạn một website dịch vụ cần biết bao nhiêu người mở biểu mẫu rồi gửi thành công.
+
+Gói Free niêm yết 0 USD mỗi tháng, không giới hạn số ghế và tối đa một triệu sự kiện mỗi tháng, tính đến 07/12/2026. Hạn mức tính theo sự kiện chứ không theo người dùng hay phiên, nên một trang gắn thẻ dày có thể dùng hết hạn mức sớm. Rủi ro dữ liệu nằm ở việc đưa thuộc tính chứa thông tin cá nhân vào sự kiện mà không rà soát.
+
+#### Thương mại điện tử và dịch vụ B2B đo khác nhau ra sao?
+
+Mô hình bán hàng quyết định chuỗi sự kiện đáng đo. Với thương mại điện tử, chuỗi thường gồm xem sản phẩm, thêm vào giỏ và hoàn tất đơn hàng; cả ba bước đều diễn ra trên website nên công cụ đo nội bộ ghi được trực tiếp.
+
+Với dịch vụ tư vấn B2B (bán cho doanh nghiệp), chuỗi là mở biểu mẫu, gửi yêu cầu rồi được đội bán hàng xác nhận là lead (khách hàng tiềm năng) đạt chuẩn. Bước cuối nằm ngoài website, nên cần nối dữ liệu với CRM, vì website không biết yêu cầu nào thành hợp đồng.
+
+Ở cả hai mô hình, kết luận về chuyển đổi cần ghi rõ nguồn dữ liệu, kỳ đo và giới hạn quy kết; số lần bấm hay lượt truy cập đơn lẻ chưa đủ để kết luận hiệu quả.
+
+[Hình: Cùng một chữ chuyển đổi nhưng hai mô hình bán hàng đo hai chuỗi hành vi khác nhau]
+
+Cài nhiều công cụ nhưng chưa định nghĩa lead đạt chuẩn
+Ví dụ: một website dịch vụ tư vấn đã cài GA4, Matomo và một công cụ bản đồ nhiệt, nhưng đội bán hàng và đội marketing chưa thống nhất thế nào là lead đạt chuẩn. Trong ví dụ này, cách đúng là chốt câu hỏi, sự kiện cần đo, nguồn dữ liệu và kỳ đo trước khi thêm phần mềm nào.
+Cách làm sai
+Cài thêm phần mềm rồi mới hỏi nên đo gì
+
+Cách làm đúng
+Chốt câu hỏi, sự kiện, nguồn và kỳ đo trước
+
+Dấu hiệu đã đúng
+Hai đội đếm ra cùng một số lead
+
+### Công cụ phân tích website nào cho tìm kiếm và SEO?
+
+Ba công cụ cho tìm kiếm và SEO gồm: Google Search Console đọc hiệu suất tìm kiếm của website đã xác minh, Ahrefs và Semrush cung cấp từ khóa, liên kết trỏ về và lưu lượng ước tính của đối thủ. Search Console cho dữ liệu gốc về website bạn, còn hai công cụ sau chủ yếu là số ước tính.
+
+#### 4. Google Search Console cho tìm kiếm
+
+Google Search Console (GSC) cho biết website xuất hiện bao nhiêu lần trên các dịch vụ của Google: tài liệu trợ giúp định nghĩa impression (lượt hiển thị) là lần người dùng thấy liên kết tới trang hoặc website của bạn. Công cụ hợp với chủ website cần biết trang nào được hiển thị và bằng truy vấn nào.
+
+Báo cáo chỉ hiển thị dữ liệu của property đang xem và phản ánh lượt hiển thị trên dịch vụ của Google, nên chưa nói khách làm gì sau khi vào website. Trang trợ giúp đã dẫn không nêu mức phí, nên bài không gắn nhãn miễn phí hay con số nào cho Search Console; hãy đối chiếu trên trang chính thức.
+
+Rủi ro quyền truy cập nằm ở việc thêm người hoặc đối tác vào property: chỉ cấp vai trò đủ dùng và thu hồi khi kết thúc hợp tác. Khi cần đối chiếu với GA4, bài khác biệt giữa GA4 và GSC giải thích vì sao hai nguồn thường không khớp số.
+
+#### 5. Ahrefs cho từ khóa và liên kết trỏ về
+
+Ahrefs phục vụ nghiên cứu từ khóa, liên kết trỏ về (backlink) và đối thủ trong SEO. Chủ website được quyền truy cập miễn phí có giới hạn vào Site Explorer và Site Audit, tính đến 07/12/2026, còn nghiên cứu đối thủ rộng hơn cần gói trả phí. Ahrefs cũng công bố mức tiết kiệm tối đa 17% khi thanh toán theo năm, tùy tiền tệ và khu vực.
+
+Số về đối thủ là ước tính: tài liệu trợ giúp của Ahrefs cho biết lưu lượng organic và paid không được thu trực tiếp nên chênh lệch nhất định là bình thường. Hãy so xu hướng trong cùng một công cụ, cùng thị trường và cùng kỳ đo, không cộng số của Ahrefs với số của Semrush và không đọc con số như lượt truy cập thật của đối thủ.
+
+Dữ liệu từ khóa chỉ có giá trị khi gắn với quy trình chọn chủ đề, nên cách dùng nó nằm ở quy trình nghiên cứu từ khóa. Khi xác minh website để dùng quyền miễn phí, chỉ kết nối tài khoản cần thiết và rà lại người được chia sẻ báo cáo.
+
+#### 6. Semrush cho SEO và đối thủ
+
+Semrush cung cấp SEO Toolkit để nghiên cứu đối thủ, tìm từ khóa mục tiêu, theo dõi vị trí và giữ website khỏe về kỹ thuật. Gói SEO Toolkit Pro niêm yết 139,95 USD mỗi tháng tính đến 07/12/2026 và được nhà cung cấp mô tả là phù hợp với người làm tự do, chủ doanh nghiệp nhỏ và người mới làm SEO; giá chưa xét thuế, ưu đãi theo năm hay khu vực.
+
+Về dữ liệu, Semrush tự công bố mô hình Traffic Analytics dùng hành vi tổng hợp của hơn 200 triệu người dùng Internet, tính đến 07/12/2026, và không lấy dữ liệu từ hệ thống analytics nội bộ của website được phân tích. Tài khoản miễn phí chỉ xem được tên miền mẫu, nên phân tích đối thủ thật cần gói trả phí.
+
+Khi chia sẻ tài khoản hoặc báo cáo cho đối tác, hãy dùng tài khoản riêng theo vai trò thay vì dùng chung mật khẩu, vì dữ liệu về đối thủ và từ khóa mục tiêu cũng là thông tin chiến lược của doanh nghiệp.
+
+[Hình: So xu hướng trong cùng một công cụ, không cộng số giữa các công cụ]
+
+### Công cụ nào cho thấy khách làm gì trên trang?
+
+Hai công cụ cho thấy khách làm gì trên trang là Contentsquare, nền tảng mà Hotjar đã hợp nhất vào, và Crazy Egg. Cả hai dùng bản đồ nhiệt (heatmap, hình tô màu các vùng được bấm hoặc cuộn nhiều) để chỉ ra vị trí tương tác, nhưng bản đồ nhiệt chỉ đặt câu hỏi, chưa tự giải thích nguyên nhân.
+
+#### 7. Contentsquare, nền tảng kế nhiệm Hotjar
+
+Theo trang “Hotjar is now Contentsquare” của chính Contentsquare, tính đến 07/12/2026, Hotjar đã hợp nhất vào nền tảng này và người dùng mới không còn tạo được tài khoản Hotjar độc lập. Tên Hotjar vẫn xuất hiện nhiều trong tài liệu cũ, nên cần đối chiếu trên trang chính thức trước khi làm theo hướng dẫn đời cũ.
+
+Contentsquare công bố gói Free ghi nhận tối đa 200 nghìn phiên mỗi tháng, tính đến 07/12/2026; hạn mức do nhà cung cấp đặt ra và có thể đổi. Công cụ hợp với người làm website cần thấy khách bấm và cuộn ở đâu trước khi sửa giao diện.
+
+Rủi ro dữ liệu gồm việc ghi nhận trường nhập thông tin cá nhân và quyền xem bản ghi phiên: cần cấu hình che dữ liệu, giới hạn người xem và kiểm tra cơ chế đồng ý trước khi bật.
+
+#### 8. Crazy Egg cho bản đồ nhiệt không lấy mẫu
+
+Crazy Egg cung cấp bản đồ nhiệt cho những trang bạn chọn theo dõi. Theo trang giá của nhà cung cấp, bản đồ nhiệt mặc định không lấy mẫu, tức ghi toàn bộ lượt xem trên các trang mục tiêu, dù người dùng vẫn có thể chủ động bật lấy mẫu.
+
+Gói Starter niêm yết từ 29 USD mỗi tháng khi thanh toán theo năm, tính đến 07/12/2026, chưa xét thuế. Crazy Egg nêu rõ mật khẩu, số thẻ thanh toán và thông tin cá nhân nhập trong biểu mẫu không bị ghi lại, nhưng đó là tuyên bố của nhà cung cấp, nên cần tự kiểm tra bản ghi thử trước khi triển khai rộng.
+
+#### Đối chiếu bản đồ nhiệt với dữ liệu chuyển đổi
+
+Ví dụ: bản đồ nhiệt của trang bảng giá cho thấy nhiều lượt bấm vào một ô không phải là liên kết, trong khi số người gửi biểu mẫu không tăng. Trong ví dụ này, bước đầu không phải sửa giao diện ngay mà là kiểm tra sự kiện chuyển đổi có ghi đúng không, rồi tách dữ liệu theo thiết bị và nguồn truy cập.
+
+[Hình: Bản đồ nhiệt đặt câu hỏi, dữ liệu sự kiện mới cho phép kết luận]
+
+Phản hồi trực tiếp hoặc bản ghi một phiên cụ thể chỉ bổ sung ngữ cảnh, không thay dữ liệu doanh thu. Phần cải thiện giao diện sau đó nằm ở bài tối ưu trải nghiệm người dùng.
+
+### Nên bắt đầu từ công cụ nào, miễn phí hay trả phí?
+
+Website mới nên bắt đầu bằng Google Analytics 4 và Search Console, rồi thêm Matomo hoặc công cụ bản đồ nhiệt chỉ khi có lý do cụ thể. Công cụ phân tích website miễn phí đủ cho giai đoạn đầu, nhưng giấy phép miễn phí không đồng nghĩa với triển khai miễn phí.
+
+Bảng sau chọn bộ khởi đầu theo năm nhu cầu và nêu dấu hiệu nên nâng cấp cho từng nhu cầu.
+
+Bảng chọn bộ khởi đầu và dấu hiệu nâng cấp theo nhu cầu
+
+| Nhu cầu | Bộ khởi đầu | Dấu hiệu nâng cấp |
+| Lưu lượng và chuyển đổi | GA4 cùng danh sách sự kiện đã đặt tên và kiểm tra | Cần phân tích chuỗi sự kiện sâu hơn hoặc nhiều người cùng khai thác dữ liệu |
+| Hiện diện trên tìm kiếm | Search Console cho website đã xác minh quyền sở hữu | Cần dữ liệu đối thủ hoặc theo dõi vị trí từ khóa định kỳ |
+| Kiểm soát dữ liệu | Matomo Community tự lưu trữ nếu có người lo máy chủ | Chi phí tự vận hành và bảo mật vượt chi phí bản Cloud |
+| Hành vi trên trang | Contentsquare bản Free, bật khi đã có câu hỏi về giao diện | Vượt hạn mức phiên của gói Free hoặc cần thử nghiệm giao diện |
+| Nghiên cứu đối thủ | Quyền miễn phí có giới hạn của Ahrefs trên website của bạn | Cần phân tích nhiều tên miền, liên kết trỏ về và theo dõi định kỳ |
+
+Bảng là điểm xuất phát cho website vừa và nhỏ, không phải khuyến nghị cho mọi mô hình; giá và hạn mức đã nêu có thể đổi sau 07/12/2026, nên cần kiểm tra lại trước khi mua.
+
+[Hình: Chỉ nâng cấp khi giới hạn dữ liệu cản trở một quyết định cụ thể]
+
+#### Bộ tối thiểu cho website mới
+
+Bộ tối thiểu chỉ cần trả lời hai câu hỏi: khách đến từ đâu và hành động nào được tính là chuyển đổi. Tôi ưu tiên chốt hai câu hỏi này trước khi cài bất kỳ công cụ nào, vì cài xong rồi mới hỏi thì dữ liệu sinh ra không gắn với quyết định nào.
+
+Matomo thay vị trí của GA4 khi quyền kiểm soát dữ liệu là điều kiện bắt buộc, còn bản đồ nhiệt chỉ bật sau khi đã có câu hỏi cụ thể về giao diện.
+
+#### Dấu hiệu cần thêm công cụ trả phí
+
+Bốn dấu hiệu cho thấy bộ miễn phí đã chạm giới hạn gồm:
+
+- Hạn mức chặn quyết định: Số sự kiện hoặc phiên ghi nhận đã chạm hạn mức gói Free của công cụ đang dùng.
+
+- Cần so với đối thủ: Câu hỏi chuyển từ website của mình sang từ khóa và liên kết của đối thủ.
+
+- Nhiều người cùng khai thác: Cần phân quyền theo vai trò và lưu dữ liệu đủ lâu cho báo cáo định kỳ.
+
+- Cần kiểm chứng thay đổi: Muốn thử nghiệm giao diện có kiểm soát thay vì chỉ quan sát bản đồ nhiệt.
+
+Doanh nghiệp đã chạy quảng cáo trên nhiều sản phẩm của Google có thể đọc thêm về hệ sinh thái Google Marketing Platform để biết bộ đo lường của Google gồm những sản phẩm nào, rồi mới quyết định có cần nâng cấp.
+
+#### Cách loại công cụ trùng chức năng
+
+Công cụ trùng chức năng khi hai phần mềm cùng ghi một hành vi nhưng theo định nghĩa khác nhau, hoặc khi dữ liệu của một công cụ không có ai dùng. Cách loại là lập bảng mỗi công cụ một dòng gồm câu hỏi nó trả lời, người đọc báo cáo, kỳ đọc và quyết định gắn kèm, rồi gỡ công cụ nào không điền đủ bốn ô. Công cụ mới không thay được câu hỏi chưa rõ.
+
+### Khi nào không nên cài thêm công cụ?
+
+Chưa nên cài thêm công cụ khi tracking (mã đo gắn trên website) chưa được kiểm tra, chuyển đổi chưa có định nghĩa, không ai đọc dữ liệu theo lịch hoặc quyền truy cập chưa được kiểm soát. Khi đó phần mềm mới làm tăng độ phức tạp nhiều hơn là cải thiện quyết định.
+
+Sáu câu hỏi có hoặc không dưới đây giúp kiểm tra điều đó; chỉ cần một câu trả lời Không là có lý do sửa nền trước khi thêm công cụ.
+
+- Câu hỏi kinh doanh cần trả lời đã được viết ra thành một câu cụ thể chưa?
+
+- Chuyển đổi đã có định nghĩa, nguồn dữ liệu và kỳ đo thống nhất chưa?
+
+- Sự kiện đã được đối chiếu với thao tác thật, không trùng thẻ và không sai tên chưa?
+
+- Đã có người sở hữu báo cáo, lịch đọc và quyết định được phép đưa ra từ báo cáo chưa?
+
+- Mỗi công cụ đang cài có một câu hỏi riêng, không ghi trùng cùng một hành vi chưa?
+
+- Danh sách người có quyền truy cập đã được rà soát và có quy trình thu hồi chưa?
+
+[Hình: Một câu trả lời Không là lý do sửa nền đo lường trước khi thêm công cụ]
+
+#### Tracking chưa được kiểm tra
+
+Hãy thực hiện thao tác thật trên website rồi đối chiếu với sự kiện ghi nhận: mỗi hành động phải sinh đúng một sự kiện, đúng tên và đúng điều kiện. Việc gắn và kiểm thẻ thường đi qua Google Tag Manager. Đầu ra là danh sách sự kiện hợp lệ; khi chưa có danh sách này, thêm công cụ chỉ nhân đôi dữ liệu chưa đáng tin.
+
+#### Đội ngũ chưa có lịch đọc dữ liệu
+
+Thu thập nhiều dữ liệu khác với tạo ra được quyết định điều chỉnh: nếu không ai đọc theo lịch, dữ liệu chỉ nằm yên trong công cụ. Trước khi thêm phần mềm, hãy xác định ai sở hữu báo cáo, đọc vào ngày nào mỗi kỳ và được phép đổi điều gì khi số thay đổi. Đã cài công cụ là phải có người đọc nó.
+
+#### Rủi ro quyền truy cập và quyền riêng tư
+
+Mỗi công cụ thêm vào là thêm một nơi chứa dữ liệu và một danh sách người có quyền. Hãy lập danh sách trường dữ liệu được thu thập, thời gian lưu, người được xem và cách che dữ liệu nhạy cảm; chưa làm xong thì chưa bật ghi lại phiên diện rộng. Tôi chỉ đề xuất thêm công cụ khi một câu hỏi đã rõ mà bộ hiện tại không trả lời được.
+
+### Câu hỏi thường gặp về công cụ phân tích website
+
+#### Một website có cần cả GA4 và Matomo không?
+
+Không nhất thiết. Chỉ chạy cả hai khi mỗi công cụ có một câu hỏi riêng và một người chịu trách nhiệm, chẳng hạn một công cụ phục vụ yêu cầu kiểm soát dữ liệu còn công cụ kia phục vụ báo cáo hằng ngày. Khi chạy song song, hãy thống nhất tên sự kiện, múi giờ và kỳ đo để so sánh được với nhau.
+
+#### Công cụ phân tích website miễn phí có đủ không?
+
+Có, với giai đoạn đầu và câu hỏi đơn giản: GA4 không thu phí tính đến 07/12/2026, còn Mixpanel và Contentsquare có gói Free với hạn mức riêng. Không, khi hạn mức hoặc quyền truy cập cản trở một quyết định cụ thể, hay khi bạn cần dữ liệu về đối thủ. Giấy phép miễn phí vẫn tốn thời gian cài đặt và kiểm tra.
+
+#### GA4 lệch CRM thì nên tin nguồn nào?
+
+Nên tin nguồn phù hợp với câu hỏi: GA4 ghi hành vi trên website, còn CRM ghi lead, cơ hội và doanh thu đã xác nhận. Trước khi kết luận, hãy đối chiếu mã định danh, thời điểm ghi nhận, quy tắc loại trùng và định nghĩa chuyển đổi của hai bên, rồi ghi rõ nguyên nhân chênh lệch đã xác minh thay vì sửa số cho khớp.
+
+#### Bao nhiêu lượt truy cập thì nên đọc bản đồ nhiệt?
+
+Không có một ngưỡng chung cho mọi website, trang và nhóm khách. Chỉ nên đọc khi dữ liệu phủ đúng trang, thiết bị, nguồn truy cập và kỳ cần phân tích. Mẫu nhỏ chỉ đủ để hình thành giả thuyết, chưa đủ để kết luận về việc sửa giao diện.
+
+#### Có nên cấp quyền quản trị công cụ cho agency?
+
+Không nên cấp toàn quyền ngay từ đầu. Chỉ cấp vai trò đủ cho phạm vi công việc, dùng tài khoản cá nhân thay vì chung mật khẩu và giữ tài khoản chủ sở hữu trong tay doanh nghiệp. Quyền xuất dữ liệu, xem bản ghi phiên hay đổi cấu hình đo nên tách riêng khi công cụ cho phép.
+
+#### Công cụ phân tích có làm website chậm hơn không?
+
+Có, vì mỗi mã đo thêm một yêu cầu tải và xử lý, nhưng mức tác động phụ thuộc cách triển khai. Hãy đo tốc độ trước và sau khi thêm mã trên cùng trang, thiết bị và kết nối thay vì dựa vào tuyên bố của nhà cung cấp. Gỡ mã không còn ai dùng và tránh ghi trùng một hành vi qua nhiều mã.
+
+#### Hotjar còn tạo được tài khoản mới không?
+
+Không, tính đến 07/12/2026: theo trang chính thức của Contentsquare, người dùng mới không còn tạo được tài khoản Hotjar độc lập và được chuyển sang Contentsquare. Tài khoản Hotjar cũ vẫn có đường đăng nhập. Khi đọc hướng dẫn cũ, hãy đối chiếu tên tính năng với giao diện hiện hành.
+
+### Kết luận
+
+Công cụ phân tích website giúp hiểu khách và tìm ra điểm nghẽn chuyển đổi, còn việc tăng chuyển đổi đến từ thay đổi bạn thực hiện sau khi đọc dữ liệu. Dữ liệu từ website và property của bạn là thực đo, còn số về đối thủ từ Ahrefs và Semrush là ước tính, nên hai nguồn bổ sung chứ không thay nhau.
+
+Trong tuần này, bạn có thể lập bảng mỗi công cụ đang cài một dòng gồm câu hỏi, người đọc và quyết định đã đổi nhờ nó, rồi dùng checklist sáu câu ở trên để tìm điểm nghẽn.
+
+Khi nhiều công cụ cùng ghi một chuyển đổi mà số vẫn lệch giữa website, CRM và báo cáo bán hàng, bài toán không còn nằm ở từng công cụ mà ở việc thiết kế một hệ thống đo lường đồng bộ. Các bài cùng chủ đề đo lường, nội dung và SEO nằm trong chuyên mục Marketing.
+
+Website của bạn hiện có câu hỏi kinh doanh nào mà chưa công cụ nào trong bộ đang trả lời được?
+
+### Câu hỏi thường gặp
+
+**Một website có cần cả GA4 và Matomo không?**
+Không nhất thiết. Chỉ chạy cả hai khi mỗi công cụ có một câu hỏi riêng và một người chịu trách nhiệm, chẳng hạn một công cụ phục vụ yêu cầu kiểm soát dữ liệu còn công cụ kia phục vụ báo cáo hằng ngày. Khi chạy song song, hãy thống nhất tên sự kiện, múi giờ và kỳ đo để so sánh được với nhau.
+
+**Công cụ phân tích website miễn phí có đủ không?**
+Có, với giai đoạn đầu và câu hỏi đơn giản: GA4 không thu phí tính đến 07/12/2026, còn Mixpanel và Contentsquare có gói Free với hạn mức riêng. Không, khi hạn mức hoặc quyền truy cập cản trở một quyết định cụ thể, hay khi bạn cần dữ liệu về đối thủ. Giấy phép miễn phí vẫn tốn thời gian cài đặt và kiểm tra.
+
+**GA4 lệch CRM thì nên tin nguồn nào?**
+Nên tin nguồn phù hợp với câu hỏi: GA4 ghi hành vi trên website, còn CRM ghi lead, cơ hội và doanh thu đã xác nhận. Trước khi kết luận, hãy đối chiếu mã định danh, thời điểm ghi nhận, quy tắc loại trùng và định nghĩa chuyển đổi của hai bên, rồi ghi rõ nguyên nhân chênh lệch đã xác minh thay vì sửa số cho khớp.
+
+**Bao nhiêu lượt truy cập thì nên đọc bản đồ nhiệt?**
+Không có một ngưỡng chung cho mọi website, trang và nhóm khách. Chỉ nên đọc khi dữ liệu phủ đúng trang, thiết bị, nguồn truy cập và kỳ cần phân tích. Mẫu nhỏ chỉ đủ để hình thành giả thuyết, chưa đủ để kết luận về việc sửa giao diện.
+
+**Có nên cấp quyền quản trị công cụ cho agency?**
+Không nên cấp toàn quyền ngay từ đầu. Chỉ cấp vai trò đủ cho phạm vi công việc, dùng tài khoản cá nhân thay vì chung mật khẩu và giữ tài khoản chủ sở hữu trong tay doanh nghiệp. Quyền xuất dữ liệu, xem bản ghi phiên hay đổi cấu hình đo nên tách riêng khi công cụ cho phép.
+
+**Công cụ phân tích có làm website chậm hơn không?**
+Có, vì mỗi mã đo thêm một yêu cầu tải và xử lý, nhưng mức tác động phụ thuộc cách triển khai. Hãy đo tốc độ trước và sau khi thêm mã trên cùng trang, thiết bị và kết nối thay vì dựa vào tuyên bố của nhà cung cấp. Gỡ mã không còn ai dùng và tránh ghi trùng một hành vi qua nhiều mã.
+
+**Hotjar còn tạo được tài khoản mới không?**
+Không, tính đến 07/12/2026: theo trang chính thức của Contentsquare, người dùng mới không còn tạo được tài khoản Hotjar độc lập và được chuyển sang Contentsquare. Tài khoản Hotjar cũ vẫn có đường đăng nhập. Khi đọc hướng dẫn cũ, hãy đối chiếu tên tính năng với giao diện hiện hành.
+
+### Nguồn tham khảo
+
+- Google Analytics. Analytics Tools & Solutions for Your Business. Mô tả bộ công cụ Google Analytics tiêu chuẩn không thu phí sử dụng và phạm vi phân tích tương tác trên website, ứng dụng. https://marketingplatform.google.com/about/analytics/
+- Google Search Console Help. How are you performing on Google? Định nghĩa impression và phạm vi dữ liệu chỉ thuộc property đang xem trong báo cáo hiệu suất. https://support.google.com/webmasters/answer/10268906
+- Matomo. Compare Pricing Plans. Tuyên bố về quyền sở hữu dữ liệu, bản Community tự lưu trữ miễn phí lâu dài và giá Cloud tăng theo bậc lưu lượng. https://matomo.org/pricing/
+- Mixpanel. Mixpanel Pricing. Gói Free 0 USD mỗi tháng, không giới hạn số ghế, tối đa một triệu sự kiện mỗi tháng. https://mixpanel.com/pricing/
+- Ahrefs. Plans & Pricing. Quyền truy cập miễn phí có giới hạn vào Site Explorer và Site Audit cho chủ website, mức tiết kiệm tối đa khi thanh toán theo năm. https://ahrefs.com/pricing
+- Ahrefs Help Center. How can I check organic search traffic of sites I don't own? Lưu lượng organic và paid của đối thủ chủ yếu là số ước tính, không thu trực tiếp. https://help.ahrefs.com/en/articles/944144-how-can-i-check-organic-search-traffic-of-sites-i-don-t-own
+- Semrush. SEO Toolkit Pricing and Plans. Phạm vi SEO Toolkit và giá gói Pro niêm yết theo tháng. https://www.semrush.com/kb/1547-seo-toolkit-pricing-and-plans
+- Semrush. Traffic Analytics Dashboard. Nguồn dữ liệu không lấy từ analytics nội bộ của website, quy mô mẫu tự công bố và giới hạn của tài khoản miễn phí. https://www.semrush.com/kb/1506-traffic-and-market-traffic-overview
+- Contentsquare. Hotjar is now Contentsquare. Hotjar đã hợp nhất vào Contentsquare, người dùng mới không còn tạo tài khoản Hotjar độc lập, hạn mức gói Free. https://contentsquare.com/hotjar/
+- Crazy Egg. Crazy Egg Pricing. Giá gói Starter, heatmap không lấy mẫu theo mặc định và tuyên bố về dữ liệu nhạy cảm. https://www.crazyegg.com/pricing
 
 ---
 
@@ -17341,7 +17653,7 @@ Sau khi xác nhận dữ liệu sạch, người đọc chỉ cần tập trung 
 
 ### Các chỉ số Google Analytics 4 cốt lõi cần nắm
 
-Để đọc đúng các chỉ số Google Analytics, người làm marketing phải phân biệt ba đơn vị đếm theo cấp độ từ rộng xuống hẹp gồm Người dùng hoạt động, Phiên truy cập và Sự kiện, đồng thời thay Tỷ lệ thoát kiểu cũ bằng Tỷ lệ tương tác kết hợp Sự kiện quan trọng. Bảng dưới đây đối chiếu sáu chỉ số cốt lõi theo bản chất đo và giới hạn diễn giải.
+Để đọc đúng các chỉ số Google Analytics, người làm marketing phải phân biệt ba đơn vị đếm theo cấp độ từ rộng xuống hẹp gồm Người dùng hoạt động, Phiên truy cập và Sự kiện, đồng thời thay Tỷ lệ thoát kiểu cũ bằng Tỷ lệ tương tác kết hợp Sự kiện quan trọng. Bảng dưới đây đối chiếu sáu chỉ số cốt lõi theo bản chất đo và giới hạn diễn giải. Nếu cần danh sách rộng hơn GA4, xem tám công cụ phân tích website được ghép với từng câu hỏi kinh doanh.
 
 Bảng phân biệt các chỉ số Google Analytics 4 cốt lõi và giới hạn khi đọc
 
@@ -17671,7 +17983,7 @@ Nhiều tài liệu thường mô tả khả năng theo dõi xuyên thiết bị
 
 Theo tài liệu năm 2026 của Google Analytics Help về Google signals, hệ thống chỉ thu thập và gắn kết dữ liệu phiên truy cập đa thiết bị từ người dùng đã đăng nhập tài khoản Google và bật chế độ cá nhân hóa quảng cáo. Nếu khách duyệt web ẩn danh, chặn trình theo dõi hoặc tắt quyền này, một người dùng trên hai thiết bị vẫn bị đếm thành hai người độc lập.
 
-Bên cạnh đó, khi website triển khai CMP (nền tảng quản lý sự đồng ý về dữ liệu cá nhân) hoặc khi phân khúc quá nhỏ, GA4 sẽ áp dụng ngưỡng ẩn danh (thresholding) để bảo vệ danh tính người dùng. Điểm tôi muốn làm rõ là công cụ chỉ nối được những tín hiệu được phép thu thập và đã chuẩn hóa tham số nguồn chiến dịch (UTM) từ đầu. Kết nối công cụ không tự làm sạch dữ liệu.
+Bên cạnh đó, khi website triển khai CMP (nền tảng quản lý sự đồng ý về dữ liệu cá nhân) hoặc khi phân khúc quá nhỏ, GA4 sẽ áp dụng ngưỡng ẩn danh (thresholding) để bảo vệ danh tính người dùng. Điểm tôi muốn làm rõ là công cụ chỉ nối được những tín hiệu được phép thu thập và đã chuẩn hóa tham số nguồn chiến dịch (UTM) từ đầu. Kết nối công cụ không tự làm sạch dữ liệu. Trước khi nối thêm công cụ, hãy đối chiếu với bộ công cụ phân tích website để chọn đúng phần cần dùng.
 
 ### Khi nào SME dùng bản miễn phí hay nâng cấp gói 360
 
@@ -18449,7 +18761,7 @@ Dù khác biệt về thời điểm ghi nhận, điểm tương đồng giữa 
 
 ### Khi nào dùng GSC, khi nào đọc báo cáo trên GA4
 
-Người phụ trách marketing mở Google Search Console khi cần kiểm tra trạng thái lập chỉ mục, từ khóa truy vấn và tỷ lệ nhấp từ trang tìm kiếm, và mở Google Analytics 4 khi cần đánh giá mức độ tương tác, sự kiện cuộn trang, điền biểu mẫu hoặc doanh thu đa kênh. Việc chọn công cụ bắt đầu từ câu hỏi kinh doanh bạn cần giải quyết trong tuần.
+Người phụ trách marketing mở Google Search Console khi cần kiểm tra trạng thái lập chỉ mục, từ khóa truy vấn và tỷ lệ nhấp từ trang tìm kiếm, và mở Google Analytics 4 khi cần đánh giá mức độ tương tác, sự kiện cuộn trang, điền biểu mẫu hoặc doanh thu đa kênh. Việc chọn công cụ bắt đầu từ câu hỏi kinh doanh bạn cần giải quyết trong tuần. Cách ghép câu hỏi với từng công cụ được trình bày trong bài phân tích website.
 
 Trên thị trường từng có ý kiến cho rằng người làm SEO (tối ưu hóa công cụ tìm kiếm) không cần xem GSC mà chỉ cần đọc lưu lượng trên GA4. Nhận định này sai về bản chất: nếu bỏ qua GSC, người làm SEO sẽ mù thông tin về truy vấn thực tế và không biết Google có lập chỉ mục (đưa trang vào kho tìm kiếm) hay báo lỗi thu thập hay không.
 
@@ -19728,7 +20040,7 @@ Theo hướng dẫn của Google Search Central năm 2026, việc tạo nội du
 
 ### Cách đo hiệu quả bộ từ khóa và giới hạn dữ liệu
 
-Hiệu quả của một bộ nghiên cứu từ khóa không được đánh giá bằng tổng Search Volume trên trang tính kế hoạch, mà phải được đo lường qua sự dịch chuyển thực tế sau khi nội dung lên trang. Khung đo lường dưới đây tách bạch ba tầng dữ liệu gồm CTR (tỷ lệ nhấp) trên Search Console, tương tác trong GA4 (Google Analytics 4) và chuyển đổi kinh doanh để đội ngũ biết chính xác điểm nghẽn nằm ở đâu.
+Hiệu quả của một bộ nghiên cứu từ khóa không được đánh giá bằng tổng Search Volume trên trang tính kế hoạch, mà phải được đo lường qua sự dịch chuyển thực tế sau khi nội dung lên trang. Khung đo lường dưới đây tách bạch ba tầng dữ liệu gồm CTR (tỷ lệ nhấp) trên Search Console, tương tác trong GA4 (Google Analytics 4) và chuyển đổi kinh doanh để đội ngũ biết chính xác điểm nghẽn nằm ở đâu. Cách ghép công cụ với từng tầng đo được trình bày tại các công cụ phân tích website.
 
 Khung đo lường ba tầng đánh giá hiệu quả bộ từ khóa sau triển khai
 
