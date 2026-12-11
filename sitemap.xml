@@ -30,13 +30,13 @@
   <!-- KB:SITEMAP (tạo bởi tools/kb/build-kb.cjs) -->
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/marketing/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -57,6 +57,39 @@
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/marketing/nghien-cuu-thi-truong/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/nghien-cuu-thi-truong/ad72743bf9/nghien-cuu-thi-truong.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/nghien-cuu-thi-truong/ad72743bf9/nghien-cuu-thi-truong/01-nghien-cuu-thi-truong.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/nghien-cuu-thi-truong/ad72743bf9/nghien-cuu-thi-truong/02-nghien-cuu-thi-truong.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/nghien-cuu-thi-truong/ad72743bf9/nghien-cuu-thi-truong/03-nghien-cuu-thi-truong.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/nghien-cuu-thi-truong/ad72743bf9/nghien-cuu-thi-truong/04-nghien-cuu-thi-truong.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/nghien-cuu-thi-truong/ad72743bf9/nghien-cuu-thi-truong/05-nghien-cuu-thi-truong.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/nghien-cuu-thi-truong/ad72743bf9/nghien-cuu-thi-truong/06-nghien-cuu-thi-truong.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/nghien-cuu-thi-truong/ad72743bf9/nghien-cuu-thi-truong/07-nghien-cuu-thi-truong.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/copilot-code-tren-windows-11/</loc>
