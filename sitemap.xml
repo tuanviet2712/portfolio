@@ -30,13 +30,13 @@
   <!-- KB:SITEMAP (tạo bởi tools/kb/build-kb.cjs) -->
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/marketing/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -57,6 +57,39 @@
     <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/marketing/mo-hinh-kinh-doanh-canvas/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/mo-hinh-kinh-doanh-canvas/5a938bc992/mo-hinh-kinh-doanh-canvas.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/mo-hinh-kinh-doanh-canvas/5a938bc992/mo-hinh-kinh-doanh-canvas/01-mo-hinh-kinh-doanh-canvas.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/mo-hinh-kinh-doanh-canvas/5a938bc992/mo-hinh-kinh-doanh-canvas/02-mo-hinh-kinh-doanh-canvas.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/mo-hinh-kinh-doanh-canvas/5a938bc992/mo-hinh-kinh-doanh-canvas/03-mo-hinh-kinh-doanh-canvas.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/mo-hinh-kinh-doanh-canvas/5a938bc992/mo-hinh-kinh-doanh-canvas/04-mo-hinh-kinh-doanh-canvas.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/mo-hinh-kinh-doanh-canvas/5a938bc992/mo-hinh-kinh-doanh-canvas/05-mo-hinh-kinh-doanh-canvas.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/mo-hinh-kinh-doanh-canvas/5a938bc992/mo-hinh-kinh-doanh-canvas/06-mo-hinh-kinh-doanh-canvas.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/mo-hinh-kinh-doanh-canvas/5a938bc992/mo-hinh-kinh-doanh-canvas/07-mo-hinh-kinh-doanh-canvas.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/anh-cam-mang-xa-hoi-duoi-16-tuoi/</loc>
