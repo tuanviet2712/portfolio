@@ -4,7 +4,294 @@
 
 Tệp này chứa 98 bài mới nhất. Bài cũ hơn nằm ở các phần lưu trữ (đánh số từ bài cũ nhất):
 
-- [Phần 1: 29/09/2026 đến 10/11/2026, 57 bài](https://letuanviet.com/goc-kien-thuc/llms-full/phan-1.txt)
+- [Phần 1: 29/09/2026 đến 10/11/2026, 58 bài](https://letuanviet.com/goc-kien-thuc/llms-full/phan-1.txt)
+
+---
+
+## Gemini là gì và khi nào đáng dùng cho công việc marketing?
+
+- URL: https://letuanviet.com/goc-kien-thuc/ai-marketing/gemini-la-gi-cho-marketing/
+- Chủ đề: AI Marketing
+- Tác giả: Lê Tuấn Việt
+- Xuất bản: 2026-12-12; cập nhật: 2026-12-12
+- Tóm tắt: Bài trả lời Gemini là gì, khác ChatGPT ở tiêu chí nào và cách đăng ký, dùng thử cho brief Marketing mà vẫn kiểm soát dữ liệu của doanh nghiệp vừa và nhỏ.
+
+Gemini là hệ sinh thái trí tuệ nhân tạo (AI) của Google, gồm ứng dụng trò chuyện, họ mô hình đa phương thức và các lớp tích hợp trong sản phẩm Google, xử lý được văn bản, âm thanh và hình ảnh. Với doanh nghiệp vừa và nhỏ, câu hỏi “Gemini là gì” chỉ là bước đầu, còn quyết định khó nhất nằm ở chỗ tác vụ Marketing nào nên giao cho nó, dùng bằng tài khoản nào và với dữ liệu gì. Khi bỏ qua ba câu hỏi đó, một bản nháp trôi chảy vẫn có thể mang theo thông tin sai hoặc dữ liệu chưa được phép sử dụng đi thẳng vào chiến dịch. Tôi là Lê Tuấn Việt, Marketing Leader tại TAKI Group. Trong bài viết này, tôi phân biệt các lớp của Gemini để biết lớp nào đáng thử với một đội Marketing nhỏ, cách so sánh nó với ChatGPT theo tiêu chí quyết định và những điểm dừng buộc con người phải kiểm duyệt trước khi dùng kết quả.
+
+### Tóm tắt nhanh
+
+- Gemini gồm ba lớp: ứng dụng cho người dùng cuối, mô hình dành cho nhà phát triển và lớp tích hợp trong Google Workspace. Mỗi lớp có người dùng, quyền và chi phí riêng nên cần tách trước khi chọn gói hay tính năng.
+- So sánh Gemini và ChatGPT nên dựa trên tác vụ, hệ sinh thái đang dùng, chính sách dữ liệu và chi phí thử. Bài này không dẫn nguồn nào chứng minh một công cụ tốt hơn cho mọi việc Marketing.
+- Gemini đáng thử khi tác vụ đã rõ, dữ liệu được phép dùng và có người chịu trách nhiệm duyệt đầu ra. Thiếu một trong ba điều kiện thì nâng gói chưa giải quyết được vấn đề.
+- Tài khoản cá nhân và tài khoản Workspace do tổ chức quản lý có chính sách dữ liệu khác nhau, nên không suy quyền riêng tư từ loại này sang loại kia.
+- Đầu ra trôi chảy chưa phải đầu ra đã xác minh: hãy mở lại nguồn gốc, kiểm quyền dữ liệu và ghi tên người duyệt trước khi dùng kết quả.
+
+### Gemini là gì trong công việc Marketing?
+
+Gemini là hệ sinh thái trí tuệ nhân tạo (AI) của Google, gồm ứng dụng, họ mô hình đa phương thức và lớp tích hợp trong sản phẩm Google. Theo tài liệu của Google, ứng dụng Gemini là giao diện tới một mô hình ngôn ngữ lớn đa phương thức, xử lý văn bản, âm thanh và hình ảnh.
+
+#### AI đa phương thức và mô hình ngôn ngữ lớn
+
+Mô hình ngôn ngữ lớn (LLM, hệ thống học từ lượng văn bản rất lớn để hiểu và tạo ngôn ngữ) là phần lõi xử lý câu chữ. Tính đa phương thức (multimodal) nghĩa là cùng một mô hình tiếp nhận nhiều dạng dữ liệu như chữ, âm thanh và hình ảnh, nên đầu vào của một yêu cầu có thể gồm cả văn bản lẫn ảnh minh họa.
+
+[Hình: Một mô hình đa phương thức nhận nhiều dạng dữ liệu trong cùng một yêu cầu]
+
+#### Từ Google Bard đến Gemini
+
+Trải nghiệm hội thoại này từng mang tên Bard. Tài liệu tổng quan nói trên cho biết sản phẩm được ra mắt thử nghiệm với tên Bard vào tháng 3/2023 trước khi mang tên Gemini, nên tài liệu cũ nhắc Bard và tài liệu mới nhắc Gemini đang nói về cùng một dòng sản phẩm.
+
+#### Câu hỏi nên đặt ra cho người làm Marketing
+
+Câu hỏi hữu ích không phải là Gemini giỏi đến đâu, mà là tác vụ nào của đội có đầu vào rõ, đầu ra kiểm tra được và người chịu trách nhiệm duyệt. Khi đủ ba điều kiện đó, Gemini là một cách tạo bản nháp nhanh hơn, còn khi thiếu một điều kiện, công cụ chỉ khiến sai sót lộ ra muộn hơn. Bức tranh rộng hơn về AI Marketing có kiểm duyệt nằm ở bài nền tảng.
+
+### Gemini là gì ở ứng dụng, mô hình và Workspace?
+
+Gemini xuất hiện ở ba lớp: ứng dụng cho người dùng cuối, mô hình dành cho nhà phát triển và lớp tích hợp trong Google Workspace. Mỗi lớp có người dùng, quyền truy cập và chi phí riêng, nên cần tách chúng trước khi chọn.
+
+#### Ứng dụng Gemini cho người dùng cuối
+
+Lớp ứng dụng là nơi người làm Marketing gặp Gemini đầu tiên, trên web hoặc điện thoại, với các tính năng như Deep Research, Canvas và Gem. Tính năng, hạn mức và gói ở lớp này phụ thuộc loại tài khoản, khu vực và thời điểm, nên đừng mặc định bản mình dùng giống bản trong video hướng dẫn.
+
+#### Mô hình dùng qua API và Google AI Studio
+
+Nhà phát triển gọi mô hình qua API (giao diện lập trình ứng dụng, cách để phần mềm khác dùng mô hình) hoặc thử trong Google AI Studio. Tài liệu mô hình của Google khuyến nghị ứng dụng vận hành thực tế dùng một phiên bản mô hình ổn định cụ thể, và danh mục này tách riêng với các lựa chọn hiển thị trong ứng dụng, nên đừng gộp hai danh sách làm một.
+
+#### Gemini trong Google Workspace
+
+Với Deep Research, Gmail và Drive chỉ trở thành nguồn khi ứng dụng Workspace đã kết nối với Gemini. Theo trung tâm quyền riêng tư của Google Workspace, người dùng có thể bật hoặc tắt kết nối đó trong cài đặt Gemini, còn quyền thực tế phụ thuộc cấu hình của quản trị viên.
+
+[Hình: Ba lớp sử dụng khác nhau về người dùng, quyền truy cập và chi phí]
+
+#### Công cụ AI và quy trình có AI khác nhau thế nào
+
+Ba lớp cũng kéo theo ba kiểu trách nhiệm khác nhau. Người dùng ứng dụng chịu trách nhiệm về nội dung mình nhập, nhà phát triển chịu trách nhiệm về cách gọi mô hình trong sản phẩm, còn quản trị viên Workspace chịu trách nhiệm về quyền kết nối dữ liệu của tổ chức.
+
+Cặp đối lập cần giữ trong đầu là dùng một công cụ AI và thiết kế một quy trình có AI. Công cụ trả lời câu bạn gõ, còn quy trình quy định đầu vào nào được phép, ai duyệt đầu ra và khi nào phải dừng, như bài về quy trình làm việc có AI đã phân tích.
+
+### So sánh Gemini và ChatGPT theo công việc
+
+So sánh Gemini và ChatGPT nên dựa trên bốn tiêu chí: tác vụ, hệ sinh thái đang dùng, chính sách dữ liệu và chi phí thử. Bài này không dẫn nguồn nào chứng minh một công cụ tốt hơn cho mọi việc Marketing, nên bảng dưới đây chỉ giúp bạn chọn thứ cần thử trước.
+
+Bảng đối chiếu Gemini và ChatGPT theo bốn tiêu chí quyết định
+
+| Tiêu chí | Gemini | ChatGPT |
+
+| Tác vụ nổi bật | Deep Research dùng Google Search làm nguồn mặc định; Canvas soạn và chỉnh tài liệu | Gói Business liệt kê tìm kiếm, tải tệp, phân tích dữ liệu và Deep Research |
+
+| Hệ sinh thái | Deep Research dùng được Gmail, Drive khi đã kết nối Workspace; hợp đội quen dịch vụ Google | Cần tự kiểm tích hợp với các công cụ đội đang dùng trước khi thử |
+
+| Dữ liệu | Bản cá nhân: một phần hội thoại có thể được người đánh giá xem; Workspace có cam kết riêng | Gói Business công bố không dùng nội dung để huấn luyện; bản cá nhân cần đọc điều khoản riêng |
+
+| Chi phí thử | Gói miễn phí niêm yết 0 đồng mỗi tháng tại Việt Nam, tính đến tháng 11/2026 | Có bản miễn phí; giá gói trả phí cần tra trên trang OpenAI theo quốc gia và loại tài khoản |
+
+Nguồn của bảng gồm Gemini Apps Privacy Hub, trang gói Google AI tại Việt Nam và trang giá doanh nghiệp của OpenAI, đọc tính đến tháng 11/2026, cùng các tài liệu Deep Research và Workspace đã dẫn ở trên.
+
+Vậy công cụ nào thắng? Chưa có căn cứ để kết luận, vì bảng chỉ ghi điều nguồn chính thức xác nhận chứ không ghi kết quả thử cùng điều kiện. Khác biệt đáng giá nằm ở phần doanh nghiệp tự thử: cùng một brief (bản mô tả yêu cầu của chiến dịch), cùng dữ liệu đã làm sạch và cùng tiêu chí nghiệm thu.
+
+[Hình: Bốn tiêu chí để so sánh trước khi thử cùng điều kiện]
+
+### Cách chọn Gemini theo tác vụ Marketing
+
+Cách chọn Gemini hợp lý là đi từ đầu ra cần bàn giao, không đi từ danh sách mô hình. Bảng dưới đây nối năm nhu cầu Marketing với mức tích hợp Google và giới hạn cần kiểm, để bạn biết tác vụ nào đáng thử trước.
+
+Bảng chọn Gemini theo năm nhu cầu Marketing, mức tích hợp Google và giới hạn
+
+| Nhu cầu công việc | Mức tích hợp Google | Giới hạn cần kiểm |
+
+| Nghiên cứu thị trường | Deep Research dùng Google Search mặc định, thêm Gmail và Drive khi đã kết nối Workspace | Báo cáo tổng hợp chưa thay việc mở nguồn gốc; Gmail, Drive cần kết nối trước |
+
+| Soạn và chỉnh brief | Canvas là không gian soạn tài liệu với Gemini, mở được thành Google Docs mới | Chỉnh kiểu chữ và định dạng chỉ có trên máy tính, chưa có trên di động |
+
+| Tác vụ lặp lại hằng tuần | Gem lưu sẵn tên, chỉ dẫn và tệp kiến thức riêng cho từng cấu hình | Gem chưa dùng chung với Gemini Live; không tự bảo đảm độ chính xác |
+
+| Ghi ý tưởng trên di động | Ứng dụng nhận chữ, giọng nói, hình ảnh hoặc camera làm đầu vào | Tài khoản công việc hoặc trường học có thể thiếu một số tính năng |
+
+| Dùng dữ liệu Gmail, Drive | Người dùng bật hoặc tắt kết nối Workspace trong cài đặt Gemini | Quyền thực tế phụ thuộc cấu hình của quản trị viên tổ chức |
+
+Dòng về điện thoại dựa trên trang ứng dụng di động Gemini của Google; các dòng còn lại dựa trên tài liệu Deep Research, Canvas và Gems đã dẫn ở trên, đọc tính đến tháng 11/2026 và có thể thay đổi theo bản phát hành.
+
+#### Vai trò của Deep Research, Canvas và Gem
+
+Ba tính năng này nằm ở ba điểm khác nhau của quy trình: Deep Research ở bước gom nguồn, Canvas ở bước soạn và chỉnh bản nháp, Gem (cấu hình lưu sẵn tên và chỉ dẫn riêng) ở bước giữ khuôn cho tác vụ lặp lại. Không tính năng nào thay được người duyệt, vì chúng chỉ đổi cách tạo bản nháp chứ không đổi trách nhiệm với nội dung.
+
+Tôi ưu tiên thử tác vụ có đầu ra kiểm tra được, như một brief, trước khi tính tới việc nâng gói, vì kết quả thử đó cho biết đội có thật sự rút ngắn được thời gian sửa hay không.
+
+[Hình: Mỗi tính năng đứng ở một điểm khác nhau của quy trình]
+
+#### Khi không nên chọn Gemini
+
+Không nên chọn Gemini khi bạn chưa có quyền dùng dữ liệu, chưa có người chịu trách nhiệm duyệt hoặc tính năng cần thiết chưa có trên loại tài khoản đang dùng. Kết luận về pháp lý hay tài chính cũng cần chuyên gia đánh giá, không nên đi thẳng từ một bản nháp AI vào quyết định.
+
+### Cách đăng ký Gemini và chọn gói
+
+Cách đăng ký Gemini bắt đầu bằng việc xác định bạn dùng Tài khoản Google cá nhân hay tài khoản Workspace do tổ chức quản lý. Hai loại tài khoản có tính năng, chính sách dữ liệu và quyền quản trị khác nhau, nên quyết định này cần đi trước quyết định có trả phí hay không.
+
+#### Đăng ký theo ba loại tài khoản
+
+Ba loại tài khoản thường gặp gồm:
+
+- Tài khoản Google cá nhân: đăng nhập bằng Tài khoản Google để dùng gói miễn phí. Google nêu một phần cuộc trò chuyện có thể được người đánh giá xem, nên đừng tải dữ liệu khách hàng.
+
+- Gói Google AI trả phí: theo bảng gói tại Việt Nam, Google AI Plus niêm yết 132.000 đồng và Google AI Pro 489.000 đồng mỗi tháng tính đến tháng 11/2026.
+
+- Tài khoản Workspace: do quản trị viên cấp, có cam kết dữ liệu riêng cho khách hàng doanh nghiệp, nhưng quyền thực tế còn phụ thuộc cấu hình của tổ chức.
+
+[Hình: Loại tài khoản quyết định tính năng và chính sách dữ liệu]
+
+#### Khi nào bản miễn phí đủ dùng
+
+Bản miễn phí đủ dùng khi bạn thử một brief nhỏ bằng dữ liệu công khai hoặc đã ẩn danh và chỉ cần bản nháp để người duyệt xem. Nên nâng gói khi nhu cầu thật đã rõ, chẳng hạn cần dùng đều các tính năng mà bản miễn phí chưa có hoặc cần quản trị tập trung cho cả đội, và ở trường hợp sau thì Workspace đáng cân nhắc hơn gói cá nhân.
+
+Nếu cần xem các lựa chọn khác theo từng tác vụ, bài về công cụ AI miễn phí theo tác vụ có bảng đối chiếu, còn tổng chi phí thử nên tính cả thời gian chuẩn bị dữ liệu, kiểm nguồn và sửa đầu ra.
+
+#### Cách sử dụng Gemini trên điện thoại
+
+Trên ứng dụng di động, bạn có thể bắt đầu bằng văn bản, giọng nói, hình ảnh hoặc camera, nên điện thoại hợp để ghi nhanh ý tưởng ngoài văn phòng. Chỉnh kiểu chữ và định dạng trong Canvas chỉ có trên máy tính, và tài khoản công việc hoặc trường học có thể thiếu một số tính năng di động.
+
+### Cách sử dụng Gemini cho một brief Marketing
+
+Cách sử dụng Gemini cho một brief Marketing gồm bốn bước: làm sạch đầu vào, nghiên cứu và lưu nguồn, tạo nháp theo tiêu chí nghiệm thu, rồi để người phụ trách duyệt. Mỗi bước phải để lại một đầu ra kiểm tra được, vì bản nháp trôi chảy chưa chứng minh được nội dung đúng.
+
+#### Bước 1: Làm sạch đầu vào và kiểm quyền dữ liệu
+
+Gỡ tên, email, số điện thoại và mọi thông tin nhận diện khỏi dữ liệu khảo sát hoặc phản hồi khách hàng, rồi xác nhận tổ chức có quyền dùng phần còn lại. Chỉ giữ dữ liệu phục vụ đúng câu hỏi của brief, và viết prompt (câu lệnh gửi cho AI) theo cấu trúc trong bài về cách viết prompt cho AI.
+
+Đầu ra: bộ dữ liệu đã làm sạch, danh sách nội dung bị loại và tên người xác nhận quyền dùng.
+
+#### Bước 2: Nghiên cứu và lưu nguồn cần kiểm
+
+Dùng Deep Research để gom nguồn cho từng câu hỏi của brief, rồi ghi URL (đường dẫn trang), ngày đăng, thị trường và phạm vi của mỗi nguồn vào sổ nguồn. Khi muốn đối chiếu chéo với một công cụ tìm kiếm có trích dẫn, bài về nghiên cứu dữ liệu bằng Perplexity nêu cách làm.
+
+Đầu ra: sổ nguồn gồm URL, ngày, phạm vi và danh sách kết luận chưa xác minh.
+
+#### Bước 3: Tạo nháp theo tiêu chí nghiệm thu
+
+Đưa dữ liệu đã duyệt và sổ nguồn vào Canvas cùng tiêu chí nghiệm thu viết trước, gồm mục tiêu, đối tượng, thông điệp, kênh và điều cấm. Nếu cấu trúc brief lặp lại hằng tuần, hãy lưu bộ chỉ dẫn vào một Gem để mỗi lần tạo đều theo cùng khuôn.
+
+Đầu ra: brief nháp có mục tiêu, đối tượng, thông điệp, kênh, nguồn hỗ trợ và nhãn cho phần chưa xác minh.
+
+#### Bước 4: Người phụ trách duyệt đầu ra
+
+Người phụ trách mở lại từng nguồn, đối chiếu kết luận với dữ liệu gốc, kiểm giọng thương hiệu rồi duyệt hoặc trả lại kèm yêu cầu sửa; bản nháp có thể mở thành Google Docs để ghi nhận chỉnh sửa. Theo bài về vai trò người kiểm duyệt, việc này cần gắn với một tên cụ thể, không giao cho cả nhóm.
+
+Đầu ra: brief đã duyệt hoặc danh sách yêu cầu sửa, kèm tên người duyệt và ngày duyệt.
+
+[Hình: Mỗi bước để lại một đầu ra kiểm tra được]
+
+Brief chiến dịch cuối năm của một cửa hàng nội thất nhỏ
+Ví dụ: một cửa hàng nội thất nhỏ ở Hà Nội cần brief cho chiến dịch cuối năm và dùng Gemini để nghiên cứu, rồi tạo bản nháp. Trong ví dụ này, dữ liệu đầu vào chỉ gồm phản hồi khách đã bỏ tên, email, số điện thoại cùng bảng giá được phép công bố. Giới hạn chưa kiểm chứng là hiệu quả của thông điệp đề xuất với khách thật, vì Gemini chỉ đưa ra giả thuyết từ dữ liệu có sẵn.
+Đầu vào
+Phản hồi khách đã ẩn danh, bảng giá công khai
+
+Đầu ra cần đạt
+Brief có nguồn và nhãn cho phần chưa xác minh
+
+Người duyệt
+Chủ cửa hàng, trước khi giao cho nhà thiết kế
+
+Cách làm sai là tải toàn bộ dữ liệu khách hàng lên rồi dùng ngay bản nháp đầu tiên. Cách làm đúng là kiểm quyền dữ liệu, loại thông tin nhận diện, lưu nguồn và có người duyệt trước khi bản nháp rời khỏi đội. Hai cách tốn thời gian chuẩn bị khác nhau, nhưng chỉ cách thứ hai cho biết lỗi nằm ở đâu khi kết quả lệch. Không có người duyệt thì chưa có quy trình.
+
+### Kiểm chứng đầu ra và bảo vệ dữ liệu
+
+Đầu ra trôi chảy chưa phải đầu ra đã xác minh. Kiểm chứng đầu ra Gemini cần ba việc: loại dữ liệu không được phép trước khi gửi, mở lại nguồn gốc của từng kết luận và ghi người chịu trách nhiệm duyệt. Google cũng cảnh báo Gemini có thể đưa ra thông tin không chính xác hoặc không phù hợp.
+
+#### Checklist dữ liệu trước khi dùng Gemini
+
+Checklist sáu mục sau nên được kiểm trước khi tải bất kỳ tệp nào lên Gemini:
+
+- Quyền sử dụng: tổ chức có quyền đưa dữ liệu và tài sản sáng tạo này vào một công cụ AI hay không.
+
+- Thông tin nhận diện: tên, email, số điện thoại và mọi chi tiết có thể truy ngược về một người.
+
+- Bí mật kinh doanh: giá vốn, hợp đồng, kế hoạch chưa công bố và dữ liệu nội bộ của đối tác.
+
+- Dữ liệu khách hàng: danh sách mua hàng, hội thoại tư vấn và phản hồi chưa được ẩn danh.
+
+- Nguồn của kết luận: mỗi kết luận quan trọng có URL gốc mở được, kèm ngày và phạm vi.
+
+- Điểm dừng: thiếu quyền dữ liệu, nguồn không mở được hoặc kết luận chạm tới pháp lý và tài chính thì chuyển cho con người.
+
+Tài khoản cá nhân và Workspace không thay thế nhau
+Với Gemini Apps cá nhân, Google nêu cuộc trò chuyện tạm thời hoặc khi tắt lịch sử vẫn có thể được giữ khoảng hai tháng. Với khách hàng Workspace thuộc phạm vi bảo vệ doanh nghiệp, Google công bố tệp tải lên và cuộc trò chuyện không bị người đánh giá xem. Hai chính sách này không suy ra được cho nhau, và bài này đọc chúng tính đến tháng 11/2026.
+
+#### Ba lớp kiểm tra trước khi sử dụng
+
+Ba lớp kiểm tra nên đi theo thứ tự sau: lớp nguồn mở URL gốc để xem ngày, thị trường và phạm vi; lớp nghiệp vụ đối chiếu với mục tiêu, đối tượng và ràng buộc thương hiệu; lớp trách nhiệm ghi người duyệt, bản đã sửa và quyết định giữ hay bỏ. Thiếu một lớp thì bản nháp trôi chảy vẫn có thể sai, như bài về ảo giác AI đã phân tích.
+
+[Hình: Thiếu một lớp thì bản nháp trôi chảy vẫn có thể sai]
+
+#### Cách xử lý khi Gemini sai ngữ cảnh
+
+Khi câu trả lời lệch ngữ cảnh tiếng Việt, hãy rút gọn đầu vào về một câu hỏi, bổ sung thuật ngữ thương hiệu và yêu cầu Gemini nêu phần chưa chắc chắn. Sau đó kiểm lại bằng một nguồn độc lập; nếu lỗi lặp lại quá tiêu chí nghiệm thu đã đặt, hãy chuyển tác vụ đó cho người làm.
+
+### Câu hỏi thường gặp về Gemini
+
+#### Cách sử dụng Gemini trên điện thoại có khác máy tính không?
+
+Có, nhưng khác ở phạm vi tính năng chứ không ở mục đích dùng. Google lưu ý khả năng cụ thể phụ thuộc thiết bị, ngôn ngữ, quốc gia và loại tài khoản, nên hãy thử một tác vụ thật trên đúng điện thoại và đúng tài khoản sẽ dùng trước khi đưa vào quy trình. Bài này chưa có nguồn xác nhận bảng tính năng đầy đủ cho Việt Nam, nên chưa nêu chi tiết hơn.
+
+#### Có nên để Gemini tự đăng nội dung Marketing không?
+
+Không, vì bản nháp trôi chảy chưa phải nội dung đã xác minh và Google cũng cảnh báo Gemini có thể đưa ra thông tin không chính xác. Hãy giữ Gemini ở khâu tạo nháp, rồi để người phụ trách duyệt nguồn, giọng thương hiệu và quyền dữ liệu trước khi đăng. Chỉ nên cân nhắc tự động hóa sâu hơn sau khi đội đã đo được tỷ lệ lỗi qua nhiều lần thử.
+
+#### Nên đo hiệu quả khi thử Gemini bằng chỉ số nào?
+
+Nên đo bốn thứ trên cùng một tác vụ: thời gian từ dữ liệu đã làm sạch đến brief được chấp nhận, số vòng sửa, số lỗi nguồn và sự cố dữ liệu. So sánh với cách làm hiện tại bằng cùng tiêu chí nghiệm thu, và ghi loại tài khoản cùng ngày thử. Kết quả chỉ đúng trong phạm vi tác vụ đã thử, không dùng để hứa mức tăng năng suất chung.
+
+#### Tài khoản công việc thiếu tính năng thì có nên dùng tài khoản cá nhân?
+
+Không, nếu dữ liệu thuộc quyền quản lý của tổ chức, vì chính sách dữ liệu của tài khoản cá nhân khác tài khoản Workspace. Hãy kiểm tra phiên bản Workspace, quyền quản trị viên, khu vực và ngôn ngữ trước, vì Google nêu tài khoản công việc hoặc trường học có thể thiếu một số tính năng di động. Nếu tính năng chưa được cấp, hãy dùng quy trình đã duyệt hoặc chuyển tác vụ cho người phụ trách.
+
+#### So sánh Gemini và ChatGPT nên thử cùng điều kiện thế nào?
+
+Nên thử bằng đúng một tác vụ, cùng dữ liệu đã làm sạch và cùng tiêu chí nghiệm thu, rồi ghi thời gian, số vòng sửa và lỗi nguồn cho từng công cụ. Cần ghi thêm loại tài khoản và ngày thử vì gói, giá và tính năng thay đổi theo thời điểm. Kết quả chỉ có giá trị với tác vụ đó, không đủ để kết luận công cụ nào tốt hơn nói chung.
+
+#### Dữ liệu tải lên Gemini có bị dùng để huấn luyện mô hình không?
+
+Tùy loại tài khoản, vì Google áp dụng chính sách khác nhau cho bản cá nhân và Workspace. Với khách hàng Workspace thuộc phạm vi bảo vệ doanh nghiệp, Google công bố tệp và cuộc trò chuyện không được dùng để huấn luyện mô hình bên ngoài miền nếu chưa có phép. Bài này chưa có nguồn xác nhận điều tương tự cho tài khoản cá nhân, nên hãy đọc điều khoản cá nhân riêng trước khi tải dữ liệu.
+
+### Kết luận
+
+Gemini đáng thử khi tác vụ Marketing đã rõ, dữ liệu được phép dùng và có người chịu trách nhiệm duyệt đầu ra. Thiếu một trong ba điều kiện đó, việc nâng gói chưa giải quyết được điểm nghẽn thật của đội.
+
+Trong tuần này, bạn có thể chọn một bản mô tả yêu cầu nhỏ, làm sạch dữ liệu, chạy đủ bốn bước bằng bản miễn phí và ghi lại thời gian, số vòng sửa, lỗi nguồn.
+
+Khi nhiều người trong đội cùng dùng AI cho nhiều loại nội dung, bài toán không còn là chọn công cụ mà là thiết kế hệ thống: ai được dùng dữ liệu nào, ai duyệt, đo bằng chỉ số gì. Các bài cùng chủ đề nằm trong chuyên mục AI Marketing của website.
+
+Bản mô tả yêu cầu Marketing gần nhất của đội bạn đã có một người duyệt cuối với tên và ngày cụ thể chưa?
+
+### Câu hỏi thường gặp
+
+**Cách sử dụng Gemini trên điện thoại có khác máy tính không?**
+Có, nhưng khác ở phạm vi tính năng chứ không ở mục đích dùng. Google lưu ý khả năng cụ thể phụ thuộc thiết bị, ngôn ngữ, quốc gia và loại tài khoản, nên hãy thử một tác vụ thật trên đúng điện thoại và đúng tài khoản sẽ dùng trước khi đưa vào quy trình. Bài này chưa có nguồn xác nhận bảng tính năng đầy đủ cho Việt Nam, nên chưa nêu chi tiết hơn.
+
+**Có nên để Gemini tự đăng nội dung Marketing không?**
+Không, vì bản nháp trôi chảy chưa phải nội dung đã xác minh và Google cũng cảnh báo Gemini có thể đưa ra thông tin không chính xác. Hãy giữ Gemini ở khâu tạo nháp, rồi để người phụ trách duyệt nguồn, giọng thương hiệu và quyền dữ liệu trước khi đăng. Chỉ nên cân nhắc tự động hóa sâu hơn sau khi đội đã đo được tỷ lệ lỗi qua nhiều lần thử.
+
+**Nên đo hiệu quả khi thử Gemini bằng chỉ số nào?**
+Nên đo bốn thứ trên cùng một tác vụ: thời gian từ dữ liệu đã làm sạch đến brief được chấp nhận, số vòng sửa, số lỗi nguồn và sự cố dữ liệu. So sánh với cách làm hiện tại bằng cùng tiêu chí nghiệm thu, và ghi loại tài khoản cùng ngày thử. Kết quả chỉ đúng trong phạm vi tác vụ đã thử, không dùng để hứa mức tăng năng suất chung.
+
+**Tài khoản công việc thiếu tính năng thì có nên dùng tài khoản cá nhân?**
+Không, nếu dữ liệu thuộc quyền quản lý của tổ chức, vì chính sách dữ liệu của tài khoản cá nhân khác tài khoản Workspace. Hãy kiểm tra phiên bản Workspace, quyền quản trị viên, khu vực và ngôn ngữ trước, vì Google nêu tài khoản công việc hoặc trường học có thể thiếu một số tính năng di động. Nếu tính năng chưa được cấp, hãy dùng quy trình đã duyệt hoặc chuyển tác vụ cho người phụ trách.
+
+**So sánh Gemini và ChatGPT nên thử cùng điều kiện thế nào?**
+Nên thử bằng đúng một tác vụ, cùng dữ liệu đã làm sạch và cùng tiêu chí nghiệm thu, rồi ghi thời gian, số vòng sửa và lỗi nguồn cho từng công cụ. Cần ghi thêm loại tài khoản và ngày thử vì gói, giá và tính năng thay đổi theo thời điểm. Kết quả chỉ có giá trị với tác vụ đó, không đủ để kết luận công cụ nào tốt hơn nói chung.
+
+**Dữ liệu tải lên Gemini có bị dùng để huấn luyện mô hình không?**
+Tùy loại tài khoản, vì Google áp dụng chính sách khác nhau cho bản cá nhân và Workspace. Với khách hàng Workspace thuộc phạm vi bảo vệ doanh nghiệp, Google công bố tệp và cuộc trò chuyện không được dùng để huấn luyện mô hình bên ngoài miền nếu chưa có phép. Bài này chưa có nguồn xác nhận điều tương tự cho tài khoản cá nhân, nên hãy đọc điều khoản cá nhân riêng trước khi tải dữ liệu.
+
+### Nguồn tham khảo
+
+- Google. What is Gemini and how it works. Định nghĩa ứng dụng Gemini là giao diện tới mô hình ngôn ngữ lớn đa phương thức và lịch sử tên Bard từ tháng 3/2023. https://gemini.google/overview/
+- Google AI for Developers. Gemini models. Danh mục mô hình dành cho nhà phát triển, tách khỏi lựa chọn trong ứng dụng, kèm khuyến nghị dùng phiên bản ổn định cụ thể. https://ai.google.dev/gemini-api/docs/models
+- Google Gemini Apps Help. Use Deep Research in Gemini Apps. Nguồn mặc định là Google Search và điều kiện để Gmail, Drive trở thành nguồn nghiên cứu. https://support.google.com/gemini/answer/15719111?co=GENIE.Platform%3DDesktop
+- Google Gemini Apps Help. Use Gems in Gemini Apps. Gem lưu tên, chỉ dẫn và tệp kiến thức; giới hạn với Gemini Live. https://support.google.com/gemini/answer/15146780
+- Google Gemini Apps Help. Create docs, apps and more with Canvas. Vai trò của Canvas, giới hạn định dạng trên di động và cách mở sang Google Docs. https://support.google.com/gemini/answer/16047321
+- Google Gemini Apps Help. Những việc bạn có thể làm với ứng dụng di động Gemini. Đầu vào trên di động, giới hạn tài khoản công việc và cảnh báo về thông tin không chính xác. https://support.google.com/gemini/answer/14579631?hl=vi
+- Google Gemini Apps Help. Gemini Apps Privacy Hub. Chính sách tài khoản cá nhân về người đánh giá và thời gian lưu cuộc trò chuyện. https://support.google.com/gemini/answer/13594961
+- Google Workspace Help. Generative AI in Google Workspace Privacy Hub. Cam kết dữ liệu cho khách hàng Workspace và quyền bật tắt kết nối ứng dụng Workspace. https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub
+- Google. Các gói Google AI tại Việt Nam. Giá niêm yết gói miễn phí, Google AI Plus và Google AI Pro tại Việt Nam. https://gemini.google/vn/subscriptions/?hl=vi
+- OpenAI. Business Pricing. Bản miễn phí của ChatGPT, bảng tính năng và cam kết dữ liệu của gói ChatGPT Business. https://openai.com/business/pricing/
 
 ---
 
@@ -13489,7 +13776,7 @@ Bảng chọn năm trợ lý AI phổ biến theo tác vụ marketing và sự �
 
 | Grok AI (xAI) | Theo dõi tin tức nóng, luồng thảo luận công khai trên mạng xã hội X và bắt nhịp xu hướng | Dữ liệu mạng xã hội nhiều nhiễu, bắt buộc kiểm chứng lại qua nguồn chính thống trước dùng |
 
-Lưu ý khi đọc bảng chọn công cụ: danh mục mô hình và hạn mức gói miễn phí thay đổi liên tục theo đợt cập nhật của từng hãng. Với đội ngũ marketing nhỏ, tôi ưu tiên phối hợp linh hoạt gói miễn phí cùng một tài khoản trả phí chủ lực theo đúng khâu việc thay vì mua đồng loạt mọi nền tảng gây lãng phí ngân sách.
+Lưu ý khi đọc bảng chọn công cụ: danh mục mô hình và hạn mức gói miễn phí thay đổi liên tục theo đợt cập nhật của từng hãng. Với đội ngũ marketing nhỏ, tôi ưu tiên phối hợp linh hoạt gói miễn phí cùng một tài khoản trả phí chủ lực theo đúng khâu việc thay vì mua đồng loạt mọi nền tảng gây lãng phí ngân sách. Trước khi mua, xem cách đăng ký đúng gói Gemini theo tác vụ.
 
 [Hình: Phối hợp đúng trợ lý AI theo thế mạnh tra cứu nguồn, đọc tài liệu dài hoặc biên tập văn bản giúp tối ưu chi phí công cụ]
 
@@ -14921,7 +15208,7 @@ Lưu ý đọc bảng: với tác vụ cố định như gửi thư xác nhận 
 
 ### Bốn nhóm ứng dụng AI trong marketing phổ biến
 
-Ứng dụng AI trong marketing tại SME tập trung vào bốn nhóm tác vụ gồm: phân tích dữ liệu dự báo hành vi, sản xuất và cá nhân hóa nội dung, tối ưu quảng cáo trả phí, cùng nghiên cứu thị trường kèm chọn công cụ theo độ nhạy cảm dữ liệu.
+Ứng dụng AI trong marketing tại SME tập trung vào bốn nhóm tác vụ gồm: phân tích dữ liệu dự báo hành vi, sản xuất và cá nhân hóa nội dung, tối ưu quảng cáo trả phí, cùng nghiên cứu thị trường kèm chọn công cụ theo độ nhạy cảm dữ liệu. Khi so sánh công cụ, bạn có thể đọc Gemini cho marketing.
 
 #### AI phân tích dữ liệu và dự báo hành vi mua
 
@@ -25992,263 +26279,3 @@ Khác biệt cốt lõi nằm ở phạm vi hệ thống: Content Marketing tậ
 - Salesforce. What Is CRM (Customer Relationship Management)?. Vai trò của hệ thống CRM trong việc lưu trữ lịch sử tương tác và đồng bộ dữ liệu giữa tiếp thị với bán hàng. https://www.salesforce.com/crm/what-is-crm/
 - Google Search Central. Search Engine Optimization (SEO) Starter Guide. Nguyên tắc giúp công cụ tìm kiếm thu thập, lập chỉ mục và hiểu nội dung phục vụ truy vấn người dùng. https://developers.google.com/search/docs/fundamentals/seo-starter-guide
 - HubSpot. The HubSpot State of Marketing Report. Khảo sát năm 2024 trên hơn 1.400 nhà tiếp thị toàn cầu về thách thức tạo khách hàng tiềm năng và hiệu quả của thỏa thuận SLA. https://www.hubspot.com/state-of-marketing
-
----
-
-## Email marketing là gì và cách làm cho SME
-
-- URL: https://letuanviet.com/goc-kien-thuc/marketing/email-marketing-la-gi/
-- Chủ đề: Marketing
-- Tác giả: Lê Tuấn Việt
-- Xuất bản: 2026-11-10; cập nhật: 2026-11-10
-- Tóm tắt: Giải mã email marketing là gì giúp SME phân biệt thư giao dịch với tiếp thị, cấu hình tên miền tránh vào spam và thiết lập khung đo lường chuyển đổi thực tế.
-
-Hiểu rõ email marketing là gì chính là nắm vững cách sử dụng thư điện tử để gửi thông điệp thương mại, nội dung nuôi dưỡng và chăm sóc tới nhóm người nhận đã chủ động cấp quyền nhằm thúc đẩy chuyển đổi có thể đo lường. Với doanh nghiệp vừa và nhỏ tại Việt Nam, điểm nghẽn lớn nhất không nằm ở thao tác phần mềm mà nằm ở quyết định xây dựng danh sách có sự đồng ý, tách bạch luồng thư giao dịch với quảng cáo và bảo vệ uy tín tên miền ngay từ đầu. Khi bỏ qua bước xác thực kỹ thuật hoặc mua dữ liệu trôi nổi, cả thư báo giá lẫn hóa đơn quan trọng đều dễ rơi thẳng vào hòm thư rác. Tôi là Lê Tuấn Việt, Marketing Leader tại TAKI Group. Trong bài viết này, tôi làm rõ ranh giới giữa các nhóm email, điều kiện kết hợp Zalo ZNS và cách đọc chỉ số sát doanh thu thực.
-
-### Tóm tắt nhanh
-
-- Email marketing chỉ phát huy vai trò kênh truyền thông sở hữu khi gửi tới người nhận đã đồng ý trước (opt-in), tách bạch hoàn toàn với hành vi mua danh sách phát tán thư rác.
-- Doanh nghiệp cần tách riêng luồng hạ tầng gửi email giao dịch (hóa đơn, mật khẩu) và email tiếp thị (bản tin, khuyến mãi) để bảo vệ uy tín tên miền chính.
-- Cấu hình đồng bộ ba giao thức SPF, DKIM, DMARC cùng tuân thủ giới hạn tối đa 03 thư quảng cáo trong 24 giờ theo Nghị định 91/2020/NĐ-CP là điều kiện bắt buộc trước khi mở rộng.
-- Đánh giá hiệu quả phải đi qua ba tầng từ sức khỏe phân phối, chuyển đổi vi mô trên trang đích đến doanh thu xác nhận, không dựa đơn thuần vào tỷ lệ mở thư.
-
-### Email marketing là gì và cơ chế hoạt động
-
-Email marketing (tiếp thị qua thư điện tử) là hoạt động sử dụng thư điện tử để gửi thông điệp thương mại, nội dung nuôi dưỡng hoặc chăm sóc tới nhóm người nhận đã chủ động cấp quyền (opt-in), nhằm xây dựng quan hệ với khách hàng và thúc đẩy chuyển đổi có thể đo lường.
-
-Khác với quảng cáo trả phí phải thuê hiển thị theo đợt, hình thức này thuộc nhóm Owned Media (kênh truyền thông sở hữu). Khi SME (doanh nghiệp vừa và nhỏ) phối hợp triển khai các kênh digital marketing, hộp thư điện tử giúp biến dữ liệu khách hàng thành cuộc đối thoại có kiểm soát.
-
-[Hình: Email marketing kết nối trực tiếp cơ sở dữ liệu khách hàng của doanh nghiệp với các điểm chạm chuyển đổi mà không phụ thuộc thuật toán mạng xã hội]
-
-#### Email marketing hoạt động như thế nào trong phễu
-
-Để hiểu rõ email marketing hoạt động như thế nào trong thực tế, người phụ trách không nên nhìn nó như thao tác soạn thư rồi bấm gửi hàng loạt. Toàn bộ luồng vận hành từ lúc thu thập dữ liệu đến khi tạo ra đơn hàng đi qua bốn mắt xích dưới đây:
-
-[Hình: Bốn mắt xích vận hành của hệ thống email marketing từ điểm chạm thu thập dữ liệu đến chuyển đổi trên trang đích]
-
-#### Điều kiện dữ liệu và kỹ thuật cần có trước khi gửi
-
-Trước khi chi ngân sách thuê phần mềm gửi thư, doanh nghiệp cần chuẩn bị đủ nền tảng đầu vào để tránh lãng phí chi phí duy trì hàng tháng. Ba điều kiện tối thiểu phải hoàn tất trước khi phát đi chiến dịch đầu tiên bao gồm:
-
-- Dữ liệu khách hàng chính chủ: Danh sách liên hệ phải đến từ nguồn dữ liệu zero-party và first-party (dữ liệu khách tự khai báo và dữ liệu hành vi trên kênh sở hữu), có lưu thời điểm đồng ý.
-
-- Tên miền gửi đã xác thực: Doanh nghiệp dùng địa chỉ email theo tên miền riêng và khai báo đủ các bản ghi chứng minh danh tính chính chủ trên DNS (hệ thống phân giải tên miền).
-
-- Trang đích khớp nhu cầu: Mỗi thông điệp gửi đi phải gắn với một mục tiêu rõ ràng và dẫn về trang đích tiếp nhận yêu cầu tư vấn hoặc đơn hàng mạch lạc.
-
-Tôi ưu tiên triển khai kênh này sớm ở những mô hình có chu kỳ cân nhắc dài hoặc mua lặp lại như dịch vụ B2B (giao dịch giữa doanh nghiệp với doanh nghiệp), giáo dục, phần mềm và bán lẻ chuyên biệt. Với mặt hàng giá rẻ mua ngẫu hứng qua mạng xã hội, việc dựng hệ thống email quá sớm khó đạt hiệu suất tương xứng.
-
-### Email marketing là gì so với thư giao dịch và spam
-
-Hiểu rõ email marketing là gì khi đặt cạnh Transactional Email (email giao dịch) và Spam (thư rác) giúp doanh nghiệp thiết lập đúng luồng kỹ thuật từ đầu. Email tiếp thị nuôi dưỡng nhu cầu ở nhóm người đăng ký, email giao dịch xác nhận thao tác cá nhân vừa phát sinh, còn thư rác là thư gửi khi chưa được cho phép.
-
-Theo tài liệu phân luồng của Amazon Web Services (AWS, nền tảng điện toán đám mây vận hành dịch vụ Amazon SES), email giao dịch là thông điệp tự động gửi tới từng cá nhân ngay khi họ đặt lại mật khẩu hoặc nhận hóa đơn. Ngược lại, email tiếp thị gửi đồng loạt cho nhóm đăng ký theo năm tiêu chí dưới đây:
-
-Bảng phân biệt email tiếp thị và email giao dịch theo năm tiêu chí vận hành
-
-| Tiêu chí | Email tiếp thị | Email giao dịch |
-
-| Tác nhân gửi | Theo lịch chiến dịch của doanh nghiệp hoặc kịch bản nuôi dưỡng định kỳ | Kích hoạt tức thì bởi hành động cụ thể của chính người dùng trên hệ thống |
-
-| Mục đích chính | Chia sẻ kiến thức, giới thiệu sản phẩm mới, gửi ưu đãi thúc đẩy mua hàng | Cung cấp mã xác thực, xác nhận đơn hàng, gửi biên lai hoặc báo bảo mật |
-
-| Người nhận thư | Một phân khúc hoặc danh sách người dùng đã chủ động đăng ký nhận bản tin | Đúng một cá nhân duy nhất vừa thực hiện giao dịch hoặc yêu cầu hệ thống |
-
-| Nút từ chối | Bắt buộc phải có liên kết từ chối nhận thư rõ ràng và hoạt động ngay | Không bắt buộc nút hủy vì đây là thông tin hoàn tất giao dịch khách đang cần |
-
-| Hạ tầng gửi | Nên tách sang tên miền phụ riêng dành cho hoạt động tiếp thị và bản tin | Ưu tiên luồng máy chủ uy tín cao riêng biệt để bảo đảm vào hộp thư ngay |
-
-Giới hạn khi đọc bảng: một bức thư xác nhận đơn hàng nếu chèn quá nhiều khối quảng cáo bán chéo ở phần đầu vẫn có thể bị bộ lọc phân loại sang nhóm tiếp thị. Ngoài ra, nếu dùng chung một tên miền cho cả kế toán lẫn marketing, khi thư khuyến mãi bị báo cáo rác thì hóa đơn và hợp đồng cũng dễ bị vạ lây vào hòm rác.
-
-[Hình: Tách bạch luồng email giao dịch và email tiếp thị trên hai tên miền phụ giúp bảo vệ các thông báo vận hành quan trọng]
-
-Về ranh giới pháp lý, văn bản Nghị định 91/2020/NĐ-CP do Chính phủ Việt Nam ban hành năm 2020 (hiệu lực toàn quốc từ ngày 01/10/2020) quy định tại Khoản 4 Điều 3: mọi thư điện tử quảng cáo gửi đến người dùng khi chưa có sự đồng ý trước đều bị xếp vào nhóm thư điện tử rác. Do đó, mua danh sách email rồi viết lời chào lịch sự vẫn là phát tán thư rác.
-
-### Các loại email marketing theo hành trình mua
-
-Theo hành trình mua hàng, các loại email marketing được chia thành sáu định dạng phổ biến gồm: thư chào mừng, bản tin định kỳ, thư khuyến mãi, thư nhắc giỏ hàng, thư chăm sóc sau mua và thư kích hoạt lại. Mỗi loại đảm nhận một nhiệm vụ riêng từ bước thu hút đến giữ chân khách hàng cũ.
-
-[Hình: Phối hợp email cho nội dung chuyên sâu và Zalo ZNS cho thông báo giao dịch tức thời giúp tối ưu chi phí tương tác tại Việt Nam]
-
-#### Nhóm email thu hút, nuôi dưỡng và giữ chân khách
-
-Thay vì gửi cùng một mẫu thông báo giảm giá cho toàn bộ cơ sở dữ liệu, đội ngũ cần chọn đúng định dạng thư theo trạng thái nhận thức của người nhận sau khi đã xác định khách hàng mục tiêu. Bảng ba cột dưới đây đối chiếu sáu loại email theo từng giai đoạn kèm sự đánh đổi nguồn lực:
-
-Bảng chọn sáu loại email marketing theo giai đoạn hành trình mua và sự đánh đổi
-
-| Loại email | Khi nào dùng và người nhận | Hành động mục tiêu và đánh đổi |
-
-| Thư chào mừng | Gửi tự động ngay khi người dùng vừa đăng ký nhận tin hoặc tạo tài khoản mới | Xác nhận quyền lợi, hướng dẫn bước đầu; nếu viết dài dòng dễ làm khách bỏ qua |
-
-| Bản tin định kỳ | Gửi đều đặn hàng tuần hoặc theo chuỗi cho người đang tìm hiểu giải pháp | Đọc bài chuyên sâu, tải tài liệu; tốn công biên tập nội dung hữu ích đều đặn |
-
-| Thư khuyến mãi | Gửi khi ra mắt sản phẩm, mở ưu đãi có thời hạn cho nhóm đã có nhu cầu rõ | Nhấp vào trang bán hàng, đặt đơn; lạm dụng dày đặc sẽ làm tăng tỷ lệ hủy |
-
-| Giỏ bỏ quên | Kích hoạt tự động khi khách đã thêm sản phẩm vào giỏ nhưng chưa hoàn tất | Quay lại thanh toán hoặc nhắn hỏi rào cản; cần kết nối dữ liệu giỏ hàng chuẩn |
-
-| Chăm sóc sau mua | Gửi sau khi giao hàng thành công hoặc khi đến chu kỳ tái dùng sản phẩm | Hướng dẫn dùng, lấy đánh giá, mua lặp lại; đòi hỏi đồng bộ lịch sử đơn hàng |
-
-| Kích hoạt lại | Gửi cho phân khúc người nhận đã ngừng mở hoặc ngừng nhấp trong nhiều tháng | Xác nhận còn muốn nhận thư hay không; phải chấp nhận xóa liên hệ không phản hồi |
-
-Giới hạn khi đọc bảng: doanh nghiệp nhỏ không bắt buộc phải vận hành cả sáu loại email ngay trong tháng đầu tiên. Với nguồn lực mỏng, việc thiết lập vững thư chào mừng kết hợp bản tin hai tuần một lần gắn với chiến lược content marketing hiệu quả hơn nhiều so với dựng hàng chục nhánh tự động nhưng nội dung sơ sài.
-
-#### Khi nào kết hợp tự động hóa email với Zalo ZNS, SMS
-
-Tại Việt Nam, doanh nghiệp nên triển khai Email Automation (tự động hóa email theo hành vi hoặc thời gian) phối hợp cùng tin nhắn điện thoại theo độ khẩn cấp. Theo tài liệu của Zalo Cloud, dịch vụ ZNS (Zalo Notification Service, gửi thông báo qua cổng API từ Zalo Official Account) phục vụ thông báo giao dịch theo mẫu chứ không gửi quảng cáo đại trà.
-
-Vì vậy, doanh nghiệp nên dùng Zalo ZNS và SMS (tin nhắn văn bản di động) cho thông báo cần đọc ngay như mã xác thực, lịch hẹn hoặc trạng thái giao hàng, còn tự động hóa email gửi bảng báo giá, hợp đồng và chuỗi bài nuôi dưỡng. Nếu tệp khách nhỏ và chỉ mua hàng tiêu dùng nhanh qua điện thoại, bạn nên ưu tiên Zalo ZNS trước khi đầu tư phần mềm email đa tầng.
-
-### Quy trình 4 bước làm email marketing cho SME
-
-Quy trình triển khai email marketing bền vững cho doanh nghiệp vừa và nhỏ gồm bốn bước tuần tự: xây dựng danh sách người nhận có sự đồng ý, cấu hình xác thực tên miền trên công cụ phù hợp, phân nhóm dữ liệu để soạn nội dung khớp ý định, và kiểm tra kỹ thuật kèm đối soát lỗi gửi.
-
-[Hình: Ba bản ghi SPF, DKIM và DMARC phối hợp chứng minh danh tính chính chủ của tên miền gửi thư trước bộ lọc của Gmail và Outlook]
-
-#### Bước 1: Xây dựng danh sách email có sự đồng ý
-
-Thiết lập các điểm thu thập địa chỉ email tự nguyện trên kênh sở hữu như biểu mẫu nhận tài liệu chuyên môn, đăng ký bản tin hoặc hộp kiểm đồng ý nhận ưu đãi ở bước thanh toán. Khi triển khai cách tạo website chuẩn chuyển đổi, biểu mẫu cần nêu rõ người đăng ký sẽ nhận nội dung gì để tránh bị hủy đăng ký ngay tuần đầu tiên.
-
-Đầu ra: danh sách liên hệ sạch trên hệ thống, mỗi dòng lưu rõ nguồn biểu mẫu, thời điểm đăng ký và trạng thái đồng ý nhận thư.
-
-#### Bước 2: Cấu hình SPF, DKIM, DMARC và chọn công cụ
-
-Khai báo bản ghi xác thực trên DNS trước khi kết nối ESP (Email Service Provider, nền tảng gửi email). Theo tài liệu của Cloudflare, SPF (Sender Policy Framework) liệt kê máy chủ được phép gửi; DKIM (DomainKeys Identified Mail) gắn chữ ký số chống sửa đổi; còn DMARC (giao thức xác thực và báo cáo tên miền) quy định cách xử lý thư trượt xác thực.
-
-Từ năm 2024, quy định của Google Workspace Admin Help (áp dụng cho lưu lượng gửi tới Gmail cá nhân toàn cầu) bắt buộc bên gửi từ 5.000 thư mỗi ngày trở lên phải bật đủ SPF, DKIM, DMARC và hủy đăng ký một chạm. Dù gửi dưới 5.000 thư mỗi ngày, hoàn tất đủ ba bản ghi này vẫn giúp SME bảo vệ tên miền khỏi bị giả mạo.
-
-Đầu ra: trạng thái kiểm tra SPF, DKIM và DMARC đều báo đạt trong cài đặt tên miền của công cụ và thư thử nghiệm vào thẳng hộp thư chính.
-
-#### Bước 3: Phân nhóm người nhận và soạn nội dung
-
-Chia danh sách email thành các phân khúc nhỏ theo ngành nghề, vấn đề quan tâm hoặc lịch sử mua hàng, sau đó soạn tiêu đề cùng nội dung giải quyết đúng bài toán của nhóm đó. Mỗi bức thư chỉ nên tập trung vào một mục tiêu, giữ nhất quán giọng thương hiệu và dẫn về một nút CTA (Call to Action, lời kêu gọi hành động) rõ ràng.
-
-Đầu ra: bản nháp chiến dịch hoàn chỉnh có gắn mã UTM (Urchin Tracking Module, tham số theo dõi nguồn truy cập) và liên kết hủy đăng ký hoạt động tốt.
-
-#### Bước 4: Kiểm tra hiển thị, gửi thử và đối soát lỗi
-
-Gửi bản thử nghiệm về máy tính và điện thoại để kiểm tra lỗi hiển thị, sau đó theo dõi sát Bounce Rate (tỷ lệ trả thư). Theo hướng dẫn của Mailchimp Help Center, Hard Bounce (lỗi trả thư vĩnh viễn) do địa chỉ không tồn tại hoặc máy chủ chặn phải được xóa ngay, còn Soft Bounce (lỗi tạm thời) xảy ra do hộp thư đầy hoặc máy chủ gián đoạn.
-
-Đầu ra: báo cáo phân phối ghi nhận đã khóa toàn bộ địa chỉ lỗi vĩnh viễn và tỷ lệ người nhận báo cáo thư rác nằm dưới ngưỡng an toàn.
-
-[Hình: Loại bỏ ngay các địa chỉ lỗi trả thư vĩnh viễn sau mỗi chiến dịch là kỷ luật bắt buộc để giữ uy tín tên miền]
-
-### Nhược điểm của email marketing và lỗi vào spam
-
-Nhược điểm của email marketing đối với doanh nghiệp vừa và nhỏ nằm ở thời gian tích lũy danh sách ban đầu chậm, yêu cầu kỷ luật kỹ thuật khắt khe để tránh vào hòm rác và sự giảm tương tác nếu gửi đại trà. Bốn hạn chế vận hành phổ biến khiến nhiều SME bỏ cuộc giữa chừng bao gồm:
-
-- Chi phí thời gian đầu tư ban đầu: Doanh nghiệp không thể có ngay tệp người nhận chất lượng sau vài ngày như chạy quảng cáo mà phải tích lũy qua từng điểm chạm nội dung.
-
-- Rủi ro vào hòm rác do ngưỡng kỹ thuật: Theo quy định năm 2024 của Google trên Google Postmaster Tools (đo trên lưu lượng gửi tới Gmail toàn cầu), người gửi phải giữ Spam Complaint Rate (tỷ lệ báo cáo rác) dưới 0,3% và khuyến nghị dưới 0,1% để tránh bị chặn vào hòm rác.
-
-- Sự hao hụt tự nhiên của dữ liệu: Người dùng có thể đổi công việc hoặc bỏ địa chỉ email cũ theo thời gian, đòi hỏi đội ngũ phải lọc bỏ liên hệ ngừng tương tác định kỳ.
-
-- Đặc thù hành vi theo ngành tại Việt Nam: Ở các ngành dịch vụ tiêu dùng trực tiếp tại địa phương, nhiều khách hàng cá nhân hiếm khi mở hộp thư hàng ngày, làm giảm tốc độ phản hồi ưu đãi ngắn hạn.
-
-#### Quy định pháp lý chống thư rác tại Việt Nam cần nhớ
-
-Bên cạnh bộ lọc quốc tế, doanh nghiệp tại Việt Nam phải tuân thủ Nghị định 91/2020/NĐ-CP của Chính phủ ban hành năm 2020: mỗi người quảng cáo không được gửi quá 03 thư điện tử quảng cáo tới một địa chỉ trong 24 giờ nếu không có thỏa thuận khác. Thư phải gắn nhãn nhận diện, nêu rõ thông tin người gửi và dừng gửi ngay khi người nhận bấm từ chối.
-
-#### Tiêu chí chọn công cụ email marketing vừa nguồn lực
-
-Khi chọn công cụ email marketing (như Mailchimp, Brevo, HubSpot), SME nên xét bốn tiêu chí: hỗ trợ xác thực SPF, DKIM, DMARC dễ dàng, cách tính phí theo số liên hệ hay số thư gửi, tính năng phân nhóm tự động và cổng Webhook (cơ chế truyền dữ liệu theo sự kiện) kết nối phần mềm quản lý khách hàng.
-
-Đối chiếu hai cách triển khai email cho công ty phần mềm kế toán B2B
-
-Tại Hà Nội, một công ty B2B cần giới thiệu bản cập nhật phần mềm hóa đơn điện tử. Cách làm sai là mua 20.000 email kế toán trôi nổi và dùng tên miền chính bắn đồng loạt: hàng nghìn địa chỉ hỏng gây lỗi trả thư vĩnh viễn, tỷ lệ báo cáo rác vượt ngưỡng 0,3% của Google khiến tên miền bị chặn gửi thư.
-
-Cách làm đúng trong ví dụ này là chỉ gửi cho 800 người đã tải tài liệu thuế trên website (có opt-in), bật đủ SPF, DKIM, DMARC trên tên miền phụ và chia hai nhóm theo quy mô doanh nghiệp để gửi nội dung sát vướng mắc. Danh sách mua không phải là tài sản tiếp thị.
-
-[Hình: Tuân thủ giới hạn tần suất gửi của Nghị định 91/2020/NĐ-CP và ngưỡng báo cáo rác của Google giúp bảo vệ khả năng vào hộp thư chính]
-
-### Cách đo hiệu quả email marketing và đọc chỉ số
-
-Cách đo hiệu quả email marketing chính xác là tách hệ thống chỉ số thành ba tầng riêng biệt: tầng phân phối và tương tác trong hộp thư, tầng hành vi đạt chuẩn trên trang đích và tầng kết quả kinh doanh thực tế. Việc đọc chéo cả ba tầng giúp người phụ trách không đánh đồng lượt mở thư với doanh thu.
-
-Theo tài liệu năm 2023 của Apple Support về Mail Privacy Protection trên ứng dụng Mail (iOS, iPadOS, macOS), hệ thống tự động tải ngầm nội dung qua máy chủ trung gian, ẩn địa chỉ IP (giao thức Internet) và làm lệch Open Rate (tỷ lệ mở thư). Vì vậy, hướng dẫn năm 2024 của HubSpot Knowledge Base khuyến nghị ưu tiên đo CTR (Click-Through Rate, tỷ lệ nhấp) và chuyển đổi để lập baseline (mức nền tham chiếu) như sau:
-
-Khung đo lường hiệu quả email marketing theo ba tầng chỉ số và giới hạn đọc dữ liệu
-
-| Chỉ số đo | Cách tính và mẫu số | Giới hạn khi đọc số liệu |
-
-| Tầng 1: Giao thư | Số thư giao thành công chia tổng số thư gửi đi sau khi trừ lỗi trả thư | Giao thành công chỉ báo thư tới máy chủ nhận, không bảo đảm vào hộp thư chính |
-
-| Tầng 1: Lượt nhấp | Số người nhận nhấp vào liên kết chia cho tổng số thư đã giao thành công | Phản ánh sức hút của thông điệp và lời kêu gọi, chưa cho biết hành vi sau nhấp |
-
-| Tầng 1: Báo rác | Số lượt người nhận bấm báo cáo thư rác chia tổng số thư giao thành công | Google yêu cầu giữ dưới 0,3% và khuyến nghị dưới 0,1% trên công cụ Postmaster |
-
-| Tầng 2: Tương tác | Số người hoàn tất hành vi trung gian trên web chia tổng số người nhấp từ thư | Dùng để tìm điểm nghẽn trên trang đích, không dùng để quy kết thẳng ra tiền |
-
-| Tầng 2: Lead chuẩn | Số liên hệ để lại yêu cầu tư vấn khớp tiêu chí chia tổng số lượt vào trang đích | Cần đối chiếu với bộ phận kinh doanh để loại trừ các biểu mẫu điền sai số |
-
-| Tầng 3: Doanh thu | Tổng giá trị đơn hàng hoặc hợp đồng thanh toán thực tế từ nguồn chiến dịch thư | Có độ trễ ở ngành chu kỳ mua dài hoặc khi khách đọc thư rồi chuyển gọi điện |
-
-Giới hạn khi đọc bảng: mọi tỷ lệ phần trăm trong báo cáo phải khóa chặt mẫu số là tính trên tổng số thư gửi đi hay số thư đã giao thành công, và đếm theo số người duy nhất hay tổng lượt bấm. Khi kết hợp đo lường chuyển đổi vi mô ở tầng hai với đơn hàng ở tầng ba, bạn sẽ biết chiến dịch vướng ở thông điệp hay ở trang đích.
-
-[Hình: Đọc chéo ba tầng chỉ số giúp doanh nghiệp không bị đánh lừa bởi tỷ lệ mở thư ảo do cơ chế tải ảnh tự động của Apple]
-
-Lưu ý về độ trễ quy kết đa kênh tại Việt Nam
-
-Trong thực tế, nhiều khách hàng đọc báo giá qua email nhưng sau đó lại nhắn Zalo hoặc gọi thẳng hotline để chốt đơn. Để không bỏ sót doanh thu hỗ trợ từ hộp thư, doanh nghiệp nên gắn mã ưu đãi riêng cho kênh email hoặc đối chiếu địa chỉ email của người mua với danh sách đã nhấp thư trong kỳ đo.
-
-### Câu hỏi thường gặp về email marketing
-
-#### Danh sách bao nhiêu người thì bắt đầu gửi email được?
-
-Có, doanh nghiệp có thể bắt đầu gửi ngay từ những liên hệ đầu tiên qua kịch bản email chào mừng hoặc chăm sóc tự động sau khi khách để lại thông tin. Với bản tin định kỳ, quy mô vài trăm liên hệ thật đã đồng ý nhận thư (opt-in) là đủ để phân nhóm cơ bản. Việc gửi sớm cho tệp nhỏ nhưng tương tác thật giúp tên miền tích lũy uy tín tốt với máy chủ Gmail trước khi mở rộng.
-
-#### SME có nên gửi email marketing bằng Gmail cá nhân không?
-
-Không, doanh nghiệp không nên dùng tài khoản Gmail cá nhân (@gmail.com) để gửi email tiếp thị hàng loạt vì dễ bị khóa tài khoản, thiếu liên kết hủy đăng ký tự động và không thể cấu hình SPF, DKIM, DMARC cho tên miền riêng. Hộp thư cá nhân chỉ phù hợp khi nhân viên kinh doanh trao đổi một đối một với từng khách hàng. Khi gửi bản tin hoặc chuỗi nuôi dưỡng, bạn cần dùng địa chỉ theo tên miền thương hiệu kết hợp nền tảng gửi thư chuyên dụng.
-
-#### Nên chọn Double Opt-in hay Single Opt-in khi thu thập?
-
-Doanh nghiệp nên ưu tiên Double Opt-in (xác nhận hai bước) nếu chạy quảng cáo thu hút khách tiềm năng hoặc bán hàng B2B cần chất lượng dữ liệu cao. Cơ chế Single Opt-in (xác nhận một bước) thêm địa chỉ ngay sau khi điền biểu mẫu nên nhanh nhưng dễ lẫn email gõ sai. Ngược lại, Double Opt-in yêu cầu người dùng mở thư bấm xác nhận lần hai, giúp loại bỏ lỗi trả thư vĩnh viễn và lưu bằng chứng đồng ý đúng quy định.
-
-#### Làm sao làm sạch danh sách email cũ lâu chưa tương tác?
-
-Để làm sạch danh sách cũ an toàn, bạn phải lọc bỏ toàn bộ địa chỉ từng bị lỗi trả thư vĩnh viễn (hard bounce) và những người đã yêu cầu hủy đăng ký trước khi gửi lại. Sau đó, hãy tách nhóm lâu không tương tác thành phân khúc riêng và gửi chiến dịch hỏi xác nhận nhu cầu nhận tiếp theo từng lô nhỏ. Nếu người nhận vẫn không phản hồi sau đợt kích hoạt lại này, doanh nghiệp cần chủ động ngừng gửi tiếp thị để bảo vệ tên miền.
-
-#### Tần suất gửi email bao nhiêu lần mỗi tuần là hợp lý?
-
-Tần suất gửi hợp lý phụ thuộc vào cam kết lúc đăng ký và chu kỳ mua hàng, thường từ một đến hai bản tin hữu ích mỗi tuần với doanh nghiệp vừa và nhỏ. Về mặt pháp lý tại Việt Nam, Nghị định 91/2020/NĐ-CP quy định mỗi người quảng cáo không được gửi quá 03 thư điện tử quảng cáo tới một địa chỉ trong vòng 24 giờ nếu không có thỏa thuận khác. Khi thấy tỷ lệ hủy đăng ký tăng lên sau một đợt gửi, đội ngũ phải giãn lịch ngay.
-
-#### Khi nào doanh nghiệp chưa nên đầu tư làm email marketing?
-
-Doanh nghiệp chưa nên ưu tiên email marketing khi kinh doanh mặt hàng giá trị nhỏ mua tức thời, nơi khách hàng chỉ chốt đơn nhanh qua tin nhắn mạng xã hội và không có thói quen mở hộp thư điện tử. Ngoài ra, nếu nội bộ chưa có quy trình thu thập dữ liệu tự nguyện mà chỉ định mua danh sách bán sẵn trên mạng, việc triển khai sẽ làm hỏng uy tín tên miền. Trong giai đoạn đó, đội ngũ nên tập trung tối ưu tư vấn trực tiếp và chăm sóc đơn hàng qua Zalo.
-
-### Kết luận
-
-Bản chất của email marketing bền vững không nằm ở việc gửi đi bao nhiêu vạn bức thư mỗi tháng, mà nằm ở sự đồng ý của người nhận, cấu hình tên miền đạt chuẩn xác thực và sự phân tách giữa thư giao dịch với thư tiếp thị. Ngay trong tuần này, bạn có thể tự rà soát lại biểu mẫu thu thập trên web và kiểm tra ba bản ghi SPF, DKIM, DMARC của tên miền.
-
-Khi dữ liệu tăng lên hàng nghìn liên hệ và cần đồng bộ tự động giữa website, phần mềm quản lý khách hàng cùng Zalo ZNS, việc sửa từng bức thư lẻ sẽ không còn đủ mà cần một khung hoạch định đồng bộ. Bạn có thể tham khảo thêm tại chuyên mục Marketing. Hiện tại, đội ngũ của bạn đang vướng ở khâu tạo danh sách sạch hay dựng kịch bản nuôi dưỡng ra đơn hàng?
-
-### Câu hỏi thường gặp
-
-**Danh sách bao nhiêu người thì bắt đầu gửi email được?**
-Có, doanh nghiệp có thể bắt đầu gửi ngay từ những liên hệ đầu tiên qua kịch bản email chào mừng hoặc chăm sóc tự động sau khi khách để lại thông tin. Với bản tin định kỳ, quy mô vài trăm liên hệ thật đã đồng ý nhận thư (opt-in) là đủ để phân nhóm cơ bản. Việc gửi sớm cho tệp nhỏ nhưng tương tác thật giúp tên miền tích lũy uy tín tốt với máy chủ Gmail trước khi mở rộng.
-
-**SME có nên gửi email marketing bằng Gmail cá nhân không?**
-Không, doanh nghiệp không nên dùng tài khoản Gmail cá nhân (@gmail.com) để gửi email tiếp thị hàng loạt vì dễ bị khóa tài khoản, thiếu liên kết hủy đăng ký tự động và không thể cấu hình SPF, DKIM, DMARC cho tên miền riêng. Hộp thư cá nhân chỉ phù hợp khi nhân viên kinh doanh trao đổi một đối một với từng khách hàng. Khi gửi bản tin hoặc chuỗi nuôi dưỡng, bạn cần dùng địa chỉ theo tên miền thương hiệu kết hợp nền tảng gửi thư chuyên dụng.
-
-**Nên chọn Double Opt-in hay Single Opt-in khi thu thập?**
-Doanh nghiệp nên ưu tiên Double Opt-in (xác nhận hai bước) nếu chạy quảng cáo thu hút khách tiềm năng hoặc bán hàng B2B cần chất lượng dữ liệu cao. Cơ chế Single Opt-in (xác nhận một bước) thêm địa chỉ ngay sau khi điền biểu mẫu nên nhanh nhưng dễ lẫn email gõ sai. Ngược lại, Double Opt-in yêu cầu người dùng mở thư bấm xác nhận lần hai, giúp loại bỏ lỗi trả thư vĩnh viễn và lưu bằng chứng đồng ý đúng quy định.
-
-**Làm sao làm sạch danh sách email cũ lâu chưa tương tác?**
-Để làm sạch danh sách cũ an toàn, bạn phải lọc bỏ toàn bộ địa chỉ từng bị lỗi trả thư vĩnh viễn (hard bounce) và những người đã yêu cầu hủy đăng ký trước khi gửi lại. Sau đó, hãy tách nhóm lâu không tương tác thành phân khúc riêng và gửi chiến dịch hỏi xác nhận nhu cầu nhận tiếp theo từng lô nhỏ. Nếu người nhận vẫn không phản hồi sau đợt kích hoạt lại này, doanh nghiệp cần chủ động ngừng gửi tiếp thị để bảo vệ tên miền.
-
-**Tần suất gửi email bao nhiêu lần mỗi tuần là hợp lý?**
-Tần suất gửi hợp lý phụ thuộc vào cam kết lúc đăng ký và chu kỳ mua hàng, thường từ một đến hai bản tin hữu ích mỗi tuần với doanh nghiệp vừa và nhỏ. Về mặt pháp lý tại Việt Nam, Nghị định 91/2020/NĐ-CP quy định mỗi người quảng cáo không được gửi quá 03 thư điện tử quảng cáo tới một địa chỉ trong vòng 24 giờ nếu không có thỏa thuận khác. Khi thấy tỷ lệ hủy đăng ký tăng lên sau một đợt gửi, đội ngũ phải giãn lịch ngay.
-
-**Khi nào doanh nghiệp chưa nên đầu tư làm email marketing?**
-Doanh nghiệp chưa nên ưu tiên email marketing khi kinh doanh mặt hàng giá trị nhỏ mua tức thời, nơi khách hàng chỉ chốt đơn nhanh qua tin nhắn mạng xã hội và không có thói quen mở hộp thư điện tử. Ngoài ra, nếu nội bộ chưa có quy trình thu thập dữ liệu tự nguyện mà chỉ định mua danh sách bán sẵn trên mạng, việc triển khai sẽ làm hỏng uy tín tên miền. Trong giai đoạn đó, đội ngũ nên tập trung tối ưu tư vấn trực tiếp và chăm sóc đơn hàng qua Zalo.
-
-### Nguồn tham khảo
-
-- Google Workspace Admin Help. Email sender guidelines. Quy định năm 2024 về xác thực SPF, DKIM, DMARC cho người gửi từ 5.000 thư/ngày tới Gmail cá nhân và ngưỡng tỷ lệ báo cáo thư rác dưới 0,3%. https://support.google.com/a/answer/81126
-- Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam. Nghị định số 91/2020/NĐ-CP về chống tin nhắn rác, thư điện tử rác, cuộc gọi rác. Quy định năm 2020 về điều kiện đồng ý trước của người nhận và giới hạn tối đa 03 thư quảng cáo trong 24 giờ. https://vanban.chinhphu.vn/?pageid=27160&docid=200772
-- Cloudflare Learning Center. What are DMARC, DKIM, and SPF?. Giải thích cơ chế kỹ thuật của ba giao thức xác thực tên miền gửi thư trên hệ thống DNS. https://www.cloudflare.com/learning/email-security/dmarc-dkim-spf/
-- Mailchimp Help Center. About Bounces: Soft vs. Hard Bounces. Phân biệt nguyên nhân và cách xử lý lỗi trả thư vĩnh viễn (hard bounce) với lỗi giao thư tạm thời (soft bounce). https://mailchimp.com/help/soft-vs-hard-bounces/
-- Amazon Web Services (AWS Documentation). Sending email concepts: Transactional vs. promotional email. Phân biệt bản chất và luồng vận hành giữa email giao dịch tự động theo thao tác với email tiếp thị gửi theo nhóm. https://docs.aws.amazon.com/ses/latest/dg/send-email-concepts-email-types.html
-- Apple Support. Use Mail Privacy Protection on iPhone. Tài liệu năm 2023 giải thích cơ chế tải ngầm nội dung qua máy chủ proxy làm ẩn thời điểm và hành vi mở thư thực tế. https://support.apple.com/en-us/102327
-- Zalo Cloud (Zalo Business Solutions). Zalo Notification Service (ZNS). Mô tả dịch vụ gửi thông báo giao dịch và chăm sóc khách hàng qua API tới số điện thoại dùng Zalo tại Việt Nam. https://zalo.cloud/zns
-- HubSpot Knowledge Base. Analyze your marketing email campaign performance. Hướng dẫn năm 2024 về việc ưu tiên đo tỷ lệ nhấp, tỷ lệ trả thư và chuyển đổi thay vì phụ thuộc vào tỷ lệ mở thư. https://knowledge.hubspot.com/marketing-email/analyze-your-marketing-email-campaign-performance
