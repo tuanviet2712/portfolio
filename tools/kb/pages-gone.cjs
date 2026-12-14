@@ -71,6 +71,26 @@ export async function onRequest(context) {
 `;
 }
 
+/**
+ * Đúng các điều kiện wrangler kiểm _routes.json lúc `pages deploy` (wrangler-dist/cli.js validateRoutes, bản 4.149–4.151):
+ * sai một điều là cả lượt triển khai lỗi. Trả lý do (chuỗi) hoặc null.
+ */
+function routesProblem(r) {
+  const rules = [...r.include, ...r.exclude];
+  if (r.version !== 1 || !Array.isArray(r.include) || !Array.isArray(r.exclude)) return 'sai khuôn';
+  if (!r.include.length) return 'không có quy tắc include';
+  if (rules.length > MAX * 2) return `quá ${MAX * 2} quy tắc`;
+  if (rules.some((x) => x.length > RULE_MAX)) return `quy tắc dài quá ${RULE_MAX} ký tự`;
+  if (rules.some((x) => !x.startsWith('/'))) return 'quy tắc không bắt đầu bằng /';
+  for (const list of [r.include, r.exclude]) {
+    for (const o of list.filter((x) => x.endsWith('/*'))) {
+      const hit = list.find((x) => x !== o && x.startsWith(o.slice(0, -1)));
+      if (hit) return `"${hit}" chồng lên "${o}"`;
+    }
+  }
+  return null;
+}
+
 function cleanup() {
   if (fs.existsSync(MARK)) fs.rmSync(FN_DIR, { recursive: true, force: true });
   // dist dựng lại từ đầu mỗi lần triển khai và deploy.ps1 không chép _routes.json nào khác: tệp trong dist chỉ có thể do tệp này sinh
@@ -92,8 +112,14 @@ function main() {
   }
   if (!fs.existsSync(DIST)) throw new Error(`không thấy thư mục ${DIST}`);
   // _routes.json trước: Function không bao giờ chạy cho mọi đường dẫn của website
-  const include = list.flatMap((p) => [p, `${p}/*`]);
+  // wrangler từ chối quy tắc chồng nhau (hasOverlappingRules: "/m/*" đã bao "/m/a" và "/m/a/*") và ném lỗi ở bước pages deploy,
+  // làm hỏng mọi lượt triển khai: bỏ quy tắc đã nằm trong "/x/*" của đường dẫn khác. GONE của Function vẫn giữ đủ mọi đường dẫn
+  // (phiên Portfolio tìm ra và thử bằng wrangler 4.151.3, 14/12/2026).
+  const include = list.flatMap((p) => [p, `${p}/*`])
+    .filter((r, _, all) => !all.some((o) => o !== r && o.endsWith('/*') && r.startsWith(o.slice(0, -1))));
   const routes = { version: 1, include, exclude: [] };
+  const bad = routesProblem(routes);
+  if (bad) throw new Error(`_routes.json không qua bộ kiểm của wrangler (${bad}); bỏ trang 404 để không làm hỏng lượt triển khai`);
   fs.writeFileSync(path.join(DIST, '_routes.json'), JSON.stringify(routes, null, 2) + '\n');
   fs.mkdirSync(FN_DIR, { recursive: true });
   fs.writeFileSync(MARK, 'Thư mục này do tools/kb/pages-gone.cjs sinh lúc triển khai; xóa được bất cứ lúc nào.\n');
