@@ -32,3 +32,6 @@ dist/
 
 # --- Bo nho dem Python (tools/*.py) ---
 __pycache__/
+
+# --- Pages Function sinh luc trien khai tu dong "#!404" trong _redirects (tools/kb/pages-gone.cjs) ---
+/functions/

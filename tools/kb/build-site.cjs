@@ -77,7 +77,9 @@ function skeleton(html) {
 }
 
 const I18N_LINE = /^\s*'(?:[^'\\\n]|\\.)*': '(?:[^'\\\n]|\\.)*',$/;
-const REDIRECT_LINE = /^(?:\s*|#[^\n]*|\/[^\s?#]*\s+(?:\/\S*|https?:\/\/\S+)(?:\s+30[12378])?)$/;
+// 200 (Cloudflare "Proxying", 14/12/2026): chỉ đích trong website (bắt đầu bằng /). Cloudflare Pages không nhận 404 trong _redirects:
+// dòng 404 là ghi chú "#!404 /đường-dẫn" (qua nhánh ghi chú), tools/kb/pages-gone.cjs biến chúng thành Pages Function lúc triển khai.
+const REDIRECT_LINE = /^(?:\s*|#[^\n]*|\/[^\s?#]*\s+(?:\/\S*|https?:\/\/\S+)(?:\s+30[12378])?|\/[^\s?#]*\s+\/\S*\s+200)$/;
 
 function guardEdit(e, oldContent, newContent) {
   if (e.op === 'region' && /\.html$/.test(e.file)) {

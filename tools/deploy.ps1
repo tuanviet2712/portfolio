@@ -129,6 +129,19 @@ foreach ($page in Get-ChildItem -LiteralPath $dist -Recurse -File -Filter *.html
 }
 Write-Host "    gan ma phien ban: $($verStat.refs) tham chieu css/js trong $($verStat.pages) trang" -ForegroundColor Green
 
+# Trang 404 that cho duong dan da go (SEO-Agent CMS, 14/12/2026): dong "#!404 /duong-dan" trong _redirects -> Pages Function.
+# tools/kb/pages-gone.cjs sinh functions\ va dist\_routes.json chi cho dung cac duong dan do; khong co dong 404 nao thi
+# khong co Function (website y nhu truoc). Loi o buoc nay KHONG chan trien khai: script tu don phan da sinh, chi thieu phan 404.
+$goneJs = Join-Path (Join-Path (Join-Path $root "tools") "kb") "pages-gone.cjs"
+if (Test-Path -LiteralPath $goneJs) {
+  try {
+    & node $goneJs --dist $dist
+    if ($LASTEXITCODE -ne 0) { Write-Host "    pages-gone.cjs loi (ma $LASTEXITCODE): trien khai khong co trang 404 that" -ForegroundColor Yellow }
+  } catch {
+    Write-Host "    khong chay duoc pages-gone.cjs ($($_.Exception.Message)): trien khai khong co trang 404 that" -ForegroundColor Yellow
+  }
+}
+
 $count = (Get-ChildItem -LiteralPath $dist -Recurse -File).Count
 $size = [math]::Round(((Get-ChildItem -LiteralPath $dist -Recurse -File | Measure-Object Length -Sum).Sum / 1MB), 1)
 Write-Host "    $count file, $size MB" -ForegroundColor Green
