@@ -281,7 +281,7 @@
 <p>Nội dung khách điền, email và dữ liệu truy xuất đều là đầu vào không đáng tin. Một biểu mẫu có thể chứa câu chỉ dẫn gài sẵn nhằm điều khiển công cụ, gọi là prompt injection (chèn chỉ dẫn độc hại vào dữ liệu đầu vào); <a href="https://developers.openai.com/api/docs/guides/agent-builder-safety">tài liệu an toàn của OpenAI</a> (tính đến tháng 11/2026) cho biết đầu ra có cấu trúc và cô lập dữ liệu giảm đáng kể rủi ro này nhưng không loại bỏ&nbsp;hoàn&nbsp;toàn.</p>
 <p>Giới hạn ngữ cảnh (context window, lượng thông tin mô hình xử lý được trong một lượt) cần được xử lý bằng cách chọn dữ liệu thật cần thiết và kiểm tra trường bị thiếu. Khi thiếu dữ liệu, mô hình dễ lấp chỗ trống bằng nội dung nghe hợp lý nhưng sai, như bài về <a href="/goc-kien-thuc/ai-marketing/ao-giac-ai-la-gi/">rủi ro ảo giác AI</a> đã&nbsp;mô&nbsp;tả.</p>
 <h3>Fallback khi AI suy luận sai</h3>
-<p>Fallback nên có ba nhánh: quay về nhánh quy tắc cố định, tạo yêu cầu xử lý thủ công cho người phụ trách và giữ bản nháp chưa duyệt ở trạng thái chờ. Tuyệt đối không tự gửi phản hồi chưa được&nbsp;người&nbsp;duyệt.</p>
+<p>Fallback nên có ba nhánh: quay về nhánh quy tắc cố định, tạo yêu cầu xử lý thủ công cho người phụ trách và giữ bản nháp chưa duyệt ở trạng thái chờ. Tuyệt đối không tự gửi phản hồi chưa được&nbsp;người&nbsp;duyệt. Với một <a href="/goc-kien-thuc/ai-marketing/lam-website-bang-ai-dieu-kien-van-hanh/">website làm bằng AI</a> chưa có người bảo trì, ba nhánh này cần được ghi thành quy trình trước khi chạy.</p>
 <p>Trước khi chạy thật, mỗi mục trong checklist sáu việc sau cần có người&nbsp;trả&nbsp;lời&nbsp;“có”:</p>
 <ul>
 <li>Danh mục trường CRM đưa vào mô hình đã được chủ dữ liệu duyệt và loại bỏ trường không cần&nbsp;thiết.</li>
