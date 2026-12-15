@@ -30,13 +30,13 @@
   <!-- KB:SITEMAP (tạo bởi tools/kb/build-kb.cjs) -->
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/marketing/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -57,6 +57,39 @@
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/marketing/thuong-hieu-la-gi-nhan-hieu-chua-du/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/thuong-hieu-la-gi-nhan-hieu-chua-du/b78953ec64/thuong-hieu-la-gi-nhan-hieu-chua-du.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/thuong-hieu-la-gi-nhan-hieu-chua-du/b78953ec64/thuong-hieu-la-gi-nhan-hieu-chua-du/01-thuong-hieu-la-gi-nhan-hieu-chua-du.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/thuong-hieu-la-gi-nhan-hieu-chua-du/b78953ec64/thuong-hieu-la-gi-nhan-hieu-chua-du/02-thuong-hieu-la-gi-nhan-hieu-chua-du.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/thuong-hieu-la-gi-nhan-hieu-chua-du/b78953ec64/thuong-hieu-la-gi-nhan-hieu-chua-du/03-thuong-hieu-la-gi-nhan-hieu-chua-du.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/thuong-hieu-la-gi-nhan-hieu-chua-du/b78953ec64/thuong-hieu-la-gi-nhan-hieu-chua-du/04-thuong-hieu-la-gi-nhan-hieu-chua-du.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/thuong-hieu-la-gi-nhan-hieu-chua-du/b78953ec64/thuong-hieu-la-gi-nhan-hieu-chua-du/05-thuong-hieu-la-gi-nhan-hieu-chua-du.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/thuong-hieu-la-gi-nhan-hieu-chua-du/b78953ec64/thuong-hieu-la-gi-nhan-hieu-chua-du/06-thuong-hieu-la-gi-nhan-hieu-chua-du.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/thuong-hieu-la-gi-nhan-hieu-chua-du/b78953ec64/thuong-hieu-la-gi-nhan-hieu-chua-du/07-thuong-hieu-la-gi-nhan-hieu-chua-du.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/facebook-messenger-loi-toan-cau/</loc>
