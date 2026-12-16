@@ -30,13 +30,13 @@
   <!-- KB:SITEMAP (tạo bởi tools/kb/build-kb.cjs) -->
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/marketing/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -57,6 +57,39 @@
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/marketing/khung-hoang-truyen-thong/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/khung-hoang-truyen-thong/97556d1a0a/khung-hoang-truyen-thong.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/khung-hoang-truyen-thong/97556d1a0a/khung-hoang-truyen-thong/01-khung-hoang-truyen-thong.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/khung-hoang-truyen-thong/97556d1a0a/khung-hoang-truyen-thong/02-khung-hoang-truyen-thong.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/khung-hoang-truyen-thong/97556d1a0a/khung-hoang-truyen-thong/03-khung-hoang-truyen-thong.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/khung-hoang-truyen-thong/97556d1a0a/khung-hoang-truyen-thong/04-khung-hoang-truyen-thong.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/khung-hoang-truyen-thong/97556d1a0a/khung-hoang-truyen-thong/05-khung-hoang-truyen-thong.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/khung-hoang-truyen-thong/97556d1a0a/khung-hoang-truyen-thong/06-khung-hoang-truyen-thong.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/khung-hoang-truyen-thong/97556d1a0a/khung-hoang-truyen-thong/07-khung-hoang-truyen-thong.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/gpt-6-3-astra-tang-han-muc-3-lan/</loc>
