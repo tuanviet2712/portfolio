@@ -1,0 +1,331 @@
+<!--
+  BÀI VIẾT: Dữ liệu có cấu trúc: 4 bước chuẩn hóa bảng CRM và email cho AI
+  Bài viết: Dữ liệu có cấu trúc: AI xử lý bảng CRM và email khác gì?
+  Pillar: AI Marketing (ai-marketing), bài Loop tầng 2 phát triển từ bài gốc AI Marketing là gì và cách dùng có kiểm duyệt
+  Từ khóa chính: dữ liệu có cấu trúc
+  Ý định tìm kiếm: thông tin, giúp người phụ trách marketing phân biệt ba cách tổ chức dữ liệu và chuẩn bị bảng CRM, email cho tác vụ AI
+  Nguồn chính: NIST, RFC Editor, Google Cloud, Chính phủ Anh, Google Search Central, Cổng Thông tin điện tử Chính phủ
+  Liên kết nội bộ: AI Marketing, ảo giác AI, AI workflow, human-in-the-loop, cá nhân hóa bằng AI, Perplexity AI, AI bán hàng theo tầng phễu, chuyên mục AI Marketing
+  Tạo bởi SEO-Agent · bài 01M9CVQCQRQCP0ZDRNSDBVBSQ4 · bản 1 · bộ não v7
+-->
+<script type="application/json" data-meta>
+{
+  "slug": "du-lieu-co-cau-truc",
+  "pillar": "ai-marketing",
+  "title": "Dữ liệu có cấu trúc: 4 bước chuẩn hóa bảng CRM và email cho AI",
+  "titleHtml": "Dữ liệu có cấu trúc: <span class=\"grad\">4 bước chuẩn hóa bảng CRM và email cho&nbsp;AI</span>",
+  "seoTitle": "Dữ liệu có cấu trúc: chuẩn hóa 4 bước trước khi dùng AI",
+  "description": "Người phụ trách marketing cần biết dữ liệu có cấu trúc khác bán cấu trúc và phi cấu trúc ra sao để chọn cách chuẩn bị bảng CRM, email trước khi giao cho AI.",
+  "excerpt": "Dữ liệu có cấu trúc, bán cấu trúc và phi cấu trúc cần cách xử lý khác nhau trước khi đưa vào AI. Bài đưa bảng phân biệt, bản đồ quyết định theo tác vụ, quy trình bốn bước và checklist cho biết khi nào nên giữ nguyên email thay vì ép\u00a0vào\u00a0bảng.",
+  "sapo": "Dữ liệu có cấu trúc là dữ liệu được tổ chức theo lược đồ xác định, trong đó mỗi bản ghi gồm những trường có tên và kiểu giá trị biết trước, nên máy có thể lọc, đếm và đối chiếu mà không phải đoán nghĩa. Trong Marketing, bảng khách hàng ở CRM (quản lý quan hệ khách hàng) thường thuộc nhóm này, còn email, bản ghi cuộc gọi hay bình luận nhiều khi mang những chi tiết quan trọng dưới dạng văn bản tự do. Vì vậy, trước khi giao việc cho AI, người phụ trách phải quyết định phần nào vào trường cố định, phần nào giữ nguyên ngữ cảnh gốc và ghép hai phần bằng khóa nào, vì chọn sai sẽ làm phân khúc lệch mà khó nhận ra. Tôi là Lê Tuấn Việt, Marketing Leader tại TAKI Group. Trong bài viết này, tôi làm rõ ba cách tổ chức dữ liệu, cách AI xử lý bảng CRM khác với email và điều kiện cần kiểm tra trước khi cho AI đọc dữ liệu\u00a0khách\u00a0hàng.",
+  "keyword": "dữ liệu có cấu trúc",
+  "keywords": [
+    "dữ liệu có cấu trúc",
+    "dữ liệu phi cấu trúc là gì",
+    "dữ liệu bán cấu trúc là gì",
+    "các loại cấu trúc dữ liệu",
+    "cấu trúc dữ liệu cơ bản"
+  ],
+  "published": "2026-12-16T17:00:00+07:00",
+  "modified": "2026-12-16T17:00:00+07:00",
+  "cover": {
+    "base": "du-lieu-co-cau-truc",
+    "alt": "Sơ đồ dữ liệu có cấu trúc, bán cấu trúc và phi cấu trúc với bảng CRM, tiêu đề email và nội dung email làm ví dụ",
+    "caption": "Ba cách tổ chức dữ liệu quyết định cách chuẩn bị bảng CRM và email trước khi giao cho AI",
+    "kicker": "Dữ liệu có cấu trúc",
+    "line": "Bảng CRM và email cho AI",
+    "src": "tools/kb/covers/du-lieu-co-cau-truc.png"
+  },
+  "takeaways": [
+    "Dữ liệu có cấu trúc có lược đồ, trường và kiểu giá trị biết trước, nên máy lọc và nhóm được trực tiếp; email và cuộc gọi cần được trích xuất thành nhãn trước khi\u00a0phân\u00a0tích.",
+    "Đừng phân loại dữ liệu chỉ theo đuôi tệp: một email có phần tiêu đề theo trường và phần thân là văn bản tự do, nên mỗi phần cần cách\u00a0xử\u00a0lý\u00a0riêng.",
+    "Mỗi nhãn do AI tạo ra phải kèm liên kết về email hoặc cuộc gọi gốc, để người duyệt kiểm tra được nguồn của\u00a0từng\u00a0nhãn.",
+    "Chưa nên đưa dữ liệu vào AI khi thiếu căn cứ sử dụng, chưa rõ nơi xử lý, không có người duyệt hoặc không truy ngược được\u00a0nguồn\u00a0gốc."
+  ],
+  "about": [
+    {
+      "name": "Dữ liệu có cấu trúc",
+      "sameAs": "https://en.wikipedia.org/wiki/Structured_data"
+    },
+    {
+      "name": "Dữ liệu bán cấu trúc",
+      "sameAs": "https://en.wikipedia.org/wiki/Semi-structured_data"
+    },
+    {
+      "name": "Dữ liệu phi cấu trúc",
+      "sameAs": "https://csrc.nist.gov/glossary/term/unstructured_data"
+    }
+  ],
+  "mentions": [
+    {
+      "type": "Organization",
+      "name": "National Institute of Standards and Technology",
+      "url": "https://www.nist.gov/"
+    },
+    {
+      "type": "Organization",
+      "name": "Google Cloud",
+      "url": "https://cloud.google.com/"
+    },
+    {
+      "type": "Thing",
+      "name": "Google Cloud Document AI",
+      "url": "https://docs.cloud.google.com/document-ai/docs/overview"
+    },
+    {
+      "type": "CreativeWork",
+      "name": "RFC 5322",
+      "url": "https://www.rfc-editor.org/info/rfc5322/"
+    },
+    {
+      "type": "CreativeWork",
+      "name": "Luật Bảo vệ dữ liệu cá nhân",
+      "url": "https://vanban.chinhphu.vn/?classid=1&docid=214590&orggroupid=1&pageid=27160"
+    },
+    {
+      "type": "Organization",
+      "name": "UK Government",
+      "url": "https://www.gov.uk/"
+    },
+    {
+      "type": "Organization",
+      "name": "Google Search Central",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data"
+    },
+    {
+      "type": "Organization",
+      "name": "TAKI Group",
+      "url": "https://takigroup.vn"
+    }
+  ],
+  "faq": [
+    {
+      "q": "CSV luôn là dữ liệu có cấu trúc,\u00a0đúng\u00a0không?",
+      "a": "Không, vì đuôi tệp chỉ cho biết cách lưu, chưa cho biết lược đồ. Một tệp CSV có hàng và cột nhưng vẫn có thể thiếu tên trường, lẫn nhiều kiểu giá trị trong một cột hoặc dùng quy ước giá trị trống khác nhau. Hãy kiểm tra tiêu đề cột, kiểu giá trị và tính nhất quán trước khi gọi nó là dữ liệu có\u00a0cấu\u00a0trúc."
+    },
+    {
+      "q": "JSON có phải lúc nào cũng là dữ liệu bán\u00a0cấu\u00a0trúc?",
+      "a": "Không, không nên kết luận chỉ từ đuôi tệp. JSON tự mô tả bằng khóa và cấu trúc lồng nhau, nên có thể gần nhóm có cấu trúc khi lược đồ được kiểm soát chặt và gần nhóm bán cấu trúc khi các trường thay đổi tự do. Một trường trong JSON vẫn có thể chứa văn bản\u00a0tự\u00a0do."
+    },
+    {
+      "q": "Tệp đính kèm trong email được phân loại\u00a0thế\u00a0nào?",
+      "a": "Tệp đính kèm được phân loại theo nội dung và đơn vị cần xử lý, không theo việc nó nằm trong email. Bảng tính có trường ổn định có thể xử lý như dữ liệu có cấu trúc, còn ảnh, âm thanh hoặc tài liệu dài thường cần trích xuất trước. Dù thuộc loại nào, hãy giữ mã liên hệ nối tệp với email và hồ\u00a0sơ\u00a0CRM."
+    },
+    {
+      "q": "Hai người dùng chung số điện thoại thì có nên gộp hồ\u00a0sơ\u00a0không?",
+      "a": "Không, đừng gộp chỉ vì trùng số điện thoại, vì số đó không chứng minh hai hồ sơ là một người. Hãy đối chiếu thêm mã khách, email hoặc lịch sử giao dịch, và chuyển trường hợp mơ hồ cho người phụ trách. Khi gộp hoặc tách, giữ lại các hồ sơ nguồn để truy\u00a0ngược\u00a0được."
+    },
+    {
+      "q": "Ghép bảng CRM với email thế nào để không\u00a0trùng\u00a0khách?",
+      "a": "Ghép bằng khóa ổn định như mã liên hệ do hệ thống cấp, không dùng tên hiển thị vì tên dễ trùng hoặc sai chính tả. Đặt quy tắc đối sánh, mức chắc chắn và hàng chờ duyệt cho trường hợp mơ hồ. Sau đó kiểm tra tỷ lệ ghép được người phụ trách chấp nhận trên một mẫu trong kỳ dữ liệu\u00a0đã\u00a0chọn."
+    },
+    {
+      "q": "Có thể gửi email khách hàng sang công cụ AI bên ngoài\u00a0ngay\u00a0không?",
+      "a": "Không nên gửi ngay khi chưa kiểm tra căn cứ sử dụng, dữ liệu nhạy cảm và điều khoản của bên xử lý. Hãy loại thông tin nhận diện không cần thiết trước, rồi thử trên một mẫu nhỏ có người duyệt. Pháp luật có quy định riêng, nên cần đối chiếu với người có chuyên môn\u00a0pháp\u00a0lý."
+    }
+  ],
+  "faqTitle": "Câu hỏi thường gặp về dữ liệu có cấu trúc",
+  "references": [
+    {
+      "text": "National Institute of Standards and Technology. NIST Big Data Interoperability Framework: Volume 1, Definitions (ấn phẩm đặc biệt 1500-1r1, 2018). Định nghĩa dữ liệu có cấu trúc, bán cấu trúc và phi cấu trúc theo kiểu dữ liệu và đường dẫn truy cập.",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1500-1r1.pdf",
+      "nofollow": false
+    },
+    {
+      "text": "RFC Editor, Internet Engineering Task Force. RFC 5322: Internet Message Format (2008). Cấu trúc thư điện tử gồm trường tiêu đề và phần thân văn bản.",
+      "url": "https://www.rfc-editor.org/info/rfc5322/",
+      "nofollow": false
+    },
+    {
+      "text": "Google Cloud. Document AI overview. Cơ chế lấy văn bản thô rồi trích phần ứng với trường cần dùng để chuyển dữ liệu phi cấu trúc thành dữ liệu có cấu trúc, tính đến tháng 12/2026.",
+      "url": "https://docs.cloud.google.com/document-ai/docs/overview?hl=en",
+      "nofollow": false
+    },
+    {
+      "text": "UK Government Data Quality Hub. The Government Data Quality Framework (2020). Sáu chiều chất lượng dữ liệu, trong đó có độ đầy đủ và tính nhất quán.",
+      "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework",
+      "nofollow": false
+    },
+    {
+      "text": "UK Government. Guidelines for making government datasets ready for AI (2026). Căn cứ sử dụng hợp pháp, ẩn danh hoặc giả danh hóa, dòng dõi dữ liệu và mức sẵn sàng theo ngữ cảnh.",
+      "url": "https://www.gov.uk/government/publications/making-government-datasets-ready-for-ai/guidelines-and-best-practices-for-making-government-datasets-ready-for-ai",
+      "nofollow": false
+    },
+    {
+      "text": "National Institute of Standards and Technology. AI Risk Management Framework Playbook. Hồ sơ nguồn gốc dữ liệu gồm nguồn, biến đổi, nhãn và siêu dữ liệu.",
+      "url": "https://airc.nist.gov/docs/AI_RMF_Playbook.pdf",
+      "nofollow": false
+    },
+    {
+      "text": "Google Search Central. Introduction to structured data markup in Google Search. Định nghĩa dữ liệu đánh dấu cấu trúc trong SEO, tính đến tháng 12/2026.",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+      "nofollow": false
+    },
+    {
+      "text": "NIST Dictionary of Algorithms and Data Structures. Data structure (2024). Định nghĩa cấu trúc dữ liệu trong lập trình.",
+      "url": "https://xlinux.nist.gov/dads/HTML/dataStructure.html",
+      "nofollow": false
+    },
+    {
+      "text": "Quốc hội Việt Nam, Cổng Thông tin điện tử Chính phủ. Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15. Ngày có hiệu lực 01/01/2026.",
+      "url": "https://vanban.chinhphu.vn/?classid=1&docid=214590&orggroupid=1&pageid=27160",
+      "nofollow": false
+    },
+    {
+      "text": "Cổng Thông tin điện tử Chính phủ. Quy định xử phạt về sự đồng ý xử lý dữ liệu theo Nghị định 330/2026/NĐ-CP. Xử phạt khi xử lý dữ liệu cá nhân chưa có sự đồng ý, kiểm chứng và nhật ký đồng ý.",
+      "url": "https://xaydungchinhsach.chinhphu.vn/phat-nang-hanh-vi-xu-ly-du-lieu-ca-nhan-thu-thap-khi-chua-co-su-dong-y-cua-chu-the-du-lieu-ca-nhan-119260822180409203.htm",
+      "nofollow": false
+    }
+  ],
+  "ctaButtons": [
+    {
+      "text": "Dữ liệu khách hàng của bạn đã sẵn sàng cho AI chưa?",
+      "label": "Nhắn Zalo cho tôi",
+      "href": "zalo"
+    },
+    {
+      "text": "Muốn xem quy trình dữ liệu chạy trong dự án thật?",
+      "label": "Xem dự án",
+      "href": "/#du-an",
+      "style": "ghost"
+    }
+  ],
+  "ctaMid": {
+    "title": "Dữ liệu CRM và email đang nằm rời nhau?",
+    "text": "Nhắn tôi để rà dữ liệu trước khi giao cho AI"
+  },
+  "ctaLate": {
+    "title": "Xem dự án ứng dụng AI vào vận hành",
+    "text": "Chuẩn hóa quy trình cho hơn 50 doanh nghiệp"
+  },
+  "en": {
+    "title": "Structured data: 4 steps to prepare CRM tables and email for AI",
+    "excerpt": "Structured, semi-structured and unstructured data need different handling before they reach AI. The article gives a comparison table, a task-based decision map, a four-step process and a checklist for when to keep an email intact instead of forcing it into a table."
+  },
+  "howto": {
+    "name": "Quy trình chuẩn hóa dữ liệu cho AI trong 4 bước",
+    "description": "Bốn bước chuẩn bị dữ liệu CRM và email trước khi giao cho AI: chốt câu hỏi và quyền sử dụng, kiểm tra lược đồ và trường, trích xuất kèm liên kết nguồn, rồi duyệt đầu ra và lưu dấu vết."
+  },
+  "img_base": "kb/du-lieu-co-cau-truc/efa1b0e834/"
+}
+</script>
+<h2>Dữ liệu có cấu trúc là gì?</h2>
+<p class="kb-def"><strong>Dữ liệu có cấu trúc</strong> là dữ liệu được tổ chức theo schema (lược đồ) xác định, trong đó mỗi record (bản ghi) gồm các field (trường) có tên và kiểu giá trị biết trước. Theo <a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1500-1r1.pdf">Viện Tiêu chuẩn và Công nghệ Quốc gia Hoa Kỳ (NIST) năm 2018</a>, nhóm này có kiểu dữ liệu và đường dẫn truy cập được&nbsp;biết&nbsp;trước.</p>
+<h3>Lược đồ, trường và bản ghi</h3>
+<p>Ba thành phần của dữ liệu có cấu trúc gồm: lược đồ quy định bảng có những trường nào, trường là một thuộc tính có tên và kiểu giá trị, và bản ghi là một dòng điền giá trị cụ thể cho từng trường. Ví dụ, một liên hệ trong CRM (hệ thống quản lý quan hệ khách hàng) có thể gồm các trường mã liên hệ, nguồn khách, trạng thái và thời điểm&nbsp;cập&nbsp;nhật.</p>
+<figure class="kb-fig"><img src="/assets/kb/du-lieu-co-cau-truc/01-du-lieu-co-cau-truc.webp" srcset="/assets/kb/du-lieu-co-cau-truc/01-du-lieu-co-cau-truc-800.webp 800w, /assets/kb/du-lieu-co-cau-truc/01-du-lieu-co-cau-truc.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Sơ đồ bản ghi CRM gồm lược đồ, tên trường, kiểu giá trị và giá trị cụ thể của một liên hệ" width="1600" height="900"><figcaption>Lược đồ quyết định trường nào tồn tại, bản ghi chỉ điền giá trị vào các trường đó</figcaption></figure>
+<p>Vì mỗi giá trị nằm đúng trường, công cụ báo cáo và AI (trí tuệ nhân tạo) đọc thẳng được cột nguồn khách để đếm hoặc nhóm mà không phải suy luận. Việc đặt tên trường và kiểu giá trị vì thế là khâu đầu tiên của <a href="/goc-kien-thuc/ai-marketing/ai-marketing-la-gi/">AI Marketing có kiểm duyệt</a>, trước cả việc chọn&nbsp;công&nbsp;cụ.</p>
+<h3>Khác dữ liệu đánh dấu và cấu trúc lập trình</h3>
+<p>Chữ cấu trúc dễ gây nhầm vì hai khái niệm khác cũng mượn chữ này. Structured data markup (dữ liệu đánh dấu cấu trúc) trong SEO (tối ưu công cụ tìm kiếm) là định dạng chuẩn để mô tả và phân loại nội dung một trang web, theo <a href="https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data">Google Search Central</a> tính đến tháng 12/2026. Loại đánh dấu này mô tả trang web, không mô tả bảng khách hàng&nbsp;của&nbsp;bạn.</p>
+<p>Các loại cấu trúc dữ liệu trong lập trình lại là chuyện khác: <a href="https://xlinux.nist.gov/dads/HTML/dataStructure.html">từ điển thuật toán và cấu trúc dữ liệu của NIST</a> định nghĩa chúng là cách tổ chức thông tin, thường trong bộ nhớ, để thuật toán chạy hiệu quả hơn. Cấu trúc dữ liệu cơ bản phục vụ việc chạy phần mềm, còn lược đồ CRM phục vụ việc hiểu và đối chiếu&nbsp;khách&nbsp;hàng.</p>
+<h2>Dữ liệu có cấu trúc khác gì phi cấu trúc?</h2>
+<p>Dữ liệu có cấu trúc khác dữ liệu phi cấu trúc ở mức độ biết trước lược đồ, kiểu giá trị và đường dẫn truy cập, còn đuôi tệp chỉ là tín hiệu phụ. Bốn tiêu chí trong bảng dưới đây giúp chọn cách xử lý trước khi giao&nbsp;cho&nbsp;AI.</p>
+<table><caption>Bảng phân biệt dữ liệu có cấu trúc và phi cấu trúc theo bốn tiêu chí</caption><colgroup><col style="width:24%"><col style="width:38%"><col style="width:38%"></colgroup>
+<thead><tr><th>Tiêu chí</th><th>Có cấu trúc</th><th>Phi cấu trúc</th></tr></thead>
+<tbody>
+<tr><td>Lược đồ</td><td>Trường, kiểu giá trị và quy tắc nhập được định nghĩa trước khi lưu&nbsp;bản&nbsp;ghi</td><td>Không có lược đồ cố định; ý nghĩa nằm trong nội dung và ngữ&nbsp;cảnh&nbsp;gốc</td></tr>
+<tr><td>Đơn vị&nbsp;phân&nbsp;tích</td><td>Một bản ghi, thường là một liên hệ, đơn hàng hoặc&nbsp;giao&nbsp;dịch</td><td>Một thư, một cuộc gọi hoặc một bài đăng, cần tách thành ý&nbsp;và&nbsp;nhãn</td></tr>
+<tr><td>Cách truy cập</td><td>Lọc, đếm và nối bảng theo tên trường bằng bộ lọc hoặc&nbsp;truy&nbsp;vấn</td><td>Đọc nội dung rồi trích thông tin, hoặc tìm theo ý nghĩa và&nbsp;từ&nbsp;khóa</td></tr>
+<tr><td>Ngữ cảnh và&nbsp;giới&nbsp;hạn</td><td>Gọn, dễ so sánh, nhưng mất sắc thái và lệch khi nhập&nbsp;sai&nbsp;trường</td><td>Giữ nguyên sắc thái, nhưng tốn công diễn giải và AI có thể&nbsp;trích&nbsp;sai</td></tr>
+</tbody></table>
+<p>Bảng chỉ đối chiếu hai đầu của một dải liên tục, nên dữ liệu thật thường nằm ở giữa. Đuôi tệp cũng không quyết định nhóm: một tệp CSV (tệp văn bản ngăn cột bằng dấu phẩy) vẫn có thể thiếu tên trường, còn một email có cả phần theo trường lẫn phần văn bản&nbsp;tự&nbsp;do.</p>
+<figure class="kb-fig"><img src="/assets/kb/du-lieu-co-cau-truc/02-du-lieu-co-cau-truc.webp" srcset="/assets/kb/du-lieu-co-cau-truc/02-du-lieu-co-cau-truc-800.webp 800w, /assets/kb/du-lieu-co-cau-truc/02-du-lieu-co-cau-truc.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Dải ba mức cấu trúc dữ liệu: bảng CRM ở đầu có cấu trúc, dữ liệu có khóa ở giữa, email và cuộc gọi ở đầu phi cấu trúc" width="1600" height="900"><figcaption>Mức cấu trúc là một dải liên tục, nên cần xét từng phần của dữ liệu</figcaption></figure>
+<h3>Dữ liệu phi cấu trúc là gì</h3>
+<p>Dữ liệu phi cấu trúc là dữ liệu chưa có sẵn cả kiểu giá trị lẫn đường dẫn truy cập theo mô hình của <a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1500-1r1.pdf">NIST năm 2018</a>, nên ý nghĩa nằm trong chính nội dung. Email, bản chép lời cuộc gọi và bình luận mạng xã hội thường rơi vào nhóm này khi xét như văn bản tự do, và cần được trích xuất trước khi&nbsp;vào&nbsp;bảng.</p>
+<h3>Dữ liệu bán cấu trúc là gì</h3>
+<p>Dữ liệu bán cấu trúc là nhóm biết trước kiểu giá trị hoặc đường dẫn truy cập, nhưng không biết cả hai, theo cùng định nghĩa của NIST. Tệp JSON hay XML (hai định dạng văn bản ghi dữ liệu kèm khóa hoặc thẻ) thường tự mô tả, song chúng không mặc nhiên thuộc nhóm nào, vì nhóm phụ thuộc lược đồ và độ ổn định của từng trường chứ không phụ thuộc&nbsp;đuôi&nbsp;tệp.</p>
+<div class="kb-callout"><p class="kb-callout__t">Một email chứa nhiều mức&nbsp;cấu&nbsp;trúc</p><p>Theo <a href="https://www.rfc-editor.org/info/rfc5322/">RFC 5322</a> (đặc tả định dạng thư điện tử Internet, năm 2008), một thư gồm các trường tiêu đề và có thể kèm phần thân, trong đó phần thân là chuỗi dòng văn bản mà đặc tả không diễn giải thêm. Vì vậy hãy phân loại từng phần cần xử lý, không gắn một nhãn cho&nbsp;cả&nbsp;tệp.</p></div>
+<!-- cta:nut -->
+<h2>Dữ liệu Marketing thuộc nhóm nào?</h2>
+<p>Dữ liệu Marketing thuộc nhiều nhóm cùng lúc, nên cần phân loại theo nguồn và đơn vị phân tích thay vì gắn một nhãn cho cả hệ thống. Bảng CRM và biểu mẫu thường có trường cố định, còn email, cuộc gọi và nội dung mạng xã hội chứa phần tự do cần tách ra từng&nbsp;thành&nbsp;phần.</p>
+<p>Bốn nguồn dữ liệu thường gặp ở doanh nghiệp vừa và&nbsp;nhỏ&nbsp;gồm:</p>
+<ul class="kb-list-cards">
+<li><strong>Bảng CRM:</strong> đơn vị phân tích là một liên hệ hoặc giao dịch, trường có tên và kiểu giá trị&nbsp;cố&nbsp;định.</li>
+<li><strong>Biểu mẫu:</strong> câu hỏi chọn sẵn cho dữ liệu theo trường, còn ô trả lời mở vẫn là văn bản&nbsp;tự&nbsp;do.</li>
+<li><strong>Email:</strong> phần tiêu đề có cú pháp theo trường, phần thân là văn bản cần trích&nbsp;ý&nbsp;nghĩa.</li>
+<li><strong>Cuộc gọi và mạng xã hội:</strong> âm thanh hoặc bài đăng cần chép lời trước, rồi mới tách ý&nbsp;và&nbsp;nhãn.</li>
+</ul>
+<h3>Bảng CRM và biểu mẫu</h3>
+<p>Bảng CRM và biểu mẫu chỉ thật sự có cấu trúc khi trường được định nghĩa và nhập nhất quán. Ví dụ, nếu trường nguồn khách có danh sách giá trị cố định thì lọc được ngay, còn nếu nhân viên gõ tự do Facebook, FB hay fanpage thì cùng một nguồn bị tách thành&nbsp;nhiều&nbsp;nhóm.</p>
+<figure class="kb-fig"><img src="/assets/kb/du-lieu-co-cau-truc/03-du-lieu-co-cau-truc.webp" srcset="/assets/kb/du-lieu-co-cau-truc/03-du-lieu-co-cau-truc-800.webp 800w, /assets/kb/du-lieu-co-cau-truc/03-du-lieu-co-cau-truc.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Sơ đồ tách một lần phản hồi của khách thành trường CRM, trường tiêu đề email và văn bản tự do trong thân email" width="1600" height="900"><figcaption>Cùng một lần phản hồi có thể chứa ba lớp dữ liệu cần ba cách xử lý</figcaption></figure>
+<h3>Email, cuộc gọi và nội dung mạng xã hội</h3>
+<p>Với email, cuộc gọi và bài đăng mạng xã hội, đơn vị phân tích nên là từng thư, từng cuộc gọi hoặc từng bài đăng, rồi mới tách ý định, chủ đề và thực thể. Bản chép lời vẫn cần liên kết về bản ghi âm gốc để người duyệt nghe lại&nbsp;khi&nbsp;cần.</p>
+<div class="kb-case"><p class="kb-case__t">Một lần khách phản hồi, ba lớp&nbsp;dữ&nbsp;liệu</p><p>Ví dụ: một công ty phần mềm kế toán cho doanh nghiệp nhỏ lưu khách trong CRM và nhận email phản hồi sau buổi giới thiệu sản phẩm. Trong ví dụ này, cùng một lần phản hồi gồm ba phần cần ba cách xử lý&nbsp;khác&nbsp;nhau.</p><dl class="kb-case__m"><div><dt>Bảng CRM</dt><dd>Trường cố định: mã liên hệ, nguồn khách,&nbsp;trạng&nbsp;thái</dd></div><div><dt>Tiêu đề email</dt><dd>Trường dùng cú pháp: người gửi, ngày gửi và&nbsp;chủ&nbsp;đề</dd></div><div><dt>Thân email</dt><dd>Văn bản tự do: nhu cầu, lo ngại,&nbsp;điều&nbsp;kiện</dd></div></dl></div>
+<!-- cta:mid -->
+<h2>AI xử lý từng loại dữ liệu ra sao?</h2>
+<p>AI xử lý dữ liệu có cấu trúc bằng cách lọc, nhóm hoặc mô hình hóa trực tiếp trên các trường, còn nội dung tự do thì phải được trích xuất thành nhãn hoặc trường trước khi phân tích. Hai con đường này cho đầu ra khác nhau và cần người duyệt&nbsp;khác&nbsp;nhau.</p>
+<p>Bản đồ quyết định dưới đây gồm bốn tác vụ Marketing, mỗi tác vụ nêu đầu vào phù hợp, cách xử lý và người chịu trách&nbsp;nhiệm&nbsp;duyệt.</p>
+<table><caption>Bản đồ quyết định xử lý dữ liệu theo tác vụ Marketing</caption><colgroup><col style="width:24%"><col style="width:38%"><col style="width:38%"></colgroup>
+<thead><tr><th>Tác vụ</th><th>Đầu vào phù hợp</th><th>Cách xử lý và người duyệt</th></tr></thead>
+<tbody>
+<tr><td>Phân khúc&nbsp;khách&nbsp;hàng</td><td>Trường CRM đã chuẩn hóa: nguồn khách, trạng thái, lần mua&nbsp;gần&nbsp;nhất</td><td>Lọc hoặc phân nhóm theo quy tắc; trưởng nhóm marketing duyệt&nbsp;danh&nbsp;sách</td></tr>
+<tr><td>Phân loại&nbsp;nhu&nbsp;cầu</td><td>Nội dung email phản hồi kèm mã liên hệ để nối ngược&nbsp;về&nbsp;CRM</td><td>AI trích nhãn và đoạn bằng chứng; nhân viên chăm sóc khách&nbsp;duyệt&nbsp;mẫu</td></tr>
+<tr><td>Tóm tắt&nbsp;trao&nbsp;đổi</td><td>Chuỗi email hoặc bản chép lời cuộc gọi, giữ mã thư và&nbsp;thời&nbsp;điểm</td><td>AI tóm tắt kèm liên kết nguồn; người phụ trách tài khoản duyệt bản&nbsp;tóm&nbsp;tắt</td></tr>
+<tr><td>Phát hiện&nbsp;khiếu&nbsp;nại</td><td>Bình luận và phản hồi có kênh, thời điểm và mã liên hệ&nbsp;đi&nbsp;kèm</td><td>AI gắn nhãn sơ bộ; trường hợp nhạy cảm chuyển ngay cho người&nbsp;xử&nbsp;lý</td></tr>
+</tbody></table>
+<p>Cột người duyệt là phần dễ bị bỏ qua nhất, vì AI không tự chịu trách nhiệm về nhãn mình tạo ra. Bảng chỉ là điểm khởi đầu: người duyệt cụ thể, mẫu kiểm tra và tiêu chí chấp nhận cần doanh nghiệp tự đặt theo nguồn lực&nbsp;của&nbsp;mình.</p>
+<figure class="kb-fig"><img src="/assets/kb/du-lieu-co-cau-truc/04-du-lieu-co-cau-truc.webp" srcset="/assets/kb/du-lieu-co-cau-truc/04-du-lieu-co-cau-truc-800.webp 800w, /assets/kb/du-lieu-co-cau-truc/04-du-lieu-co-cau-truc.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Sơ đồ hai luồng xử lý, một luồng từ trường CRM tới phân khúc, một luồng từ email qua trích xuất nhãn rồi ghép vào CRM" width="1600" height="900"><figcaption>Email phải qua bước trích xuất và người duyệt trước khi ghép với bảng CRM</figcaption></figure>
+<h3>Phân khúc từ bảng CRM</h3>
+<p>Với bảng CRM đã chuẩn hóa, phân khúc là một phép lọc hoặc mô hình hóa trên các trường nên có thể lặp lại và kiểm tra được. Trong ví dụ này, danh sách khách đã dự buổi giới thiệu nhưng chưa nhận báo giá chỉ cần trường trạng thái và ngày cập nhật. Khi muốn đổi thông điệp theo từng nhóm, <a href="/goc-kien-thuc/ai-marketing/ai-personalization-la-gi/">cá nhân hóa bằng AI</a> dùng chính những trường này làm&nbsp;đầu&nbsp;vào.</p>
+<h3>Trích xuất từ email và cuộc gọi</h3>
+<p>Với email và cuộc gọi, AI phải đọc nội dung rồi trích ra nhãn như chủ đề, nhu cầu hoặc mức khẩn cấp. Tài liệu <a href="https://docs.cloud.google.com/document-ai/docs/overview?hl=en">Google Cloud Document AI</a>, tính đến tháng 12/2026, mô tả cơ chế lấy văn bản thô từ tài liệu rồi trích phần ứng với trường cần dùng, để chuyển dữ liệu phi cấu trúc thành dữ liệu có cấu trúc lưu được trong cơ sở&nbsp;dữ&nbsp;liệu.</p>
+<p>Document AI chỉ minh họa một cơ chế, không chứng minh mọi công cụ xử lý email hay cuộc gọi giống nhau. Nhãn do AI tạo vẫn có thể sai hoặc suy diễn khi nội dung thiếu, nên cần nắm <a href="/goc-kien-thuc/ai-marketing/ao-giac-ai-la-gi/">rủi ro ảo giác AI</a> và giữ mã thư để mở lại bản gốc. Muốn AI đọc email thì phải giữ được&nbsp;nguồn&nbsp;trước.</p>
+<p>Khi dùng cho bán hàng, nhãn cần trích còn đổi theo tầng phễu của khách: khách mới hỏi giá và khách đã mua cần chăm sóc sau bán cần những nhãn khác nhau. Bài về <a href="/goc-kien-thuc/ai-marketing/ung-dung-ai-ban-hang-theo-tang-pheu/">AI trong bán hàng theo tầng phễu</a> đi sâu hơn&nbsp;phần&nbsp;này.</p>
+<!-- cta:nut -->
+<h2>Quy trình chuẩn hóa dữ liệu cho AI</h2>
+<p>Quy trình chuẩn hóa dữ liệu cho AI gồm bốn bước: chốt câu hỏi kinh doanh và quyền sử dụng, kiểm tra lược đồ và trường, trích xuất kèm liên kết nguồn, rồi duyệt đầu ra và lưu dấu vết. Thứ tự này đặt quyền sử dụng ở đầu vì dữ liệu chưa được phép dùng thì không nên đi sang&nbsp;bước&nbsp;sau.</p>
+<figure class="kb-fig"><img src="/assets/kb/du-lieu-co-cau-truc/05-du-lieu-co-cau-truc.webp" srcset="/assets/kb/du-lieu-co-cau-truc/05-du-lieu-co-cau-truc-800.webp 800w, /assets/kb/du-lieu-co-cau-truc/05-du-lieu-co-cau-truc.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Sơ đồ bốn bước chuẩn hóa dữ liệu cho AI và đầu ra của từng bước" width="1600" height="900"><figcaption>Mỗi bước kết thúc bằng một đầu ra kiểm được trước khi sang bước sau</figcaption></figure>
+<h3>Bước 1: Chốt câu hỏi và quyền sử dụng dữ liệu</h3>
+<p>Viết ra một tác vụ cụ thể, kỳ dữ liệu cần dùng, nhóm liên hệ liên quan, căn cứ cho phép xử lý và người duyệt. Chưa đủ một trong năm mục này thì chưa nên mở dữ liệu&nbsp;cho&nbsp;AI.</p>
+<p>Hướng dẫn <a href="https://www.gov.uk/government/publications/making-government-datasets-ready-for-ai/guidelines-and-best-practices-for-making-government-datasets-ready-for-ai">dữ liệu sẵn sàng cho AI của Chính phủ Anh năm 2026</a>, viết cho khu vực công, khuyến nghị xác nhận căn cứ hợp pháp và mục đích phù hợp trước khi dùng dữ liệu. Hướng dẫn này cũng nhấn mạnh mức sẵn sàng phụ thuộc ngữ cảnh, quản trị và tác vụ cụ thể chứ không chỉ định dạng&nbsp;kỹ&nbsp;thuật.</p>
+<div class="kb-callout"><p class="kb-callout__t">Giới hạn về&nbsp;pháp&nbsp;lý</p><p>Tính đến tháng 12/2026, <a href="https://vanban.chinhphu.vn/?classid=1&amp;docid=214590&amp;orggroupid=1&amp;pageid=27160">Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15</a> có hiệu lực từ ngày 01/01/2026. <a href="https://xaydungchinhsach.chinhphu.vn/phat-nang-hanh-vi-xu-ly-du-lieu-ca-nhan-thu-thap-khi-chua-co-su-dong-y-cua-chu-the-du-lieu-ca-nhan-119260822180409203.htm">Bản tóm tắt chính thức</a> về Nghị định 330/2026/NĐ-CP, có hiệu lực từ ngày 19/08/2026, nêu rằng xử lý dữ liệu cá nhân sau khi thu thập mà chưa có sự đồng ý có thể bị xử phạt, trừ trường hợp pháp luật quy&nbsp;định&nbsp;khác.</p><p>Cùng nguồn đó nhấn mạnh việc xin đồng ý phải kiểm chứng được người đồng ý và thời điểm, kèm nhật ký lưu trữ. Bài này không thay tư vấn pháp lý, nên hãy đối chiếu với người có chuyên môn trước&nbsp;khi&nbsp;dùng.</p></div>
+<p class="kb-out"><strong>Đầu ra:</strong> phiếu phạm vi một trang, hoàn tất khi loại dữ liệu được dùng và không được dùng đã ghi&nbsp;rõ.</p>
+<h3>Bước 2: Kiểm tra lược đồ và trường dữ liệu</h3>
+<p>Lập từ điển trường cho bảng CRM và biểu mẫu, rồi kiểm tra giá trị thiếu, bản ghi trùng, sai định dạng và khóa dùng để ghép với email. Khung chất lượng dữ liệu của <a href="https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework">Chính phủ Anh năm 2020</a> có sáu chiều gồm độ đầy đủ, tính duy nhất, tính nhất quán, tính kịp thời, tính hợp lệ và độ chính xác, nên có thể mượn làm danh sách&nbsp;soát&nbsp;lỗi.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> từ điển trường có tên, kiểu giá trị, quy tắc và người sở hữu, hoàn tất khi mỗi trường đủ bốn thông&nbsp;tin&nbsp;này.</p>
+<h3>Bước 3: Trích xuất và giữ liên kết về nguồn</h3>
+<p>Cho AI trích chủ đề, nhu cầu hoặc mức khẩn cấp từ email, và lưu mã thư cùng đoạn bằng chứng cạnh mỗi nhãn. <a href="https://airc.nist.gov/docs/AI_RMF_Playbook.pdf">Bộ hướng dẫn AI Risk Management Framework Playbook của NIST</a>, một tài liệu tự nguyện, gợi ý hồ sơ dữ liệu nên ghi nguồn gốc, các lần biến đổi, nhãn và siêu dữ liệu (metadata, tức dữ liệu mô tả&nbsp;dữ&nbsp;liệu).</p>
+<p>Trước khi gửi nội dung sang công cụ bên ngoài, hãy ẩn danh hoặc giả danh hóa (thay thông tin nhận diện bằng mã) phần không cần thiết, theo khuyến nghị của hướng dẫn Chính phủ Anh năm 2026. Lựa chọn biện pháp cần dựa trên rủi ro và pháp luật&nbsp;áp&nbsp;dụng.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> bảng nhãn có mã thư và đoạn bằng chứng, hoàn tất khi mở lại được email gốc của mọi nhãn trong mẫu&nbsp;kiểm&nbsp;tra.</p>
+<h3>Bước 4: Duyệt đầu ra và lưu dấu vết</h3>
+<p>Người phụ trách duyệt một mẫu nhãn, sửa nhãn sai và ghi phiên bản quy tắc đã dùng. Hãy quy định rõ ai sửa nhãn, ai phê duyệt và khi nào kết quả được đưa sang chiến dịch; vai trò này được phân tích ở bài về <a href="/goc-kien-thuc/ai-marketing/human-in-the-loop-la-gi/">điểm duyệt của con người</a>, còn cả bốn bước nên chạy trong một <a href="/goc-kien-thuc/ai-marketing/ai-workflow-la-gi/">luồng công việc có AI</a> có điểm dừng&nbsp;rõ&nbsp;ràng.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> bộ dữ liệu được chấp nhận kèm danh sách lỗi và ngoại lệ, hoàn tất khi tiêu chí đạt đã ghi cùng phiên bản&nbsp;quy&nbsp;tắc.</p>
+<!-- cta:late -->
+<h2>Cách đo dữ liệu sẵn sàng cho AI</h2>
+<p>Mức sẵn sàng của dữ liệu cho AI phải được đo theo từng tác vụ, bằng độ đầy đủ, tính nhất quán, mức truy xuất đúng nguồn và độ đúng của nhãn, thay vì quy thành một điểm chung. Cùng một bảng CRM có thể đủ cho tác vụ này nhưng chưa đủ cho tác&nbsp;vụ&nbsp;khác.</p>
+<h3>Độ đủ, đúng và nhất quán</h3>
+<p>Bốn chỉ số trong bảng dưới đây đều cần ghi công thức, nguồn dữ liệu, đơn vị đếm và kỳ đo. Hai chỉ số đầu lấy ý từ <a href="https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework">khung của Chính phủ Anh năm 2020</a>: độ đầy đủ phản ánh mức hiện diện của bản ghi và giá trị thiết yếu, còn tính nhất quán đòi các giá trị cùng mô tả một thực thể không mâu&nbsp;thuẫn&nbsp;nhau.</p>
+<table><caption>Khung đo mức sẵn sàng của dữ liệu cho một tác vụ AI</caption><colgroup><col style="width:24%"><col style="width:38%"><col style="width:38%"></colgroup>
+<thead><tr><th>Chỉ số</th><th>Cách tính và nguồn dữ liệu</th><th>Giới hạn khi đọc</th></tr></thead>
+<tbody>
+<tr><td>Độ đầy đủ</td><td>Bản ghi đủ trường bắt buộc chia tổng bản ghi trong phạm vi, tính&nbsp;trên&nbsp;CRM</td><td>Đủ trường chưa có nghĩa là đúng giá trị; cần so cùng kỳ&nbsp;dữ&nbsp;liệu</td></tr>
+<tr><td>Tính nhất quán</td><td>Bản ghi không mâu thuẫn giữa CRM và biểu mẫu chia số bản ghi đã&nbsp;đối&nbsp;chiếu</td><td>Phụ thuộc quy tắc ưu tiên nguồn, nên cần công bố quy&nbsp;tắc&nbsp;đó</td></tr>
+<tr><td>Truy xuất&nbsp;đúng&nbsp;nguồn</td><td>Nhãn AI mở được email hoặc cuộc gọi gốc chia tổng nhãn trong&nbsp;mẫu&nbsp;duyệt</td><td>Chỉ cho biết nhãn có nguồn, chưa chứng minh nhãn&nbsp;đó&nbsp;đúng</td></tr>
+<tr><td>Nhãn người duyệt&nbsp;chấp&nbsp;nhận</td><td>Nhãn được chấp nhận chia tổng nhãn đã kiểm, ghi rõ cỡ mẫu và&nbsp;kỳ&nbsp;đo</td><td>Phụ thuộc bộ tiêu chí và người duyệt; mẫu nhỏ dễ&nbsp;dao&nbsp;động</td></tr>
+</tbody></table>
+<p>Đủ trường không phải là đúng dữ liệu, vì một giá trị được điền đầy vẫn có thể sai so với thực tế. Không có ngưỡng chung cho mọi tác vụ, nên doanh nghiệp cần tự đặt ngưỡng theo tác vụ, cỡ mẫu và&nbsp;người&nbsp;duyệt.</p>
+<figure class="kb-fig"><img src="/assets/kb/du-lieu-co-cau-truc/06-du-lieu-co-cau-truc.webp" srcset="/assets/kb/du-lieu-co-cau-truc/06-du-lieu-co-cau-truc-800.webp 800w, /assets/kb/du-lieu-co-cau-truc/06-du-lieu-co-cau-truc.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Sơ đồ bốn chỉ số đo mức sẵn sàng của dữ liệu gồm độ đầy đủ, tính nhất quán, truy xuất đúng nguồn và nhãn được duyệt chấp nhận" width="1600" height="900"><figcaption>Mỗi chỉ số cần công thức, đơn vị đếm và kỳ đo ghi rõ</figcaption></figure>
+<h3>Mức truy xuất đúng nguồn</h3>
+<p>Mức truy xuất đúng nguồn đếm số nhãn do AI tạo mở được đúng email hoặc cuộc gọi gốc, trên một mẫu do người duyệt chọn. Dòng dõi dữ liệu giúp truy nguồn và phát hiện tác động của các thay đổi, theo <a href="https://www.gov.uk/government/publications/making-government-datasets-ready-for-ai/guidelines-and-best-practices-for-making-government-datasets-ready-for-ai">hướng dẫn của Chính phủ Anh năm 2026</a>. Với tài liệu nghiên cứu lấy từ bên ngoài, bài về <a href="/goc-kien-thuc/ai-marketing/perplexity-ai-la-gi/">nghiên cứu dữ liệu bằng Perplexity AI</a> là chỗ để&nbsp;đọc&nbsp;tiếp.</p>
+<h2>Khi nào không nên ép dữ liệu vào bảng?</h2>
+<p>Không nên ép dữ liệu vào bảng khi ý nghĩa nằm ở mạch trao đổi, khi chưa có trường ổn định để gán nhãn hoặc khi quyền sử dụng dữ liệu chưa rõ. Trong các trường hợp đó, giữ nguyên nội dung gốc và chỉ thêm trường tham chiếu an toàn hơn nén mọi thứ vào&nbsp;một&nbsp;cột.</p>
+<h3>Giữ nguyên ngữ cảnh cho nội dung dài</h3>
+<p>Nội dung dài, nhiều ý, phụ thuộc câu trước hoặc có ngoại lệ thường mất nghĩa khi bị nén thành một nhãn. Hãy giữ email gốc, thêm trường nhu cầu kèm mức chắc chắn và lưu mã thư để người duyệt mở lại đoạn&nbsp;bằng&nbsp;chứng.</p>
+<div class="kb-case"><p class="kb-case__t">Một cột ghi chú hay bộ trường có liên&nbsp;kết&nbsp;nguồn</p><p>Ví dụ: công ty phần mềm kế toán ở phần trước gom toàn bộ phản hồi của khách vào một cột ghi chú rồi nhờ AI phân khúc. Trong ví dụ này, đội marketing mất ranh giới giữa điều khách nói và điều AI suy ra, nên không ai kiểm được&nbsp;nhãn&nbsp;nào.</p><dl class="kb-case__m"><div><dt>Cách làm sai</dt><dd>Dồn mọi phản hồi vào một cột ghi chú để AI tự&nbsp;phân&nbsp;khúc</dd></div><div><dt>Cách làm đúng</dt><dd>Tạo trường nhu cầu và mức chắc chắn, giữ liên kết về&nbsp;email&nbsp;gốc</dd></div></dl></div>
+<figure class="kb-fig"><img src="/assets/kb/du-lieu-co-cau-truc/07-du-lieu-co-cau-truc.webp" srcset="/assets/kb/du-lieu-co-cau-truc/07-du-lieu-co-cau-truc-800.webp 800w, /assets/kb/du-lieu-co-cau-truc/07-du-lieu-co-cau-truc.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="So sánh cách dồn phản hồi vào một cột ghi chú với cách tạo trường nhu cầu kèm liên kết về email gốc" width="1600" height="900"><figcaption>Nhãn do AI tạo ra chỉ kiểm được khi vẫn mở lại được nội dung gốc</figcaption></figure>
+<h3>Dừng khi quyền sử dụng chưa rõ</h3>
+<p>Sáu câu hỏi trong checklist dưới đây cho biết dữ liệu chưa nên vào AI; chỉ cần một câu trả lời là không hoặc chưa rõ thì hãy dừng để xử&nbsp;lý&nbsp;trước:</p>
+<ul>
+<li><strong>Lược đồ:</strong> mỗi trường có tên, kiểu giá trị và quy tắc&nbsp;nhập&nbsp;không?</li>
+<li><strong>Độ đầy đủ:</strong> các trường bắt buộc có đủ giá trị trong kỳ dữ liệu đã&nbsp;chọn&nbsp;không?</li>
+<li><strong>Tính nhất quán:</strong> CRM và biểu mẫu có mô tả cùng một khách theo cùng quy&nbsp;ước&nbsp;không?</li>
+<li><strong>Nguồn gốc:</strong> biết dữ liệu đến từ đâu và đã qua những bước biến&nbsp;đổi&nbsp;nào?</li>
+<li><strong>Quyền sử dụng:</strong> có căn cứ xử lý, nhật ký đồng ý và nơi xử lý đã được xác&nbsp;định&nbsp;không?</li>
+<li><strong>Khả năng truy ngược:</strong> mọi nhãn của AI có mở lại được nội dung&nbsp;gốc&nbsp;không?</li>
+</ul>
+<p>Pháp luật có các ngoại lệ đối với yêu cầu đồng ý, nên câu hỏi về quyền sử dụng cần người am hiểu pháp lý trả lời, không phải một kết luận chung cho mọi trường hợp&nbsp;xử&nbsp;lý.</p>
+<!-- faq -->
+<h2>Kết luận</h2>
+<p>Dữ liệu có cấu trúc cho phép AI lọc và nhóm khách hàng trực tiếp, còn email và cuộc gọi cần được trích xuất mà vẫn giữ liên kết về nội dung gốc. Tiêu chí chọn gói trong hai câu hỏi: thuộc tính nào đủ ổn định để vào trường cố định, và phần nào sẽ mất nghĩa nếu&nbsp;bị&nbsp;nén.</p>
+<p>Trong tuần này, hãy chọn một tác vụ như phân khúc khách theo nhu cầu, rà từ điển trường của bảng CRM và thử truy ngược một mẫu nhỏ nhãn từ email về nguồn gốc. Khi dữ liệu nằm ở nhiều hệ thống, quyền sử dụng chưa rõ hoặc nhãn của AI ảnh hưởng tới ngân sách, việc sửa từng điểm lẻ không còn đủ và bạn cần một khung hoạch định, đo lường và duyệt đồng bộ, như phần chuẩn bị đầu vào trong bài <a href="/goc-kien-thuc/ai-marketing/ai-marketing-la-gi/">AI Marketing có kiểm duyệt</a> và các bài khác trong <a href="/goc-kien-thuc/ai-marketing/">chuyên mục&nbsp;AI&nbsp;Marketing</a>.</p>
+<p>Dữ liệu khách hàng của bạn hiện nằm ở đâu, và phần nào trong đó bạn chưa dám giao cho AI vì chưa truy ngược&nbsp;được&nbsp;nguồn?</p>
