@@ -30,13 +30,13 @@
   <!-- KB:SITEMAP (tạo bởi tools/kb/build-kb.cjs) -->
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/marketing/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -57,6 +57,39 @@
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/marketing/bo-nhan-dien-thuong-hieu-gom-gi/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/bo-nhan-dien-thuong-hieu-gom-gi/7302aba405/bo-nhan-dien-thuong-hieu-gom-gi.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/bo-nhan-dien-thuong-hieu-gom-gi/7302aba405/bo-nhan-dien-thuong-hieu-gom-gi/01-bo-nhan-dien-thuong-hieu-gom-gi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/bo-nhan-dien-thuong-hieu-gom-gi/7302aba405/bo-nhan-dien-thuong-hieu-gom-gi/02-bo-nhan-dien-thuong-hieu-gom-gi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/bo-nhan-dien-thuong-hieu-gom-gi/7302aba405/bo-nhan-dien-thuong-hieu-gom-gi/03-bo-nhan-dien-thuong-hieu-gom-gi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/bo-nhan-dien-thuong-hieu-gom-gi/7302aba405/bo-nhan-dien-thuong-hieu-gom-gi/04-bo-nhan-dien-thuong-hieu-gom-gi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/bo-nhan-dien-thuong-hieu-gom-gi/7302aba405/bo-nhan-dien-thuong-hieu-gom-gi/05-bo-nhan-dien-thuong-hieu-gom-gi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/bo-nhan-dien-thuong-hieu-gom-gi/7302aba405/bo-nhan-dien-thuong-hieu-gom-gi/06-bo-nhan-dien-thuong-hieu-gom-gi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/bo-nhan-dien-thuong-hieu-gom-gi/7302aba405/bo-nhan-dien-thuong-hieu-gom-gi/07-bo-nhan-dien-thuong-hieu-gom-gi.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/ai-marketing/du-lieu-co-cau-truc/</loc>
