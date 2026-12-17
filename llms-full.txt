@@ -2,9 +2,247 @@
 
 > Toàn văn các bài viết của Lê Tuấn Việt, Marketing Leader tại TAKI Group. Mỗi bài ghi rõ địa chỉ gốc; khi trích dẫn, hãy dẫn về địa chỉ đó. Hồ sơ tác giả: https://letuanviet.com/llms.txt
 
-Tệp này chứa 101 bài mới nhất. Bài cũ hơn nằm ở các phần lưu trữ (đánh số từ bài cũ nhất):
+Tệp này chứa 102 bài mới nhất. Bài cũ hơn nằm ở các phần lưu trữ (đánh số từ bài cũ nhất):
 
 - [Phần 1: 29/09/2026 đến 15/11/2026, 74 bài](https://letuanviet.com/goc-kien-thuc/llms-full/phan-1.txt)
+
+---
+
+## GPT-6.3 Astra tạo game kiểu Người Nhện: 68 prompt đã đủ chưa?
+
+- URL: https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/gpt-6-3-astra-tao-game-nguoi-nhen/
+- Chủ đề: Tin tức và Góc nhìn
+- Tác giả: Lê Tuấn Việt
+- Xuất bản: 2026-12-17; cập nhật: 2026-12-17
+- Tóm tắt: GPT-6.3 Astra tạo game đu dây chơi được trên trình duyệt, nhưng mới là nguyên mẫu. Bài tách lời kể của người tạo khỏi điều đã xác nhận, nêu việc nên kiểm tra.
+
+Chuyện GPT-6.3 Astra tạo game kiểu Người Nhện bắt đầu từ ngày 12/12/2026, khi Jake Fitzgerald công bố 2.5D, một game đu dây chơi được ngay trên trình duyệt. Người tạo nói đã nhờ GPT-6.3 Astra, mô hình trí tuệ nhân tạo (AI) của OpenAI, hỗ trợ dựng. Với người xem, một video chơi mượt dễ tạo cảm giác AI đã tự làm xong cả game, trong khi đây mới là nguyên mẫu (bản làm nhanh để thử ý tưởng) và lượng việc do con người sửa chưa được kiểm tra độc lập. Vì vậy, trước khi mở game hoặc chia sẻ cho người khác, người dùng cần phân biệt một bản chơi được với một sản phẩm đã hoàn chỉnh, an toàn và có quyền sử dụng rõ ràng. Tôi là Lê Tuấn Việt, Marketing Leader tại TAKI Group. Đọc tiếp, bạn sẽ biết nguồn nào xác nhận điều gì, phần nào chỉ là lời kể của người tạo và những việc nên kiểm tra trước khi tự mình thử.
+
+### Tóm tắt nhanh
+
+- Ngày 12/12/2026, Jake Fitzgerald công bố 2.5D, nguyên mẫu game đu dây chơi trên trình duyệt, và nói đã nhờ GPT-6.3 Astra hỗ trợ dựng. Đây là dự án không chính thức, không liên kết với Sony Pictures hay Marvel.
+- Khoảng 68 lượt yêu cầu (prompt) trong 23 giờ và hai lần làm lại là lời kể của người tạo, chưa được kiểm tra độc lập.
+- Bản chơi được chưa phải game hoàn chỉnh: nguồn độc lập gọi đây là bản trình diễn cơ bản, và lượng mã con người sửa chưa được công bố.
+- Trước khi chơi, hãy kiểm tra đúng đường dẫn, yêu cầu đăng nhập hoặc thanh toán và tùy chọn dữ liệu trong menu tạm dừng.
+
+### Chuyện gì vừa xảy ra với GPT-6.3 Astra tạo game?
+
+2.5D là một nguyên mẫu game đu dây, chơi được ngay trên trình duyệt, do Jake Fitzgerald công bố ngày 12/12/2026. Nguyên mẫu (bản làm nhanh để thử cách chơi) chưa phải sản phẩm hoàn chỉnh. Người tạo nói đã nhờ GPT-6.3 Astra hỗ trợ dựng, nhưng đó là lời kể từ một phía, chưa được ai kiểm tra độc lập.
+
+Thời điểm sự kiện: 12/12/2026, theo bản lưu bài đăng của Jake Fitzgerald trên mạng X.
+
+Ngày đăng nguồn: 12/12/2026, ngày Jake Fitzgerald đăng video giới thiệu game; ANTI/HYPE ghi nhận video dài 30 giây này cùng ngày.
+
+GPT-6.3 Astra là mô hình trí tuệ nhân tạo (AI) của OpenAI. Ghi chú phát hành của OpenAI ghi ngày giới thiệu là 11/12/2026, trước game một ngày, và định vị mô hình cho những việc khó như lập trình, phân tích và nghiên cứu.
+
+[Hình: Ba mốc ngày quanh bản demo 2.5D]
+
+#### Game kiểu Người Nhện có gì?
+
+Theo Digital Citizen ngày 13/12/2026, người chơi có thể di chuyển trên mái nhà, leo tường, đi dưới phố và đu dây giữa các công trình. Người tạo nói đã nhờ AI dựng game theo phong cách phim Spider-Verse, nhưng đây là dự án không chính thức: kho mã (nơi lưu mã nguồn trên GitHub) ghi rõ game không liên kết với Sony Pictures hoặc Marvel.
+
+[Hình: Bốn cơ chế chơi được nguồn độc lập ghi nhận]
+
+#### GPT-6.3 Astra làm game thế nào?
+
+Người tạo dùng chế độ làm việc kéo dài (persistent mode) của GPT-6.3 Astra. OpenAI mô tả chế độ này giúp mô hình theo một yêu cầu lâu hơn trong Codex (công cụ viết mã của OpenAI) và Responses API (cổng để phần mềm khác gọi mô hình), có thể làm việc độc lập nhiều giờ, đôi khi hơn một ngày. Đó là mô tả chung của hãng, không chứng minh chất lượng của riêng dự án này.
+
+Theo bài cập nhật ngày 13/12/2026, người tạo kể ba điều về quá trình làm:
+
+- Khoảng 68 lượt yêu cầu (prompt, tức đoạn chữ ra lệnh cho AI) trong 23 giờ.
+
+- Phải phản hồi rất cụ thể và chơi thử nhiều lần để chỉnh phong cách và cơ chế vật lý.
+
+- Hai lần phải làm lại từ đầu.
+
+[Hình: Ba con số này là lời kể của người tạo]
+
+Cả ba chi tiết đều là lời kể của người tạo, và Digital Citizen lưu ý lượng lập trình thủ công của con người chưa được công bố. Phần dựng hình dùng Three.js, thư viện giúp đưa nội dung 3D lên trang web và lo các phần như cảnh, ánh sáng, bóng đổ, ở phiên bản 0.180 theo kho mã. Hạn mức dùng Codex được bàn riêng ở bài về hạn mức ChatGPT và Codex.
+
+### Vì sao GPT-6.3 Astra tạo game đáng quan tâm?
+
+GPT-6.3 Astra tạo game đáng quan tâm vì có sẵn một bản chơi và kho mã công khai để kiểm tra, nhưng chưa đủ để kết luận AI tự làm xong một game hoàn chỉnh. Theo lời người tạo, game đã qua phản hồi cụ thể, nhiều lượt chơi thử và hai lần làm lại; lượng mã con người sửa thì chưa được công bố.
+
+#### Bản chơi được khác game hoàn chỉnh
+
+Một game kiểu Người Nhện bằng AI thường gây ấn tượng ngay ở video giới thiệu, nhưng nguyên mẫu chơi được mới chứng minh ý tưởng chạy được, chưa chứng minh game đủ ổn định cho nhiều người. Digital Citizen đánh giá đây vẫn là bản trình diễn (demo) cơ bản, chưa phải sản phẩm thương mại hoàn chỉnh, đồng thời ghi nhận hình ảnh bị vỡ hạt và đôi lúc giảm tốc độ khung hình khi xoay camera.
+
+[Hình: Nguyên mẫu chơi được mới ở nấc thứ hai]
+
+Hai cách đọc một video demo
+Ví dụ: bạn thấy một video demo game do AI hỗ trợ và muốn biết AI đã làm được những gì. Trong ví dụ này, bạn có hai cách đọc, và chỉ một cách giúp bạn quyết định đúng hơn.
+Cách làm sai
+Coi một video chơi được là bằng chứng AI tự làm xong game hoàn chỉnh
+
+Cách làm đúng
+Hỏi thời gian làm, số vòng sửa, phần việc của người và giới hạn sản phẩm
+
+#### Điều demo chưa chứng minh được
+
+Ba cặp cần tách khi đọc tin này gồm nguyên mẫu với game hoàn chỉnh, AI hỗ trợ tạo mã với AI tự làm toàn bộ, và lời kể của người tạo với kết quả được kiểm tra độc lập. Bảng dưới đây đối chiếu bốn khía cạnh theo ba cặp đó.
+
+Đối chiếu điều demo cho thấy với điều demo chưa chứng minh
+
+| Khía cạnh | Demo cho thấy | Demo chưa chứng minh |
+
+| Mức hoàn thiện | Chơi được trên trình duyệt, có đu dây, leo tường; đôi lúc giảm tốc độ khung hình | Độ ổn định trên nhiều máy và mức hoàn thiện ngang một game thương mại |
+
+| Vai trò của AI | Người tạo nói đã dùng khoảng 68 prompt trong 23 giờ ở chế độ làm việc kéo dài | Tỷ lệ mã do AI viết và lượng mã con người sửa tay, vì chưa được công bố |
+
+| Vai trò của con người | Người tạo nói đã phản hồi cụ thể, chơi thử nhiều lần và làm lại từ đầu hai lần | Nhật ký lệnh và lịch sử sửa mã đủ để một bên độc lập kiểm toán lại quy trình |
+
+| Hình ảnh và quyền sử dụng | Kho mã nói game không liên kết với Sony Pictures hoặc Marvel; đây là dự án không chính thức | Kết luận pháp lý về mọi hình ảnh và tài sản bên thứ ba trong dự án |
+
+Giới hạn khi đọc bảng: cột giữa là điều các nguồn mô tả, riêng số lượt yêu cầu và số giờ do chính người tạo công bố; cột phải là phần còn thiếu và có thể đổi khi có thêm dữ liệu. Chơi được không phải là hoàn chỉnh.
+
+[Hình: Ba cặp dễ nhầm khi đọc tin về demo AI]
+
+### Ai chịu tác động từ game AI này?
+
+Người chịu tác động trước hết là người dùng bình thường muốn mở thử game, vì họ cần biết đường dẫn đúng, có bị đòi tiền không và dữ liệu trình duyệt được dùng ra sao. Nhà sáng tạo và doanh nghiệp nhỏ chịu tác động ở cách dựng nguyên mẫu, còn kiểm thử và quyền dùng tài sản vẫn phải tự lo.
+
+Ba nhóm có mối quan tâm khác nhau gồm:
+
+- Người chơi thử: Cần đúng đường dẫn và không bị đòi tiền.
+
+- Người quan tâm dữ liệu: Cần biết game ghi lại gì và cách tắt.
+
+- Nhà sáng tạo, doanh nghiệp nhỏ: Cần kiểm thử, bản quyền và an toàn trước khi phát hành rộng rãi.
+
+[Hình: Mỗi nhóm cần kiểm tra một việc khác nhau]
+
+#### Người thử demo trên trình duyệt
+
+Game AI chơi trên trình duyệt nghe rất tiện, nhưng tiện không đồng nghĩa với an toàn tuyệt đối. ANTI/HYPE không thấy yêu cầu đăng nhập hay thanh toán ở màn hình vào game khi kiểm tra ngày 13/12/2026; đó chỉ là quan sát tại một thời điểm, không phải cam kết miễn phí hay không thu thập dữ liệu.
+
+Kho mã mô tả tính năng thống kê phiên chơi tùy chọn: nếu được cấu hình, game dùng một mã nhận dạng trình duyệt ngẫu nhiên có hiệu lực 90 ngày, và người chơi tắt được mục Stats (thống kê) trong menu tạm dừng. Tệp mô tả của dự án nói việc báo cáo mặc định tắt khi chưa cấu hình, nên bản đang chạy bật hay không vẫn là câu hỏi mở.
+
+#### Nhà sáng tạo và doanh nghiệp nhỏ
+
+Theo kho mã, mã và tranh trong thư mục art dùng giấy phép MIT, một dạng giấy phép mở. Các mô hình Renderpeople không nằm trong kho và vẫn chịu giấy phép của nhà phát hành, nên mỗi thành phần cần được hỏi riêng trước khi dùng lại.
+
+Ví dụ: một doanh nghiệp nhỏ dùng AI dựng nguyên mẫu trò chơi cho chiến dịch khuyến mãi. Trong ví dụ này, doanh nghiệp chỉ quyết định phát hành sau khi kiểm thử hiệu năng trên nhiều máy, rà bản quyền hình ảnh và kiểm tra dữ liệu thu thập.
+
+Câu hỏi nguyên mẫu hay sản phẩm dùng được cũng xuất hiện ở bài về ứng dụng tự tạo bằng Claude, còn người không biết lập trình có thể xem cách AI dựng ứng dụng ở bài về Copilot Code trên Windows 11.
+
+### Góc nhìn của Việt về game AI
+
+Điểm đáng ghi nhận ở game 2.5D là một nguyên mẫu chơi được có thể ra đời với sự hỗ trợ của AI, chưa phải chuyện AI đã thay lập trình viên. Mức chứng minh hiện dừng ở một dự án do chính người tạo công bố, nên nhận định dưới đây tách thành dữ kiện, suy luận và dự đoán.
+
+#### Dữ kiện, suy luận và dự đoán
+
+Dữ kiện: Có bản chơi và kho mã công khai trên GitHub. Người tạo nói đã dùng khoảng 68 prompt trong 23 giờ, chơi thử nhiều lần và làm lại từ đầu hai lần, còn Digital Citizen nhận xét đây vẫn là bản trình diễn cơ bản.
+
+Suy luận: Chế độ làm việc kéo dài giúp AI giữ một tác vụ lâu hơn, nhưng lời kể về phản hồi cụ thể và chơi thử cho thấy chất lượng còn phụ thuộc vào người định hướng. Tôi ưu tiên đọc demo này như bằng chứng rằng nguyên mẫu chơi được có thể dựng với sự hỗ trợ của AI, chưa phải bằng chứng AI thay được lập trình viên, vì lượng mã con người sửa tay chưa được công bố.
+
+Dự đoán: Nếu có thêm dự án độc lập công bố nhật ký lệnh, lịch sử sửa mã và kết quả kiểm thử tương tự, tôi cho rằng AI sẽ trở thành công cụ quen thuộc ở bước dựng nguyên mẫu. Hướng đi này cũng thấy ở bài về Gemini điều khiển máy Mac, khi AI được giao việc nhiều bước. Mốc để kiểm lại là lúc lịch sử sửa mã của 2.5D được công bố, hoặc có bản dựng lại độc lập.
+
+Bảng sau đặt ba điều nguồn xác nhận cạnh cách bài diễn giải và khả năng giải thích khác.
+
+Đối chiếu bằng chứng, cách diễn giải và khả năng giải thích khác
+
+| Điều nguồn xác nhận | Cách bài diễn giải | Khả năng giải thích khác |
+
+| 68 prompt, 23 giờ | Người tạo phải theo sát từng vòng, nên AI chưa tự chạy một mạch tới sản phẩm cuối | Có thể còn nhiều lần chạy thất bại không được nhắc tới trong lời kể đã công bố |
+
+| Hai lần làm lại từ đầu | Kết quả ban đầu có thể chưa đạt ý nên người tạo chọn dựng lại từ đầu | Người tạo có thể đổi ý tưởng giữa chừng, không hẳn vì AI làm sai |
+
+| Demo cơ bản, đôi lúc giật | Mức hoàn thiện hiện chưa ngang một game thương mại hoàn chỉnh | Giật hình có thể do cấu hình máy hoặc trình duyệt của người thử |
+
+Cột phải gồm các giả thuyết cần kiểm chứng, không phải kết luận về người tạo hay sản phẩm. Muốn đánh giá một demo AI, phải hỏi quy trình trước.
+
+### Người dùng nên làm gì trước khi chơi?
+
+Người dùng nên xác minh đúng liên kết, xem trang có đòi đăng nhập hoặc thanh toán không và kiểm tra tùy chọn dữ liệu trước khi chơi. Với doanh nghiệp, chỉ nên xem đây là nguyên mẫu để thử nhỏ trước khi quyết định phát hành.
+
+#### Kiểm tra nguồn và quyền truy cập
+
+Năm việc kiểm tra dưới đây dùng được cho bất kỳ bản demo AI nào được chia sẻ trên mạng:
+
+- Kiểm tra nguồn: đối chiếu đường dẫn bản chơi với bài đăng của người tạo và kho mã; đầu ra là đúng địa chỉ 25d.earthtojake.com ghi trong kho mã.
+
+- Kiểm tra đăng nhập và chi phí: xem trang có đòi đăng nhập, tải tệp hoặc thanh toán không; chưa thấy phí ở lần mở đầu không bảo đảm về sau, và hãy thoát nếu bị chuyển sang địa chỉ lạ.
+
+- Kiểm tra dữ liệu: mở menu tạm dừng, xem mục Stats và tắt nếu không muốn gửi thống kê.
+
+- Kiểm tra thiết bị: dùng trình duyệt đã cập nhật, chơi thử ngắn và dừng nếu máy nóng hoặc giật mạnh.
+
+- Kiểm tra quyền sử dụng: không giới thiệu đây là game Người Nhện chính thức, và xem giấy phép từng phần trước khi sao chép.
+
+[Hình: Năm việc kiểm tra nhanh trước khi bấm chơi]
+
+#### Đánh giá đầu ra trước lời quảng bá
+
+Trước khi tin hay chia sẻ một demo AI, hãy hỏi ba điều: AI đã làm phần nào, con người sửa phần nào và ai kiểm thử sản phẩm. Nếu câu trả lời chỉ dựa vào lời kể của người tạo, hãy ghi nó là thông tin chưa kiểm chứng.
+
+Với doanh nghiệp, nguyên mẫu chỉ nên đi tiếp khi đã qua kiểm thử hiệu năng, rà bản quyền và đánh giá an toàn dữ liệu. Chi phí công cụ AI cũng cần tính từ đầu, như bài về Google AI Studio và Cloud Credits đã đề cập.
+
+Cách đọc thận trọng này gần với bài về giới hạn an toàn của AI, nơi thông báo được tách thành điều đã xác nhận và điều chưa công bố.
+
+Tín hiệu cần theo dõi gồm thay đổi tại kho mã, thông báo mới của người tạo và kết quả dựng lại độc lập. Khi lịch sử sửa mã được công bố, vai trò thật của AI sẽ rõ hơn.
+
+### Câu hỏi thường gặp về GPT-6.3 Astra tạo game
+
+#### Game 2.5D có phải game Người Nhện chính thức không?
+
+Không, kho mã của dự án nói rõ game không liên kết với Sony Pictures hoặc Marvel, và kho mã đứng tên Jake Fitzgerald chứ không phải OpenAI. Vì vậy đừng giới thiệu game như sản phẩm do các bên đó phát hành, và hãy kiểm tra riêng việc dùng lại hình ảnh.
+
+#### Chơi game AI có mất tiền không?
+
+Không, theo quan sát của ANTI/HYPE ngày 13/12/2026, màn hình vào game không yêu cầu đăng nhập hay thanh toán. Đó chỉ là quan sát tại một thời điểm, chưa phải cam kết miễn phí lâu dài; hãy thoát nếu trang đòi thông tin thanh toán.
+
+#### Game do AI tạo có an toàn không?
+
+Không, chưa thể khẳng định như vậy chỉ vì game do AI tạo hay chơi được trên trình duyệt, vì nguồn mới quan sát màn hình đầu vào, chưa kiểm tra bảo mật. Hãy dùng trình duyệt đã cập nhật và không nhập thông tin cá nhân.
+
+#### AI tạo game thay lập trình viên được chưa?
+
+Không, bản trình diễn này chưa chứng minh điều đó. Người tạo nói đã phản hồi cụ thể, chơi thử nhiều lần và làm lại từ đầu hai lần, còn Digital Citizen nhận xét đây vẫn là bản trình diễn cơ bản; kiểm thử và bảo trì vẫn cần người chịu trách nhiệm.
+
+#### Game có thu thập dữ liệu người chơi không?
+
+Có thể, nhưng chỉ ở mức thống kê phiên chơi tùy chọn theo mô tả của kho mã. Nếu được cấu hình, game dùng mã nhận dạng trình duyệt ngẫu nhiên có hiệu lực 90 ngày, và bạn tắt được mục Stats trong menu tạm dừng; chưa có nguồn nào xác nhận bản đang chạy bật cấu hình nào.
+
+#### Khi nào không nên mở hoặc chia sẻ game này?
+
+Không nên mở khi đường dẫn khác địa chỉ công bố trong kho mã, khi trang đòi đăng nhập hoặc thanh toán, hoặc khi máy nóng và giật mạnh. Cũng không nên chia sẻ kèm lời giới thiệu rằng đây là game Người Nhện chính thức hay do AI tự làm xong toàn bộ.
+
+### Kết luận
+
+Game 2.5D cho thấy GPT-6.3 Astra có thể hỗ trợ dựng một nguyên mẫu chơi được, nhưng bản demo chưa đủ để kết luận đây là game hoàn chỉnh hay AI tự làm xong. Việc nên làm trong tuần này là kiểm tra đúng đường dẫn, yêu cầu đăng nhập và tùy chọn dữ liệu trước khi mở game.
+
+Khi một nguyên mẫu sắp thành sản phẩm gửi tới khách hàng, bài toán vượt khỏi chuyện thử nhanh và cần kế hoạch kiểm thử, bản quyền và đo lường đồng bộ. Bạn đang định dùng AI dựng nguyên mẫu cho việc gì, và ai sẽ duyệt trước khi phát hành? Các tin cùng chủ đề nằm trong chuyên mục Tin tức và Góc nhìn.
+
+### Câu hỏi thường gặp
+
+**Game 2.5D có phải game Người Nhện chính thức không?**
+Không, kho mã của dự án nói rõ game không liên kết với Sony Pictures hoặc Marvel, và kho mã đứng tên Jake Fitzgerald chứ không phải OpenAI. Vì vậy đừng giới thiệu game như sản phẩm do các bên đó phát hành, và hãy kiểm tra riêng việc dùng lại hình ảnh.
+
+**Chơi game AI có mất tiền không?**
+Không, theo quan sát của ANTI/HYPE ngày 13/12/2026, màn hình vào game không yêu cầu đăng nhập hay thanh toán. Đó chỉ là quan sát tại một thời điểm, chưa phải cam kết miễn phí lâu dài; hãy thoát nếu trang đòi thông tin thanh toán.
+
+**Game do AI tạo có an toàn không?**
+Không, chưa thể khẳng định như vậy chỉ vì game do AI tạo hay chơi được trên trình duyệt, vì nguồn mới quan sát màn hình đầu vào, chưa kiểm tra bảo mật. Hãy dùng trình duyệt đã cập nhật và không nhập thông tin cá nhân.
+
+**AI tạo game thay lập trình viên được chưa?**
+Không, bản trình diễn này chưa chứng minh điều đó. Người tạo nói đã phản hồi cụ thể, chơi thử nhiều lần và làm lại từ đầu hai lần, còn Digital Citizen nhận xét đây vẫn là bản trình diễn cơ bản; kiểm thử và bảo trì vẫn cần người chịu trách nhiệm.
+
+**Game có thu thập dữ liệu người chơi không?**
+Có thể, nhưng chỉ ở mức thống kê phiên chơi tùy chọn theo mô tả của kho mã. Nếu được cấu hình, game dùng mã nhận dạng trình duyệt ngẫu nhiên có hiệu lực 90 ngày, và bạn tắt được mục Stats trong menu tạm dừng; chưa có nguồn nào xác nhận bản đang chạy bật cấu hình nào.
+
+**Khi nào không nên mở hoặc chia sẻ game này?**
+Không nên mở khi đường dẫn khác địa chỉ công bố trong kho mã, khi trang đòi đăng nhập hoặc thanh toán, hoặc khi máy nóng và giật mạnh. Cũng không nên chia sẻ kèm lời giới thiệu rằng đây là game Người Nhện chính thức hay do AI tự làm xong toàn bộ.
+
+### Nguồn tham khảo
+
+- Jake Fitzgerald trên GitHub. 2.5D, mã nguồn game trên GitHub. Tuyên bố không liên kết với Sony Pictures hoặc Marvel, phiên bản Three.js, tính năng thống kê tùy chọn và giấy phép của từng thành phần. https://github.com/earthtojake/swing
+- Teapawt. Trang lưu bài đăng của Jake Fitzgerald. Lời kể ngày 12/12/2026 về việc yêu cầu Astra dựng game theo phong cách Spider-Verse. https://teapawt.net/earthtojake
+- Teapawt. Bài cập nhật quy trình tạo 2.5D. Lời kể của người tạo về số lượt yêu cầu, số giờ, phản hồi cụ thể và hai lần làm lại. https://teapawt.net/earthtojake/status/2132153521906852340
+- Digital Citizen. GPT-6.3 Astra helps developer create a playable Spider-Man inspired browser game. Mô tả cơ chế chơi, đánh giá bản trình diễn cơ bản, hiện tượng vỡ hạt và giảm khung hình. https://www.digitalcitizen.life/gpt-6-3-astra-helps-developer-create-a-playable-spider-man-inspired-browser-game-with-web-swinging-and-wall-climbing-mechanics/
+- ANTI/HYPE. Jogo do Homem-Aranha feito com o GPT-6.3 Astra abre no navegador. Ngày đăng video giới thiệu và quan sát màn hình vào game ngày 13/12/2026. https://antihype.com.br/c/ia/gpt-6-3-astra-jogo-homem-aranha-navegador/
+- OpenAI. Introducing GPT-6.3 Astra. Mô tả chế độ làm việc kéo dài (persistent mode) và khả năng làm việc độc lập nhiều giờ. https://openai.com/index/introducing-gpt-6-3-astra/
+- OpenAI Help Center. Model Release Notes. Ngày giới thiệu GPT-6.3 Astra và định vị mô hình cho công việc khó. https://help.openai.com/en/articles/9624314-model-release-notes
+- Three.js. Fundamentals. Chức năng của thư viện Three.js trong việc đưa nội dung 3D lên trang web. https://threejs.org/manual/pages/fundamentals.html
 
 ---
 
@@ -4913,7 +5151,7 @@ Có bốn thông tin quan trọng mà thông báo chưa nêu, và đây là ph�
 
 - Trường hợp điểm yếu bị khai thác thực tế, hoặc dữ liệu người dùng nào đã bị truy cập.
 
-Vì vậy, việc OpenAI và Anthropic tìm lỗ hổng mã hóa mới dừng ở mức phát hiện, và mọi khẳng định rằng một thuật toán cụ thể đã bị phá đều chưa được xác nhận.
+Vì vậy, việc OpenAI và Anthropic tìm lỗ hổng mã hóa mới dừng ở mức phát hiện, và mọi khẳng định rằng một thuật toán cụ thể đã bị phá đều chưa được xác nhận. Cùng cách tách này áp dụng khi đọc bản demo do AI dựng, như trường hợp GPT-6.3 Astra tạo game.
 
 ### Vì sao AI tìm lỗ hổng mã hóa đáng quan tâm?
 
@@ -7169,7 +7407,7 @@ Giới hạn khi đọc bảng: cột giữa theo thông báo ngày 04/12/2026 c
 
 ### Vì sao Copilot Code trên Windows 11 đáng quan tâm?
 
-Copilot Code đáng quan tâm vì nó chuyển một mô tả bằng lời thành phần mềm chạy được trên máy, ngay trong ứng dụng Copilot trên Windows. Người dùng vẫn phải chọn mức giám sát, duyệt quyền truy cập và kiểm tra kết quả, ba việc được trình bày ở các mục dưới đây.
+Copilot Code đáng quan tâm vì nó chuyển một mô tả bằng lời thành phần mềm chạy được trên máy, ngay trong ứng dụng Copilot trên Windows. Người dùng vẫn phải chọn mức giám sát, duyệt quyền truy cập và kiểm tra kết quả, ba việc được trình bày ở các mục dưới đây. Cách này gần với việc tạo game bằng GPT-6.3 Astra từ chuỗi yêu cầu, nơi ranh giới giữa bản thử và sản phẩm dùng được vẫn cần kiểm tra.
 
 #### Copilot Code tạo ứng dụng không cần lập trình
 
@@ -14421,7 +14659,7 @@ Ví dụ: một doanh nghiệp nhỏ dùng gói Business nên ghi lại hạn m�
 
 ### Góc nhìn của Việt về hạn mức chung
 
-Điểm cần quản lý khi ChatGPT gộp hạn mức là danh mục tác vụ cùng tiêu hao một nguồn lực hữu hạn, không phải số cuộc trò chuyện. Hai tác vụ cùng nằm trong ChatGPT, như một câu hỏi ngắn và một việc nhiều bước, có thể tiêu hao rất khác nhau, nên cần nhìn tác vụ nào chiếm phần còn lại nhiều nhất.
+Điểm cần quản lý khi ChatGPT gộp hạn mức là danh mục tác vụ cùng tiêu hao một nguồn lực hữu hạn, không phải số cuộc trò chuyện. Hai tác vụ cùng nằm trong ChatGPT, như một câu hỏi ngắn và một việc nhiều bước, có thể tiêu hao rất khác nhau, nên cần nhìn tác vụ nào chiếm phần còn lại nhiều nhất. Cách đếm này cũng cần thận trọng khi tạo game nhiều bước, như trong bài về số lượt yêu cầu khi dùng GPT-6.3 Astra.
 
 Dữ kiện: OpenAI nêu các gói Plus, Pro và Business sẽ dùng chung hạn mức ChatGPT và Codex từ tháng 12, đo bằng token, còn Instant không bị trừ. Hãng chưa công bố ngày áp dụng cụ thể, dung lượng từng gói hay phạm vi tại Việt Nam.
 
@@ -17416,7 +17654,7 @@ Install as app giúp đưa một công cụ Claude tạo ra màn hình máy tín
 
 Dữ kiện: Ngày 24/11/2026, Anthropic công bố bản beta cho Mac và Windows; ở mức toàn quyền máy tính, ứng dụng có thể đọc, sửa hoặc xóa tệp mà không hỏi lại từng lần; và Anthropic không kiểm duyệt ứng dụng trước khi bạn cài.
 
-Suy luận: Khi việc tạo công cụ không đòi hỏi tự viết mã, điểm kiểm soát quan trọng chuyển từ khâu viết mã sang quyết định cấp quyền, vì người nhận ứng dụng khó tự kiểm tra mã. Tôi ưu tiên bắt đầu bằng quyền mặc định và chỉ mở thêm khi một tác vụ cụ thể đòi hỏi, vì cấp thừa quyền khó sửa hơn cấp thiếu quyền.
+Suy luận: Khi việc tạo công cụ không đòi hỏi tự viết mã, điểm kiểm soát quan trọng chuyển từ khâu viết mã sang quyết định cấp quyền, vì người nhận ứng dụng khó tự kiểm tra mã. Tôi ưu tiên bắt đầu bằng quyền mặc định và chỉ mở thêm khi một tác vụ cụ thể đòi hỏi, vì cấp thừa quyền khó sửa hơn cấp thiếu quyền. Cùng logic này xuất hiện khi tạo game bằng lời, như trong bài về GPT-6.3 Astra, nơi người duyệt vẫn là lớp kiểm tra cuối.
 
 Dự đoán: Nếu Anthropic tiếp tục mở rộng beta, tôi cho rằng người dùng sẽ gặp nhiều ứng dụng cá nhân được chia sẻ hơn và áp lực chọn quyền sẽ tăng theo. Mốc để kiểm lại là thay đổi trong tài liệu hướng dẫn của Claude về quyền và cách rà soát ứng dụng.
 
@@ -18941,7 +19179,7 @@ Giới hạn khi đọc bảng: đây là cách phân nhóm theo điều kiện 
 
 Đội Marketing có nhiều việc lặp giữa tệp, bảng tính và website, như gom số liệu vào báo cáo hoặc chuẩn bị bản nháp nội dung theo mẫu bài viết blog đã chọn. Google mô tả Computer Use ở mức chung là tác vụ nhiều bước trên tệp, ứng dụng và website, và thông báo của Google không kèm số liệu về độ chính xác hay thời gian tiết kiệm.
 
-Vì vậy cần tách ba điều thường bị gộp làm một: Gemini làm được thao tác, thao tác đó đúng, và thao tác đúng tạo ra kết quả kinh doanh. Khả năng làm khác với làm đúng.
+Vì vậy cần tách ba điều thường bị gộp làm một: Gemini làm được thao tác, thao tác đó đúng, và thao tác đúng tạo ra kết quả kinh doanh. Khả năng làm khác với làm đúng. Cách tách này cũng áp dụng khi đọc một bản demo do người tạo tự công bố: làm được một lần chưa phải là đúng.
 
 ### Góc nhìn của Việt về Computer Use trên Mac
 
