@@ -30,7 +30,7 @@
   <!-- KB:SITEMAP (tạo bởi tools/kb/build-kb.cjs) -->
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -54,9 +54,42 @@
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/siri-ai-tieng-viet-ios-27-3/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/siri-ai-tieng-viet-ios-27-3/73c3bc0eeb/siri-ai-tieng-viet-ios-27-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/siri-ai-tieng-viet-ios-27-3/73c3bc0eeb/siri-ai-tieng-viet-ios-27-3/01-siri-ai-tieng-viet-ios-27-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/siri-ai-tieng-viet-ios-27-3/73c3bc0eeb/siri-ai-tieng-viet-ios-27-3/02-siri-ai-tieng-viet-ios-27-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/siri-ai-tieng-viet-ios-27-3/73c3bc0eeb/siri-ai-tieng-viet-ios-27-3/03-siri-ai-tieng-viet-ios-27-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/siri-ai-tieng-viet-ios-27-3/73c3bc0eeb/siri-ai-tieng-viet-ios-27-3/04-siri-ai-tieng-viet-ios-27-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/siri-ai-tieng-viet-ios-27-3/73c3bc0eeb/siri-ai-tieng-viet-ios-27-3/05-siri-ai-tieng-viet-ios-27-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/siri-ai-tieng-viet-ios-27-3/73c3bc0eeb/siri-ai-tieng-viet-ios-27-3/06-siri-ai-tieng-viet-ios-27-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/siri-ai-tieng-viet-ios-27-3/73c3bc0eeb/siri-ai-tieng-viet-ios-27-3/07-siri-ai-tieng-viet-ios-27-3.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/marketing/chien-luoc-kinh-doanh/</loc>
