@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/ai-marketing/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -57,6 +57,39 @@
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/ai-marketing/ghep-giong-noi-vao-video/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ghep-giong-noi-vao-video/cfb942e6d1/ghep-giong-noi-vao-video.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ghep-giong-noi-vao-video/cfb942e6d1/ghep-giong-noi-vao-video/01-ghep-giong-noi-vao-video.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ghep-giong-noi-vao-video/cfb942e6d1/ghep-giong-noi-vao-video/02-ghep-giong-noi-vao-video.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ghep-giong-noi-vao-video/cfb942e6d1/ghep-giong-noi-vao-video/03-ghep-giong-noi-vao-video.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ghep-giong-noi-vao-video/cfb942e6d1/ghep-giong-noi-vao-video/04-ghep-giong-noi-vao-video.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ghep-giong-noi-vao-video/cfb942e6d1/ghep-giong-noi-vao-video/05-ghep-giong-noi-vao-video.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ghep-giong-noi-vao-video/cfb942e6d1/ghep-giong-noi-vao-video/06-ghep-giong-noi-vao-video.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ghep-giong-noi-vao-video/cfb942e6d1/ghep-giong-noi-vao-video/07-ghep-giong-noi-vao-video.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/du-an-va-bai-hoc/ma-tran-swot-cua-vinfast/</loc>
