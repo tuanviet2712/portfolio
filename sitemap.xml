@@ -48,7 +48,7 @@
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/du-an-va-bai-hoc/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -57,6 +57,39 @@
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/du-an-va-bai-hoc/ma-tran-swot-cua-vinfast/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ma-tran-swot-cua-vinfast/767e533f11/ma-tran-swot-cua-vinfast.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ma-tran-swot-cua-vinfast/767e533f11/ma-tran-swot-cua-vinfast/01-ma-tran-swot-cua-vinfast.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ma-tran-swot-cua-vinfast/767e533f11/ma-tran-swot-cua-vinfast/02-ma-tran-swot-cua-vinfast.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ma-tran-swot-cua-vinfast/767e533f11/ma-tran-swot-cua-vinfast/03-ma-tran-swot-cua-vinfast.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ma-tran-swot-cua-vinfast/767e533f11/ma-tran-swot-cua-vinfast/04-ma-tran-swot-cua-vinfast.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ma-tran-swot-cua-vinfast/767e533f11/ma-tran-swot-cua-vinfast/05-ma-tran-swot-cua-vinfast.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ma-tran-swot-cua-vinfast/767e533f11/ma-tran-swot-cua-vinfast/06-ma-tran-swot-cua-vinfast.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ma-tran-swot-cua-vinfast/767e533f11/ma-tran-swot-cua-vinfast/07-ma-tran-swot-cua-vinfast.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/marketing/nghien-cuu-tu-khoa-cong-cu-cho-sme/</loc>
