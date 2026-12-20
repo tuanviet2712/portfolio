@@ -30,13 +30,13 @@
   <!-- KB:SITEMAP (tạo bởi tools/kb/build-kb.cjs) -->
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/marketing/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -57,6 +57,39 @@
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/marketing/nghien-cuu-tu-khoa-cong-cu-cho-sme/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/nghien-cuu-tu-khoa-cong-cu-cho-sme/54acb3e1d7/nghien-cuu-tu-khoa-cong-cu-cho-sme.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/nghien-cuu-tu-khoa-cong-cu-cho-sme/54acb3e1d7/nghien-cuu-tu-khoa-cong-cu-cho-sme/01-nghien-cuu-tu-khoa-cong-cu-cho-sme.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/nghien-cuu-tu-khoa-cong-cu-cho-sme/54acb3e1d7/nghien-cuu-tu-khoa-cong-cu-cho-sme/02-nghien-cuu-tu-khoa-cong-cu-cho-sme.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/nghien-cuu-tu-khoa-cong-cu-cho-sme/54acb3e1d7/nghien-cuu-tu-khoa-cong-cu-cho-sme/03-nghien-cuu-tu-khoa-cong-cu-cho-sme.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/nghien-cuu-tu-khoa-cong-cu-cho-sme/54acb3e1d7/nghien-cuu-tu-khoa-cong-cu-cho-sme/04-nghien-cuu-tu-khoa-cong-cu-cho-sme.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/nghien-cuu-tu-khoa-cong-cu-cho-sme/54acb3e1d7/nghien-cuu-tu-khoa-cong-cu-cho-sme/05-nghien-cuu-tu-khoa-cong-cu-cho-sme.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/nghien-cuu-tu-khoa-cong-cu-cho-sme/54acb3e1d7/nghien-cuu-tu-khoa-cong-cu-cho-sme/06-nghien-cuu-tu-khoa-cong-cu-cho-sme.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/nghien-cuu-tu-khoa-cong-cu-cho-sme/54acb3e1d7/nghien-cuu-tu-khoa-cong-cu-cho-sme/07-nghien-cuu-tu-khoa-cong-cu-cho-sme.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/amazon-microsoft-duoc-phep-ky-thoa-thuan-ai/</loc>
