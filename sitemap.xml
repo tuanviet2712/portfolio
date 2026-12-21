@@ -54,9 +54,42 @@
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/gpt-live-1-2-video-truc-tiep/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/gpt-live-1-2-video-truc-tiep/d063c77f65/gpt-live-1-2-video-truc-tiep.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/gpt-live-1-2-video-truc-tiep/d063c77f65/gpt-live-1-2-video-truc-tiep/01-gpt-live-1-2-video-truc-tiep.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/gpt-live-1-2-video-truc-tiep/d063c77f65/gpt-live-1-2-video-truc-tiep/02-gpt-live-1-2-video-truc-tiep.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/gpt-live-1-2-video-truc-tiep/d063c77f65/gpt-live-1-2-video-truc-tiep/03-gpt-live-1-2-video-truc-tiep.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/gpt-live-1-2-video-truc-tiep/d063c77f65/gpt-live-1-2-video-truc-tiep/04-gpt-live-1-2-video-truc-tiep.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/gpt-live-1-2-video-truc-tiep/d063c77f65/gpt-live-1-2-video-truc-tiep/05-gpt-live-1-2-video-truc-tiep.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/gpt-live-1-2-video-truc-tiep/d063c77f65/gpt-live-1-2-video-truc-tiep/06-gpt-live-1-2-video-truc-tiep.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/gpt-live-1-2-video-truc-tiep/d063c77f65/gpt-live-1-2-video-truc-tiep/07-gpt-live-1-2-video-truc-tiep.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/ai-marketing/agentic-enterprise-la-gi/</loc>
