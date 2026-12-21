@@ -30,13 +30,13 @@
   <!-- KB:SITEMAP (tạo bởi tools/kb/build-kb.cjs) -->
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/marketing/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -57,6 +57,39 @@
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/marketing/ma-tran-swot-cua-nha-thuoc/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ma-tran-swot-cua-nha-thuoc/1977566dcd/ma-tran-swot-cua-nha-thuoc.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ma-tran-swot-cua-nha-thuoc/1977566dcd/ma-tran-swot-cua-nha-thuoc/01-ma-tran-swot-cua-nha-thuoc.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ma-tran-swot-cua-nha-thuoc/1977566dcd/ma-tran-swot-cua-nha-thuoc/02-ma-tran-swot-cua-nha-thuoc.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ma-tran-swot-cua-nha-thuoc/1977566dcd/ma-tran-swot-cua-nha-thuoc/03-ma-tran-swot-cua-nha-thuoc.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ma-tran-swot-cua-nha-thuoc/1977566dcd/ma-tran-swot-cua-nha-thuoc/04-ma-tran-swot-cua-nha-thuoc.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ma-tran-swot-cua-nha-thuoc/1977566dcd/ma-tran-swot-cua-nha-thuoc/05-ma-tran-swot-cua-nha-thuoc.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ma-tran-swot-cua-nha-thuoc/1977566dcd/ma-tran-swot-cua-nha-thuoc/06-ma-tran-swot-cua-nha-thuoc.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/ma-tran-swot-cua-nha-thuoc/1977566dcd/ma-tran-swot-cua-nha-thuoc/07-ma-tran-swot-cua-nha-thuoc.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/tiktok-bi-eu-phat-191-ty-euro/</loc>
