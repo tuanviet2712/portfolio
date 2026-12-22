@@ -54,9 +54,42 @@
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/anthropic-43000-tac-nhan-ai/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/anthropic-43000-tac-nhan-ai/5e90c2151e/anthropic-43000-tac-nhan-ai.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/anthropic-43000-tac-nhan-ai/5e90c2151e/anthropic-43000-tac-nhan-ai/01-anthropic-43000-tac-nhan-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/anthropic-43000-tac-nhan-ai/5e90c2151e/anthropic-43000-tac-nhan-ai/02-anthropic-43000-tac-nhan-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/anthropic-43000-tac-nhan-ai/5e90c2151e/anthropic-43000-tac-nhan-ai/03-anthropic-43000-tac-nhan-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/anthropic-43000-tac-nhan-ai/5e90c2151e/anthropic-43000-tac-nhan-ai/04-anthropic-43000-tac-nhan-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/anthropic-43000-tac-nhan-ai/5e90c2151e/anthropic-43000-tac-nhan-ai/05-anthropic-43000-tac-nhan-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/anthropic-43000-tac-nhan-ai/5e90c2151e/anthropic-43000-tac-nhan-ai/06-anthropic-43000-tac-nhan-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/anthropic-43000-tac-nhan-ai/5e90c2151e/anthropic-43000-tac-nhan-ai/07-anthropic-43000-tac-nhan-ai.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/du-an-va-bai-hoc/chien-luoc-marketing-cua-red-bull/</loc>
