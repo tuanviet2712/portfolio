@@ -30,13 +30,13 @@
   <!-- KB:SITEMAP (tạo bởi tools/kb/build-kb.cjs) -->
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/marketing/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -57,6 +57,39 @@
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/marketing/chien-luoc-phan-phoi/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/chien-luoc-phan-phoi/66f539ac46/chien-luoc-phan-phoi.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/chien-luoc-phan-phoi/66f539ac46/chien-luoc-phan-phoi/01-chien-luoc-phan-phoi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/chien-luoc-phan-phoi/66f539ac46/chien-luoc-phan-phoi/02-chien-luoc-phan-phoi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/chien-luoc-phan-phoi/66f539ac46/chien-luoc-phan-phoi/03-chien-luoc-phan-phoi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/chien-luoc-phan-phoi/66f539ac46/chien-luoc-phan-phoi/04-chien-luoc-phan-phoi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/chien-luoc-phan-phoi/66f539ac46/chien-luoc-phan-phoi/05-chien-luoc-phan-phoi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/chien-luoc-phan-phoi/66f539ac46/chien-luoc-phan-phoi/06-chien-luoc-phan-phoi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/chien-luoc-phan-phoi/66f539ac46/chien-luoc-phan-phoi/07-chien-luoc-phan-phoi.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/gpt-live-1-2-video-truc-tiep/</loc>
