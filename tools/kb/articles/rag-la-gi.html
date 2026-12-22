@@ -1,0 +1,315 @@
+<!--
+  BÀI VIẾT: RAG là gì: AI tra FAQ sản phẩm và người duyệt ở bước nào?
+  Bài viết: RAG là gì: AI tra FAQ sản phẩm và người duyệt ở bước nào?
+  Pillar: AI Marketing (ai-marketing), Loop tầng 2 từ bài Prompt là gì và cách viết câu lệnh cho AI
+  Từ khóa chính: rag là gì
+  Ý định tìm kiếm: thông tin kèm hướng dẫn ứng dụng, giúp người phụ trách marketing quyết định có dùng RAG cho FAQ sản phẩm, ai duyệt và đo thế nào
+  Nguồn chính: arXiv (Lewis và cộng sự, 2020), NIST, Microsoft Learn, OpenAI, OWASP GenAI Security Project, AWS Prescriptive Guidance
+  Liên kết nội bộ: AI agent và chatbot, Prompt là gì, human-in-the-loop, AI workflow, ảo giác AI, viết content bằng AI, AI Marketing là gì, chuyên mục AI Marketing
+  Tạo bởi SEO-Agent · bài 01M9C68R2RHJGVNHZ7ZFRBGQSC · bản 1 · bộ não v7
+-->
+<script type="application/json" data-meta>
+{
+  "slug": "rag-la-gi",
+  "pillar": "ai-marketing",
+  "title": "RAG là gì: AI tra FAQ sản phẩm và người duyệt ở bước nào?",
+  "titleHtml": "RAG là gì: <span class=\"grad\">AI tra FAQ sản phẩm và người duyệt ở bước&nbsp;nào?</span>",
+  "seoTitle": "RAG là gì? Cách AI tra FAQ sản phẩm và điểm người duyệt",
+  "description": "Giải thích RAG là gì, cơ chế tra tài liệu riêng và khác prompt dài, fine-tuning ra sao, kèm quy trình bốn bước, điểm người duyệt và cách đo cho FAQ sản phẩm.",
+  "excerpt": "RAG là cách cho AI tra tài liệu riêng trước khi viết câu trả lời, nhưng tìm đúng đoạn chưa bằng trả lời đúng. Bài đưa bảng chọn prompt dài, RAG và fine-tuning, quy trình bốn bước cho FAQ sản phẩm cùng khung đo hai\u00a0tầng.",
+  "sapo": "RAG là gì? Nói gọn, đó là kỹ thuật tạo sinh tăng cường truy xuất (Retrieval-Augmented Generation): mô hình AI tra tài liệu riêng trước, rồi mới viết câu trả lời dựa trên các đoạn tìm được. Với đội marketing muốn AI trả lời câu hỏi về sản phẩm, chất lượng đáp án phụ thuộc vào hai việc tách biệt: hệ thống có tìm đúng đoạn tài liệu hay không, và mô hình có viết bám đoạn đó hay không. Vì vậy, một bản thử trả lời trôi chảy chưa chứng minh được điều gì nếu thiếu người duyệt và cách đo riêng cho từng tầng. Tôi là Lê Tuấn Việt, Marketing Leader tại TAKI Group. Trong bài viết này, tôi làm rõ ranh giới giữa RAG, prompt dài và fine-tuning, những gì cần chuẩn bị trước khi cho AI tra FAQ sản phẩm, và chỗ người duyệt cần đứng để câu trả lời sai không đến được tay\u00a0khách\u00a0hàng.",
+  "keyword": "rag là gì",
+  "keywords": [
+    "rag là gì",
+    "retrieval augmented generation là gì",
+    "rag ai là gì",
+    "kiến trúc rag",
+    "rag trong ai"
+  ],
+  "published": "2026-12-22T14:00:00+07:00",
+  "modified": "2026-12-22T14:00:00+07:00",
+  "cover": {
+    "base": "rag-la-gi",
+    "alt": "Sơ đồ RAG tra tài liệu sản phẩm đã duyệt trước khi AI trả lời, kèm điểm người duyệt",
+    "caption": "RAG tra nguồn đã duyệt trước khi mô hình viết câu trả lời",
+    "kicker": "RAG cho FAQ",
+    "line": "Tra nguồn trước, trả lời sau",
+    "src": "tools/kb/covers/rag-la-gi.png"
+  },
+  "takeaways": [
+    "RAG là cách cho AI tra tài liệu riêng trước khi viết câu trả lời, nhưng không tự bảo đảm câu trả lời đúng, nên phải kiểm cả nguồn lẫn\u00a0đáp\u00a0án.",
+    "Truy xuất đúng đoạn và câu trả lời bám nguồn là hai tầng khác nhau, vì vậy cần đo và duyệt từng tầng bằng chỉ số riêng thay cho một\u00a0điểm\u00a0chung.",
+    "Prompt dài hợp với ngữ cảnh nhỏ và ổn định, RAG hợp với kiến thức riêng hay đổi cần dẫn nguồn, fine-tuning hợp với việc đổi hành vi của\u00a0mô\u00a0hình.",
+    "Bản thử cho FAQ sản phẩm nên đi qua bốn bước, mỗi bước có đầu ra bàn giao, người duyệt và điều kiện chuyển câu hỏi\u00a0cho\u00a0người."
+  ],
+  "about": [
+    {
+      "name": "Retrieval-Augmented Generation",
+      "sameAs": "https://csrc.nist.gov/glossary/term/retrieval_augmented_generation"
+    },
+    {
+      "name": "Embedding",
+      "sameAs": "https://developers.openai.com/api/docs/guides/embeddings"
+    },
+    {
+      "name": "Vector database",
+      "sameAs": "https://en.wikipedia.org/wiki/Vector_database"
+    }
+  ],
+  "mentions": [
+    {
+      "type": "Thing",
+      "name": "Large language model",
+      "sameAs": "https://en.wikipedia.org/wiki/Large_language_model"
+    },
+    {
+      "type": "CreativeWork",
+      "name": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "url": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "type": "Organization",
+      "name": "National Institute of Standards and Technology",
+      "url": "https://www.nist.gov/"
+    },
+    {
+      "type": "Organization",
+      "name": "OpenAI",
+      "url": "https://openai.com/"
+    },
+    {
+      "type": "Organization",
+      "name": "Microsoft",
+      "url": "https://www.microsoft.com/"
+    },
+    {
+      "type": "Organization",
+      "name": "Amazon Web Services",
+      "url": "https://aws.amazon.com/"
+    },
+    {
+      "type": "Organization",
+      "name": "OWASP Foundation",
+      "url": "https://owasp.org/"
+    }
+  ],
+  "faq": [
+    {
+      "q": "RAG có bắt buộc dùng kho\u00a0vector\u00a0không?",
+      "a": "Không, hệ thống có thể truy xuất bằng từ khóa, theo ý nghĩa hoặc kết hợp cả hai, và kho vector chỉ cần khi bạn muốn tìm theo độ gần ý nghĩa qua embedding. Hãy chọn cách truy xuất bằng cách thử trên bộ câu hỏi chuẩn đại diện cho\u00a0khách\u00a0thật."
+    },
+    {
+      "q": "FAQ đổi thì có phải huấn luyện lại mô\u00a0hình\u00a0không?",
+      "a": "Không, thông thường không cần huấn luyện lại mô hình chỉ để cập nhật tài liệu trong RAG. Bạn cập nhật nguồn, tạo lại các đoạn bị ảnh hưởng và đồng bộ chỉ mục, rồi chạy lại các câu hỏi liên quan để phát hiện câu trả lời\u00a0bị\u00a0lệch."
+    },
+    {
+      "q": "Không tìm thấy nguồn thì RAG nên trả\u00a0lời\u00a0gì?",
+      "a": "Nên nói rằng chưa tìm thấy căn cứ đủ chắc và chuyển câu hỏi cho người phụ trách. Không để mô hình tự bổ sung từ trí nhớ khi tác vụ yêu cầu bám tài liệu riêng, và nhật ký cần lưu câu hỏi, đoạn đã truy xuất cùng lý do\u00a0chuyển\u00a0người."
+    },
+    {
+      "q": "Ai được phép thêm tài liệu vào\u00a0kho\u00a0RAG?",
+      "a": "Chỉ người có quyền xuất bản hoặc được chủ sở hữu nội dung ủy quyền. Chủ sản phẩm duyệt tính đúng và hiệu lực, người quản trị dữ liệu kiểm quyền cùng siêu dữ liệu, và mỗi tài liệu cần phiên bản, ngày hiệu lực và người chịu trách nhiệm\u00a0rõ\u00a0ràng."
+    },
+    {
+      "q": "Có nên dùng RAG để tóm tắt cả tài liệu\u00a0dài\u00a0không?",
+      "a": "Không nên mặc định dùng RAG cho việc đó, vì truy xuất chọn các đoạn khớp với câu hỏi nên có thể bỏ qua phần vẫn quan trọng với bản tóm tắt toàn tài liệu. Hãy thử đưa tài liệu theo từng phần hoặc dựng luồng tóm tắt riêng, rồi đánh giá độ đầy đủ trước khi\u00a0chọn\u00a0RAG."
+    },
+    {
+      "q": "RAG có thay thế nhân viên hỗ trợ khách\u00a0hàng\u00a0không?",
+      "a": "Không, RAG phù hợp với câu hỏi có nguồn rõ và phạm vi ổn định, còn ngoại lệ, khiếu nại và cam kết nhạy cảm cần chuyển cho người. Vai trò của nhân viên hỗ trợ dịch dần từ trả lời lặp lại sang duyệt ngoại lệ và cải thiện kho\u00a0tri\u00a0thức."
+    }
+  ],
+  "faqTitle": "Câu hỏi thường gặp về RAG",
+  "references": [
+    {
+      "text": "arXiv, Lewis và cộng sự. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (2020). Định nghĩa gốc về RAG và kết quả đánh giá xác thực trên tác vụ tạo câu hỏi Jeopardy.",
+      "url": "https://arxiv.org/abs/2005.11401",
+      "nofollow": false
+    },
+    {
+      "text": "National Institute of Standards and Technology. Retrieval-augmented generation (thuật ngữ trong NIST AI 100-2e2025). Định nghĩa RAG và việc cập nhật kiến thức mà không cần huấn luyện lại.",
+      "url": "https://csrc.nist.gov/glossary/term/retrieval_augmented_generation",
+      "nofollow": false
+    },
+    {
+      "text": "Microsoft Learn. Retrieval augmented generation and indexes. Luồng RAG, hướng dẫn chọn RAG hay fine-tuning, giới hạn bám nguồn và khuyến nghị coi nội dung truy xuất là đầu vào không tin cậy.",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation?view=foundry-classic",
+      "nofollow": false
+    },
+    {
+      "text": "OpenAI. Retrieval. Tìm kiếm ngữ nghĩa bằng embedding và quy trình tự chia đoạn, tạo embedding, lập chỉ mục khi thêm tệp vào kho vector.",
+      "url": "https://developers.openai.com/api/docs/guides/retrieval",
+      "nofollow": false
+    },
+    {
+      "text": "Microsoft Learn. Integrated Vectorization Overview. Chuỗi lập chỉ mục tự động và yêu cầu dùng cùng mô hình embedding khi truy vấn.",
+      "url": "https://learn.microsoft.com/en-ie/azure/search/vector-search-integrated-vectorization",
+      "nofollow": false
+    },
+    {
+      "text": "Microsoft Learn. Embedding model migration best practices guide. Tạo lại embedding khi đổi mô hình và đánh giá riêng từng thay đổi.",
+      "url": "https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-migrate-embedding-models",
+      "nofollow": false
+    },
+    {
+      "text": "Microsoft Learn. RAG Evaluators for Generative AI. Tách đánh giá truy xuất khỏi câu trả lời cuối, groundedness và độ đầy đủ.",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/rag-evaluators?view=foundry",
+      "nofollow": false
+    },
+    {
+      "text": "Microsoft Learn. Document-Level Access Control. Giữ quyền truy cập tài liệu từ lúc nạp dữ liệu đến lúc truy vấn.",
+      "url": "https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview",
+      "nofollow": false
+    },
+    {
+      "text": "OWASP GenAI Security Project. LLM01:2026 Prompt Injection. Cơ chế prompt injection gián tiếp qua nội dung được truy xuất.",
+      "url": "https://genai.owasp.org/llm2026/llm012026-prompt-injection/",
+      "nofollow": false
+    },
+    {
+      "text": "AWS Prescriptive Guidance. Comparing Retrieval Augmented Generation and fine-tuning. So sánh RAG với fine-tuning và giới hạn khi tóm tắt cả tài liệu.",
+      "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/retrieval-augmented-generation-options/rag-vs-fine-tuning.html",
+      "nofollow": false
+    }
+  ],
+  "ctaButtons": [
+    {
+      "text": "Tài liệu FAQ của bạn đã đủ sạch để thử RAG chưa?",
+      "label": "Nhắn Zalo cho tôi",
+      "href": "zalo"
+    },
+    {
+      "text": "Muốn xem quy trình có AI chạy trong dự án thật?",
+      "label": "Xem dự án",
+      "href": "/#du-an",
+      "style": "ghost"
+    }
+  ],
+  "ctaMid": {
+    "title": "Chưa rõ ai nên duyệt câu trả lời của AI?",
+    "text": "Nhắn tôi để rà điểm duyệt cho bản thử RAG"
+  },
+  "ctaLate": {
+    "title": "Xem dự án ứng dụng AI vào vận hành",
+    "text": "5 website và hệ thống quản trị vận hành"
+  },
+  "en": {
+    "title": "What is RAG: how AI looks up a product FAQ and where a human must review",
+    "excerpt": "RAG lets an AI model look up your own documents before it answers, but finding the right passage is not the same as answering correctly. This article compares long prompts, RAG and fine-tuning, and gives a four-step FAQ process with review points and a two-tier measurement frame."
+  },
+  "howto": {
+    "name": "Quy trình RAG cho FAQ sản phẩm trong 4 bước",
+    "description": "Bốn bước dựng bản thử RAG cho FAQ sản phẩm: chọn nguồn và câu hỏi chuẩn, làm sạch rồi lập chỉ mục, trả lời kèm nguồn trích, đo hai tầng và đặt điều kiện chuyển câu hỏi cho người."
+  },
+  "img_base": "kb/rag-la-gi/e8ecb8288e/"
+}
+</script>
+<h2>RAG là gì và dùng khi nào</h2>
+<p class="kb-def"><strong>RAG (Retrieval-Augmented Generation, tạo sinh tăng cường truy xuất)</strong> là cách ghép mô hình AI (trí tuệ nhân tạo) với một nguồn tài liệu riêng: hệ thống tìm các đoạn liên quan đến câu hỏi trước, rồi mô hình mới viết đáp án dựa trên chúng. RAG giúp câu trả lời bám nguồn hơn nhưng không tự bảo&nbsp;đảm&nbsp;đúng.</p>
+<p><a href="https://csrc.nist.gov/glossary/term/retrieval_augmented_generation">NIST</a> (Viện Tiêu chuẩn và Công nghệ Hoa Kỳ) mô tả RAG là hệ thống AI tạo sinh ghép mô hình với một hệ thống truy xuất thông tin riêng, nên không cần huấn luyện lại chỉ để cập nhật kiến thức bên ngoài. <a href="https://arxiv.org/abs/2005.11401">Nghiên cứu gốc của Lewis và cộng sự năm 2020</a> gọi đó là sự kết hợp giữa bộ nhớ tham số (kiến thức nằm trong mô hình) và bộ nhớ ngoài dựa trên&nbsp;truy&nbsp;xuất.</p>
+<h3>Retrieval augmented generation là gì</h3>
+<p>Ba động tác tạo nên tên gọi này gồm: truy xuất (retrieval) là tìm đoạn tài liệu liên quan đến câu hỏi, tăng cường (augmented) là đặt các đoạn đó vào ngữ cảnh của mô hình, và tạo sinh (generation) là viết câu trả lời từ câu hỏi cùng ngữ cảnh. Khác biệt với một trợ lý AI thông thường nằm ở chỗ đáp án được dựng từ nguồn vừa tìm, không chỉ từ trí nhớ của&nbsp;mô&nbsp;hình.</p>
+<figure class="kb-fig"><img src="/assets/kb/rag-la-gi/01-rag-la-gi.webp" srcset="/assets/kb/rag-la-gi/01-rag-la-gi-800.webp 800w, /assets/kb/rag-la-gi/01-rag-la-gi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Ba động tác của RAG gồm truy xuất đoạn tài liệu, đặt vào ngữ cảnh và tạo câu trả lời có nguồn" width="1600" height="900"><figcaption>RAG tra nguồn trước, rồi mới viết câu trả lời</figcaption></figure>
+<h3>RAG AI là gì theo cách gọi phổ biến</h3>
+<p>Cụm “RAG AI” thường được dùng để chỉ một ứng dụng AI có tra tài liệu, chẳng hạn chatbot hỏi đáp trên kho FAQ (câu hỏi thường gặp); ranh giới giữa <a href="/goc-kien-thuc/ai-marketing/ai-agent-va-chatbot-khac-nhau/">AI agent và chatbot</a> được bàn ở bài riêng. Cách gọi này dễ khiến người đọc nghĩ RAG là một mô hình riêng, trong khi đó là kiến trúc đặt quanh LLM (large language model, mô hình ngôn&nbsp;ngữ&nbsp;lớn).</p>
+<h3>Phạm vi phù hợp của RAG</h3>
+<p>Bài này dùng một tình huống xuyên suốt: đội marketing muốn AI trả lời câu hỏi của khách từ tài liệu sản phẩm và FAQ đã duyệt. Tài liệu của <a href="https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation?view=foundry-classic">Microsoft Foundry</a>, tính đến tháng 11/2026, xếp kiến thức riêng hoặc thay đổi thường xuyên vào nhóm bài toán hợp với RAG, nhưng việc có đáng dùng hay không còn phụ thuộc vào chất lượng tài liệu, quyền truy cập và&nbsp;người&nbsp;duyệt.</p>
+<p>Bằng chứng gốc cũng có phạm vi hẹp. Trong <a href="https://arxiv.org/abs/2005.11401">nghiên cứu năm 2020 của Lewis và cộng sự</a>, người đánh giá cho rằng đầu ra RAG xác thực hơn BART (mô hình đối chứng) ở 42,7% trong 452 cặp thử với tác vụ tạo câu hỏi Jeopardy; con số này không đại diện cho FAQ sản phẩm hay mọi cấu&nbsp;hình&nbsp;RAG.</p>
+<h2>Dữ liệu riêng đi qua RAG thế nào</h2>
+<p>Dữ liệu riêng đi qua RAG theo hai luồng tách biệt: luồng nạp biến tài liệu thành các đoạn có thể tìm kiếm, còn luồng hỏi tìm đoạn liên quan, ghép với câu hỏi rồi mới tạo đáp án. Vì vậy, tìm đúng đoạn và viết đúng theo đoạn là hai bài&nbsp;toán&nbsp;khác&nbsp;nhau.</p>
+<h3>Luồng nạp: chunking, embedding và chỉ mục</h3>
+<p>Luồng nạp gồm bốn việc: làm sạch tài liệu, chunking (chia tài liệu thành các đoạn có ý nghĩa), embedding (biểu diễn mỗi đoạn bằng một dãy số gọi là vector để so độ gần về ý nghĩa) và lập chỉ mục vào kho vector, tức nơi lưu các vector cùng thông tin đi kèm như phiên bản và&nbsp;quyền&nbsp;xem.</p>
+<p>Nhiều nền tảng đã tự động hóa chuỗi này. <a href="https://developers.openai.com/api/docs/guides/retrieval">OpenAI</a>, tính đến tháng 12/2026, tự chia đoạn, tạo embedding và lập chỉ mục cho tệp thêm vào kho vector, còn <a href="https://learn.microsoft.com/en-ie/azure/search/vector-search-integrated-vectorization">Azure AI Search</a> có thể nối cả khâu lấy tài liệu đến lập chỉ mục khi nguồn thay đổi, tính đến tháng 11/2026. Tự động hóa không thay được quyết định tài liệu nào được phép&nbsp;vào&nbsp;kho.</p>
+<h3>Luồng hỏi: truy xuất, ghép prompt và sinh đáp án</h3>
+<p>Khi có câu hỏi, hệ thống truy xuất các đoạn gần nghĩa nhất, có thể dùng thêm rerank (xếp hạng lại các đoạn ứng viên để ưu tiên đoạn liên quan hơn), rồi ghép câu hỏi và nội dung đã chọn thành prompt, tức chỉ dẫn gửi cho mô hình, đúng như <a href="https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation?view=foundry-classic">Microsoft Foundry</a> mô tả&nbsp;luồng&nbsp;RAG.</p>
+<p>Prompt ghép xong bị giới hạn bởi cửa sổ ngữ cảnh, là lượng token (đơn vị văn bản mô hình xử lý, có thể là một từ hoặc một phần của từ) mà mô hình nhận được trong một lượt. Vì vậy, hệ thống chỉ đưa vào vài đoạn liên quan nhất thay vì cả kho tài liệu, và câu trả lời tốt hay không còn tùy vào việc chọn đúng những&nbsp;đoạn&nbsp;đó.</p>
+<figure class="kb-fig"><img src="/assets/kb/rag-la-gi/02-rag-la-gi.webp" srcset="/assets/kb/rag-la-gi/02-rag-la-gi-800.webp 800w, /assets/kb/rag-la-gi/02-rag-la-gi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Hai luồng nạp dữ liệu và hỏi đáp của RAG kèm hai điểm lỗi ở tầng truy xuất và tầng tạo đáp án" width="1600" height="900"><figcaption>Hai điểm lỗi nằm ở hai tầng khác nhau nên phải kiểm riêng</figcaption></figure>
+<p>Hai tầng lỗi nằm ở hai chỗ khác nhau: tầng truy xuất có thể không lấy được đoạn đúng, còn tầng tạo đáp án có thể viết khác với đoạn đã lấy. <a href="https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation?view=foundry-classic">Microsoft Foundry</a> lưu ý ngay cả khi có nội dung truy xuất, mô hình vẫn có thể tạo câu trả lời không chính xác. Tìm đúng đoạn chưa bằng trả&nbsp;lời&nbsp;đúng.</p>
+<!-- cta:nut -->
+<h2>Kiến trúc RAG và vai trò từng lớp</h2>
+<p>Kiến trúc RAG cho FAQ sản phẩm gồm bốn lớp: kho tài liệu được quản trị, lớp truy xuất, lớp tạo câu trả lời và lớp kiểm duyệt. Mỗi lớp cần một đầu vào, một đầu ra và một người chịu trách nhiệm, vì lỗi ở lớp nào cũng đi xuống câu trả lời&nbsp;cuối&nbsp;cùng.</p>
+<ul class="kb-list-cards">
+<li><strong>Kho tài liệu:</strong> mỗi tài liệu có chủ sở hữu, trạng thái duyệt, phiên bản, ngày hiệu lực và quyền&nbsp;truy&nbsp;cập.</li>
+<li><strong>Lớp truy xuất:</strong> tìm theo từ khóa, theo ý nghĩa hoặc kết hợp rồi rerank; kho vector chỉ là một phần của&nbsp;lớp&nbsp;này.</li>
+<li><strong>Lớp tạo đáp án:</strong> LLM nhận câu hỏi cùng đoạn truy xuất, trả lời theo chỉ dẫn và kèm nguồn trích để&nbsp;đối&nbsp;chiếu.</li>
+<li><strong>Lớp kiểm duyệt:</strong> kiểm mức bám nguồn, phạm vi trả lời, dữ liệu nhạy cảm và điều kiện chuyển&nbsp;cho&nbsp;người.</li>
+</ul>
+<p>Quyền truy cập phải đi theo từng đoạn chứ không chỉ theo tệp gốc. Trong <a href="https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview">tài liệu kiểm soát quyền cấp tài liệu của Microsoft</a> năm 2026, quyền được giữ từ lúc nạp dữ liệu đến lúc truy vấn, và mỗi đoạn sinh ra phải mang theo siêu dữ liệu quyền phù hợp; tính năng cụ thể còn tùy nguồn dữ liệu và trạng thái&nbsp;phát&nbsp;hành.</p>
+<figure class="kb-fig"><img src="/assets/kb/rag-la-gi/03-rag-la-gi.webp" srcset="/assets/kb/rag-la-gi/03-rag-la-gi-800.webp 800w, /assets/kb/rag-la-gi/03-rag-la-gi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Bốn lớp kiến trúc RAG gồm kho tài liệu, truy xuất, tạo đáp án và kiểm duyệt, mỗi lớp có người phụ trách" width="1600" height="900"><figcaption>Mỗi lớp cần đầu vào, đầu ra và người chịu trách nhiệm</figcaption></figure>
+<h3>Đổi mô hình embedding thì phải làm gì</h3>
+<p>Đổi mô hình embedding nghĩa là tạo lại embedding từ dữ liệu nguồn. <a href="https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-migrate-embedding-models">Hướng dẫn di chuyển mô hình của Azure AI Search</a> năm 2026 nêu rằng đổi tên cấu hình tạo vector hay bản triển khai mô hình không làm cập nhật vector đã lập chỉ mục, và vector có cùng độ dài chưa chứng minh hai mô hình&nbsp;tương&nbsp;thích.</p>
+<p>Mô hình dùng lúc truy vấn cũng phải là mô hình đã tạo vector trong chỉ mục, theo <a href="https://learn.microsoft.com/en-ie/azure/search/vector-search-integrated-vectorization">tài liệu vectorization tích hợp</a> của Azure AI Search. Nếu đổi cả cách chunking, hãy đánh giá riêng từng thay đổi để biết nguyên nhân làm chất lượng đổi, rồi chạy lại cùng bộ câu hỏi chuẩn trước khi dùng chỉ&nbsp;mục&nbsp;mới.</p>
+<!-- cta:mid -->
+<h2>RAG là gì khi đặt cạnh prompt dài và fine-tuning?</h2>
+<p>RAG phù hợp khi phải chọn thông tin từ một kho riêng có thể thay đổi, prompt dài phù hợp khi lượng ngữ cảnh nhỏ và ổn định, còn fine-tuning (tinh chỉnh mô hình) phù hợp hơn khi cần đổi hành vi, phong cách hoặc năng lực tác vụ. Không phương án nào tốt hơn trong mọi&nbsp;tình&nbsp;huống.</p>
+<p>Bảng dưới đối chiếu ba phương án theo điều kiện dùng. Phần nền lấy từ <a href="https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation?view=foundry-classic">hướng dẫn của Microsoft Foundry</a> tính đến tháng 11/2026 và <a href="https://docs.aws.amazon.com/prescriptive-guidance/latest/retrieval-augmented-generation-options/rag-vs-fine-tuning.html">so sánh RAG với fine-tuning của AWS</a> tính đến tháng 12/2026; AWS khuyến nghị bắt đầu bằng RAG khi cần hệ thống hỏi đáp có tham chiếu tài liệu riêng, còn cột “Không nên chọn khi” là suy luận của bài từ các điều&nbsp;kiện&nbsp;đó.</p>
+<table><caption>Bảng chọn giữa prompt dài, RAG và fine-tuning theo điều kiện dùng</caption><colgroup><col style="width:24%"><col style="width:38%"><col style="width:38%"></colgroup>
+<thead><tr><th>Phương án</th><th>Phù hợp khi</th><th>Không nên chọn khi</th></tr></thead>
+<tbody>
+<tr><td>Prompt dài</td><td>Tài liệu ít, ổn định, đủ đưa vào một lượt hỏi và cần&nbsp;thử&nbsp;nhanh</td><td>Tài liệu lớn, hay đổi hoặc người xem có quyền&nbsp;khác&nbsp;nhau</td></tr>
+<tr><td>RAG</td><td>Hỏi đáp trên kiến thức riêng cần cập nhật và dẫn nguồn, có người giữ&nbsp;tài&nbsp;liệu</td><td>Chưa có kho tài liệu sạch hoặc không duy trì được chỉ mục và&nbsp;việc&nbsp;duyệt</td></tr>
+<tr><td>Fine-tuning</td><td>Cần đổi hành vi, văn phong, định dạng hoặc tác vụ lặp lại&nbsp;ổn&nbsp;định</td><td>Mục tiêu chính là cập nhật FAQ thường xuyên hoặc dẫn nguồn&nbsp;từng&nbsp;câu</td></tr>
+</tbody></table>
+<p>Bảng chỉ là hướng chọn ban đầu, không phải kết quả thử nghiệm đồng cấu hình, vì hai nguồn trên là tài liệu kiến trúc. <a href="https://docs.aws.amazon.com/prescriptive-guidance/latest/retrieval-augmented-generation-options/rag-vs-fine-tuning.html">AWS</a> cũng lưu ý RAG làm việc kém khi phải tóm tắt thông tin từ cả một tài liệu, và theo bảng so sánh của họ, mô hình đã fine-tuning không mặc định kèm tham chiếu nguồn trong câu&nbsp;trả&nbsp;lời.</p>
+<figure class="kb-fig"><img src="/assets/kb/rag-la-gi/04-rag-la-gi.webp" srcset="/assets/kb/rag-la-gi/04-rag-la-gi-800.webp 800w, /assets/kb/rag-la-gi/04-rag-la-gi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="So sánh prompt dài, RAG và fine-tuning theo bài toán kiến thức riêng hay hành vi của mô hình" width="1600" height="900"><figcaption>RAG thiên về kiến thức riêng, fine-tuning thiên về hành vi của mô hình</figcaption></figure>
+<h3>RAG khác embedding ở vai trò nào</h3>
+<p>RAG là cả luồng từ truy xuất đến tạo đáp án, còn embedding chỉ là một kỹ thuật bên trong lớp truy xuất: nó biến văn bản thành vector để tìm đoạn gần nghĩa với câu hỏi. Theo <a href="https://developers.openai.com/api/docs/guides/retrieval">tài liệu Retrieval của OpenAI</a>, tìm kiếm ngữ nghĩa dùng embedding để đưa ra kết quả liên quan về ý nghĩa, kể cả khi câu hỏi và tài liệu ít trùng từ. Có embedding chưa&nbsp;có&nbsp;RAG.</p>
+<h3>Vai trò của RAG trong AI tạo sinh</h3>
+<p>RAG trong AI tạo sinh đóng vai trò nối mô hình với nguồn tri thức mà mô hình chưa học hoặc không nên tự nhớ, như tài liệu nội bộ và dữ liệu hay đổi. Phần chỉ dẫn đầu vào vẫn quan trọng, vì <a href="/goc-kien-thuc/ai-marketing/prompt-la-gi/">cách viết câu lệnh cho AI</a> quyết định mô hình phải bám đoạn nào, từ chối khi thiếu nguồn và trình bày đáp án&nbsp;ra&nbsp;sao.</p>
+<h2>Quy trình RAG cho FAQ sản phẩm</h2>
+<p>Quy trình RAG cho FAQ sản phẩm gồm bốn bước: chọn nguồn và câu hỏi chuẩn, làm sạch rồi lập chỉ mục, truy xuất và trả lời kèm nguồn, cuối cùng đo, duyệt và đặt điều kiện chuyển người. Mỗi bước phải có đầu ra bàn giao và một người chịu trách nhiệm duyệt trước khi sang bước&nbsp;tiếp&nbsp;theo.</p>
+<figure class="kb-fig"><img src="/assets/kb/rag-la-gi/05-rag-la-gi.webp" srcset="/assets/kb/rag-la-gi/05-rag-la-gi-800.webp 800w, /assets/kb/rag-la-gi/05-rag-la-gi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Bốn bước quy trình RAG cho FAQ sản phẩm kèm đầu ra bàn giao và điểm người duyệt ở từng bước" width="1600" height="900"><figcaption>Mỗi bước có đầu ra bàn giao trước khi sang bước tiếp theo</figcaption></figure>
+<div class="kb-case"><p class="kb-case__t">Nạp mọi tài liệu hay chỉ nạp bản&nbsp;đã&nbsp;duyệt</p><p>Ví dụ: đội marketing của một doanh nghiệp bán thiết bị gia dụng đưa tài liệu sản phẩm và FAQ vào bản thử RAG. Trong ví dụ này, hai cách chuẩn bị dữ liệu dẫn đến hai kiểu rủi ro&nbsp;khác&nbsp;nhau.</p><dl class="kb-case__m"><div><dt>Cách làm sai</dt><dd>Nạp toàn bộ tài liệu, gồm bản nháp và bản cũ,&nbsp;không phân quyền và không có quy tắc khi&nbsp;thiếu&nbsp;nguồn</dd></div><div><dt>Cách làm đúng</dt><dd>Làm sạch tài liệu, gắn phiên bản, kiểm quyền truy cập từng đoạn và đặt điều kiện chuyển câu hỏi&nbsp;cho&nbsp;người</dd></div></dl></div>
+<p>Trong ví dụ này, cách đầu có thể cho câu trả lời trôi chảy nhưng dựa trên bản nháp hoặc lộ nội dung ngoài quyền xem. Cách sau tốn thêm công lúc chuẩn bị, bù lại mỗi câu trả lời đều lần ngược được tới một đoạn có chủ sở hữu và phiên bản&nbsp;rõ&nbsp;ràng.</p>
+<!-- cta:nut -->
+<h3>Bước 1: Chọn nguồn và câu hỏi chuẩn</h3>
+<p>Đầu vào là tài liệu sản phẩm, FAQ đã duyệt và các câu khách hay hỏi; việc cần làm là lập danh mục nguồn và chọn bộ câu hỏi chuẩn kèm đoạn đúng cho từng câu. Điểm hay kẹt là tài liệu không có chủ sở hữu hoặc chưa rõ bản nào còn&nbsp;hiệu&nbsp;lực.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> danh mục nguồn có chủ sở hữu, phiên bản và quyền, cùng bộ câu hỏi chuẩn. Người duyệt: chủ sản phẩm và người phụ&nbsp;trách&nbsp;marketing.</p>
+<h3>Bước 2: Làm sạch và lập chỉ mục</h3>
+<p>Đầu vào là danh mục đã duyệt; bước này loại bản trùng và bản cũ, chia đoạn sao cho mỗi đoạn giữ đủ ngữ cảnh, gắn phiên bản cùng quyền xem rồi lập chỉ mục. Điểm hay kẹt là đoạn bị cắt mất tiêu đề hoặc điều kiện áp dụng nên khi đứng riêng thì&nbsp;sai&nbsp;nghĩa.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> các đoạn sạch có siêu dữ liệu và chỉ mục chạy được. Người duyệt: quản trị dữ liệu và chủ&nbsp;nội&nbsp;dung.</p>
+<h3>Bước 3: Trả lời kèm nguồn trích</h3>
+<p>Đầu vào là câu hỏi và chỉ mục; hệ thống truy xuất, ghép đoạn vào prompt rồi tạo đáp án có nguồn trích. Điểm hay kẹt là truy xuất đoạn gần nghĩa nhưng thuộc chính sách khác, như bảo hành của dòng sản phẩm cũ, khiến câu trả lời trôi chảy&nbsp;mà&nbsp;sai.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> đoạn truy xuất, đáp án và nguồn trích cho từng câu. Người duyệt: chủ nội dung FAQ, với câu về giá, bảo hành hoặc&nbsp;cam&nbsp;kết.</p>
+<h3>Bước 4: Đo, duyệt và chuyển người</h3>
+<p>Đầu vào là nhật ký truy xuất cùng câu trả lời; bước này đo hai tầng theo khung ở mục sau rồi đặt quy tắc chuyển cho người khi thiếu nguồn hoặc nguồn mâu thuẫn. Điểm hay kẹt là xem vài câu mẫu đẹp rồi kết luận hệ thống&nbsp;đã&nbsp;ổn.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> kết quả đo hai tầng, danh sách lỗi và quyết định sửa, mở rộng hoặc dừng. Người duyệt: chủ&nbsp;quy&nbsp;trình.</p>
+<!-- cta:late -->
+<h2>Rủi ro và điểm người phải duyệt</h2>
+<p>Người duyệt cần xuất hiện trước khi tài liệu vào chỉ mục, trước khi gửi câu trả lời nhạy cảm và khi hệ thống thiếu nguồn đủ chắc, để chặn bốn rủi ro: tài liệu cũ, truy xuất sai, sai quyền truy cập và prompt injection gián tiếp (chỉ dẫn độc hại nằm trong tài liệu được&nbsp;truy&nbsp;xuất).</p>
+<h3>Checklist duyệt trước khi nạp và trước khi trả lời</h3>
+<p>Năm câu hỏi giúp người duyệt kiểm nhanh một lượt nạp hoặc một câu trả&nbsp;lời&nbsp;gồm:</p>
+<ul>
+<li>Tài liệu có chủ sở hữu, phiên bản và ngày hiệu&nbsp;lực&nbsp;không?</li>
+<li>Nguồn đã được phép dùng và đã bỏ dữ liệu nhận diện không cần&nbsp;thiết&nbsp;chưa?</li>
+<li>Người hỏi có quyền xem đoạn được truy&nbsp;xuất&nbsp;không?</li>
+<li>Câu trả lời có nguồn trích còn hiệu lực và nằm trong phạm vi tài&nbsp;liệu&nbsp;không?</li>
+<li>Có chỉ dẫn lạ trong đoạn truy xuất hoặc yêu cầu vượt&nbsp;quyền&nbsp;không?</li>
+</ul>
+<figure class="kb-fig"><img src="/assets/kb/rag-la-gi/06-rag-la-gi.webp" srcset="/assets/kb/rag-la-gi/06-rag-la-gi-800.webp 800w, /assets/kb/rag-la-gi/06-rag-la-gi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Ba điểm người duyệt chặn lỗi trên đường đi của một câu trả lời RAG" width="1600" height="900"><figcaption>Người duyệt đứng ở ba điểm thay vì chỉ đọc đáp án cuối</figcaption></figure>
+<h3>Prompt injection gián tiếp trong tài liệu</h3>
+<p>Chỉ dẫn độc hại có thể nằm trong tài liệu, trang web hoặc email được truy xuất rồi đi vào ngữ cảnh của mô hình, theo <a href="https://genai.owasp.org/llm2026/llm012026-prompt-injection/">phân loại LLM01:2026 của OWASP GenAI Security Project</a>. Cũng theo OWASP, mô hình không phân biệt về kiến trúc giữa chỉ dẫn và dữ liệu, nên <a href="https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation?view=foundry-classic">Microsoft Foundry</a> khuyến nghị coi nội dung truy xuất là đầu vào không tin cậy. Tài liệu nội bộ không mặc nhiên&nbsp;an&nbsp;toàn.</p>
+<h3>Điều kiện dừng hoặc chuyển cho người</h3>
+<p>Câu hỏi nên chuyển cho người khi không tìm thấy nguồn, nguồn mâu thuẫn, nội dung liên quan giá, pháp lý hay cam kết, yêu cầu vượt quyền hoặc có dấu hiệu injection. Điều kiện dừng cả hệ thống gồm mất kiểm soát quyền truy cập, tài liệu không có chủ sở hữu, lỗi bám nguồn lặp lại hoặc không lưu được bằng chứng&nbsp;truy&nbsp;xuất.</p>
+<p>Quy tắc duyệt chi tiết nằm ở bài về <a href="/goc-kien-thuc/ai-marketing/human-in-the-loop-la-gi/">human-in-the-loop</a> và <a href="/goc-kien-thuc/ai-marketing/ai-workflow-la-gi/">luồng công việc có AI</a>, còn nguy cơ mô hình bịa chi tiết được phân tích ở bài về <a href="/goc-kien-thuc/ai-marketing/ao-giac-ai-la-gi/">ảo giác AI</a>. Bài này chỉ chốt điểm đặt người duyệt trong&nbsp;luồng&nbsp;RAG.</p>
+<h2>Cách đo RAG và quyết định có nên dùng</h2>
+<p>RAG nên được đo theo hai tầng: tầng truy xuất đo khả năng lấy đúng đoạn, tầng câu trả lời đo mức bám nguồn và độ đầy đủ. Không dùng một điểm chung để kết luận, vì <a href="https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/rag-evaluators?view=foundry">tài liệu RAG Evaluators của Microsoft Foundry</a>, tính đến tháng 12/2026, cũng tách đánh giá truy xuất khỏi đánh giá đáp án&nbsp;cuối.</p>
+<p>Bảng dưới đặt cách tính, nguồn dữ liệu và giới hạn cạnh nhau cho từng chỉ số. <a href="https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/rag-evaluators?view=foundry">Microsoft Foundry</a> cũng phân biệt groundedness (mức câu trả lời bám ngữ cảnh nguồn) với độ đầy đủ (phần thông tin cần thiết bị bỏ sót), và cho biết đánh giá truy xuất theo nhãn chuẩn cần cả danh sách tài liệu kỳ vọng lẫn tài liệu hệ thống thực sự&nbsp;lấy&nbsp;về.</p>
+<table><caption>Khung đo hai tầng cho RAG: chỉ số, cách tính và giới hạn khi đọc</caption><colgroup><col style="width:24%"><col style="width:38%"><col style="width:38%"></colgroup>
+<thead><tr><th>Chỉ số</th><th>Cách tính và nguồn dữ liệu</th><th>Giới hạn khi đọc</th></tr></thead>
+<tbody>
+<tr><td>Tầng 1: Tìm&nbsp;đúng&nbsp;đoạn</td><td>Số câu hỏi có đoạn chuẩn trong tập lấy về chia cho tổng câu hỏi thử; nguồn: bộ câu hỏi chuẩn và&nbsp;nhật&nbsp;ký</td><td>Chưa chứng minh đáp án cuối đầy đủ, đúng ý hoặc không thêm nội dung&nbsp;ngoài&nbsp;nguồn</td></tr>
+<tr><td>Tầng 2:&nbsp;Bám&nbsp;nguồn</td><td>Số câu có mọi ý kiểm được từ đoạn lấy về, chia tổng câu được chấm; nguồn: đáp án, đoạn trích,&nbsp;phiếu&nbsp;duyệt</td><td>Câu bám nguồn vẫn có thể bỏ sót ý cần thiết; kết quả phụ thuộc&nbsp;người&nbsp;chấm</td></tr>
+<tr><td>Tầng 2: Độ&nbsp;đầy&nbsp;đủ</td><td>Đối chiếu đáp án với đáp án kỳ vọng xem còn thiếu ý nào; nguồn: bộ đáp án chuẩn do chủ&nbsp;FAQ&nbsp;duyệt</td><td>Cần viết đáp án chuẩn trước; bộ càng ít câu thì kết quả càng&nbsp;dễ&nbsp;lệch</td></tr>
+<tr><td>Tầng 3:&nbsp;Vận&nbsp;hành</td><td>Tỷ lệ chuyển người, nhóm lỗi, độ trễ và công duyệt, lấy từ nhật ký hệ thống và&nbsp;phiếu&nbsp;duyệt</td><td>Chưa phải hiệu quả kinh doanh; chỉ kết luận khi nối được với dữ liệu hỗ trợ&nbsp;khách&nbsp;hàng</td></tr>
+</tbody></table>
+<p>Vậy tỷ lệ bao nhiêu thì đạt? Chưa có ngưỡng phổ quát nào được kiểm chứng, nên tôi ưu tiên lấy baseline (mốc đo ban đầu) của bản thử làm gốc, đặt ngưỡng nội bộ theo mức rủi ro của từng nhóm câu hỏi, rồi đo lại sau mỗi lần đổi tài liệu, mô hình embedding hay&nbsp;cách&nbsp;chunking.</p>
+<figure class="kb-fig"><img src="/assets/kb/rag-la-gi/07-rag-la-gi.webp" srcset="/assets/kb/rag-la-gi/07-rag-la-gi-800.webp 800w, /assets/kb/rag-la-gi/07-rag-la-gi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Khung đo hai tầng của RAG gồm tìm đúng đoạn, bám nguồn, độ đầy đủ và tín hiệu vận hành" width="1600" height="900"><figcaption>Đo truy xuất và đo câu trả lời bằng các chỉ số tách biệt</figcaption></figure>
+<h3>Khi nào chưa nên dùng RAG và khi nào mở rộng</h3>
+<p>Chưa nên mở rộng RAG khi tài liệu chưa được duyệt, quyền truy cập chưa kiểm soát được, chưa có bộ câu hỏi chuẩn hoặc không bố trí được người duyệt. Nếu kho nhỏ và ổn định, một prompt kèm ngữ cảnh ngắn hoặc quy trình tra cứu do người xử lý có thể phù hợp hơn; nếu mục tiêu chính là văn phong hay định dạng, hãy cân&nbsp;nhắc&nbsp;fine-tuning.</p>
+<p>Hãy mở rộng khi lỗi quan sát được giảm qua các lần đo và người duyệt xử lý kịp ngoại lệ, không phải khi bản thử trả lời trôi chảy. Bộ tài liệu đã duyệt cũng làm nền được cho việc <a href="/goc-kien-thuc/ai-marketing/viet-content-bang-ai/">viết content bằng AI</a> đúng thông tin sản phẩm, còn quy tắc chuyển người nên ghi vào <a href="/goc-kien-thuc/ai-marketing/ai-marketing-la-gi/">quy trình AI Marketing có kiểm duyệt</a>&nbsp;của&nbsp;đội.</p>
+<!-- faq -->
+<h2>Kết luận</h2>
+<p>Nguyên tắc cốt lõi của RAG là cho AI tra nguồn đã duyệt trước khi trả lời, rồi kiểm riêng hai việc: có lấy đúng đoạn hay không và câu trả lời có bám đoạn đó hay không. Thiếu một trong hai, câu trả lời trôi chảy vẫn có&nbsp;thể&nbsp;sai.</p>
+<p>Trong tuần này, bạn có thể làm một việc nhỏ bằng công cụ sẵn có: liệt kê tài liệu sản phẩm và FAQ định đưa vào, ghi chủ sở hữu, phiên bản và quyền xem cho từng tài liệu, rồi viết ra các câu khách hay hỏi cùng đoạn đúng cho mỗi câu trên bảng tính. Những bài liên quan nằm trong <a href="/goc-kien-thuc/ai-marketing/">chuyên mục&nbsp;AI&nbsp;Marketing</a>.</p>
+<p>Khi kho tài liệu vượt khả năng tự rà từng tệp, khi câu trả lời chạm tới giá, bảo hành hay quyền truy cập, hoặc khi nhiều người cùng sửa tài liệu, bài toán đã vượt quá việc chỉnh từng điểm lẻ và cần một hệ thống hoạch định, phân quyền, đo lường đồng bộ. Tài liệu FAQ sản phẩm của bạn hiện đã có chủ sở hữu và bản duyệt cho từng&nbsp;câu&nbsp;chưa?</p>

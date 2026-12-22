@@ -264,7 +264,7 @@
       "inLanguage": "vi-VN",
       "articleSection": "AI Marketing",
       "keywords": "prompt là gì, prompt chatgpt, cách sử dụng chatgpt, claude ai, gemini ai, perplexity ai, grok ai",
-      "wordCount": 5065,
+      "wordCount": 5087,
       "timeRequired": "PT22M",
       "about": [
         {
@@ -637,7 +637,7 @@
 <p>Trong bức tranh thực thi của <a href="../../../goc-kien-thuc/ai-marketing/">chuyên mục AI Marketing</a>, hiểu đúng cơ chế xác suất này giúp doanh nghiệp vừa và nhỏ (SME) tránh bẫy sưu tầm hàng trăm câu lệnh mẫu rời rạc. Điểm tôi muốn làm rõ là một câu lệnh chép sẵn trên mạng không hề chứa chân dung khách hàng, rào cản giá bán hay chính sách bảo hành riêng của bạn, nên mô hình buộc phải lấp khoảng trống bằng những nhận định trung bình cộng&nbsp;trên&nbsp;internet.</p>
 <h3 id="vai-tro-cua-ngu-canh-va-gioi-han-dau-ra">Vai trò của ngữ cảnh và giới hạn đầu ra</h3>
 <p>Ngữ cảnh đầu vào đóng vai trò thu hẹp không gian suy diễn của mô hình về đúng bài toán kinh doanh đang xét. Dựa trên <a href="https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api" target="_blank" rel="noopener">hướng dẫn thực hành năm 2024 của OpenAI Help Center</a>, người viết nên đặt phần chỉ dẫn hành động ngay ở đầu câu lệnh và dùng dấu phân cách rõ ràng như <code>###</code> hoặc <code>"""</code> để tách riêng yêu cầu xử lý với khối tài liệu tham chiếu&nbsp;đính&nbsp;kèm.</p>
-<p>Tài liệu kỹ thuật năm 2025 của OpenAI về thiết kế câu lệnh cũng chỉ ra việc đính kèm tài liệu xác thực ngay trong cửa sổ ngữ cảnh giúp hướng mô hình trả lời bám sát nguồn gốc. Nhờ lớp dữ liệu neo giữ này, đội ngũ giảm đáng kể tình trạng máy tự suy diễn ngoài phạm vi&nbsp;cho&nbsp;phép.</p>
+<p>Tài liệu kỹ thuật năm 2025 của OpenAI về thiết kế câu lệnh cũng chỉ ra việc đính kèm tài liệu xác thực ngay trong cửa sổ ngữ cảnh giúp hướng mô hình trả lời bám sát nguồn gốc. Nhờ lớp dữ liệu neo giữ này, đội ngũ giảm đáng kể tình trạng máy tự suy diễn ngoài phạm vi&nbsp;cho&nbsp;phép. Khi tài liệu nằm ngoài cửa sổ ngữ cảnh, <a href="../../../goc-kien-thuc/ai-marketing/rag-la-gi/">cách RAG tra tài liệu</a> giúp AI tìm đúng đoạn trước khi viết.</p>
 <p>Ngược lại, khi câu lệnh yêu cầu thống kê thị trường mà bỏ trống nguồn tham khảo, mô hình rất dễ rơi vào trạng thái confabulation (bịa đặt thông tin tự tin). Khái niệm này được National Institute of Standards and Technology, viết tắt là NIST (Viện Tiêu chuẩn và Công nghệ Quốc gia Hoa Kỳ), định nghĩa trong <a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf" target="_blank" rel="noopener">khung quản trị rủi ro NIST AI 600-1</a> tháng 7/2024 và thường gọi là <a href="../../../goc-kien-thuc/ai-marketing/ao-giac-ai-la-gi/">hiện tượng ảo&nbsp;giác&nbsp;AI</a>.</p>
 <figure class="kb-fig"><img loading="lazy" decoding="async" src="https://img.letuanviet.com/kb/prompt-la-gi/144e7c7066/prompt-la-gi/02-prompt-la-gi.webp" srcset="https://img.letuanviet.com/kb/prompt-la-gi/144e7c7066/prompt-la-gi/02-prompt-la-gi-800.webp 800w, https://img.letuanviet.com/kb/prompt-la-gi/144e7c7066/prompt-la-gi/02-prompt-la-gi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="So sánh câu lệnh thiếu dữ liệu gốc gây ảo giác AI và câu lệnh có dấu phân cách đính kèm tài liệu tham chiếu xác thực" width="1600" height="900"><figcaption>Tách bạch vùng chỉ dẫn với tài liệu tham chiếu bằng dấu phân cách giúp neo câu trả lời của AI vào dữ liệu thật</figcaption></figure>
 <h2 id="prompt-don-le-khac-quy-trinh-nhieu-buoc-the-nao">Prompt đơn lẻ khác quy trình nhiều bước thế nào</h2>
