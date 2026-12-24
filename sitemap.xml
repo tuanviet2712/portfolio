@@ -30,13 +30,13 @@
   <!-- KB:SITEMAP (tạo bởi tools/kb/build-kb.cjs) -->
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/marketing/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -57,6 +57,39 @@
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/marketing/cac-chien-luoc-canh-tranh/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cac-chien-luoc-canh-tranh/32557be242/cac-chien-luoc-canh-tranh.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cac-chien-luoc-canh-tranh/32557be242/cac-chien-luoc-canh-tranh/01-cac-chien-luoc-canh-tranh.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cac-chien-luoc-canh-tranh/32557be242/cac-chien-luoc-canh-tranh/02-cac-chien-luoc-canh-tranh.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cac-chien-luoc-canh-tranh/32557be242/cac-chien-luoc-canh-tranh/03-cac-chien-luoc-canh-tranh.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cac-chien-luoc-canh-tranh/32557be242/cac-chien-luoc-canh-tranh/04-cac-chien-luoc-canh-tranh.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cac-chien-luoc-canh-tranh/32557be242/cac-chien-luoc-canh-tranh/05-cac-chien-luoc-canh-tranh.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cac-chien-luoc-canh-tranh/32557be242/cac-chien-luoc-canh-tranh/06-cac-chien-luoc-canh-tranh.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cac-chien-luoc-canh-tranh/32557be242/cac-chien-luoc-canh-tranh/07-cac-chien-luoc-canh-tranh.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/science-ai-toan-hoc-dot-pha-2026/</loc>
