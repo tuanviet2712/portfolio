@@ -54,9 +54,42 @@
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/claude-sonnet-5-6-mien-phi/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/claude-sonnet-5-6-mien-phi/c875a65f43/claude-sonnet-5-6-mien-phi.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/claude-sonnet-5-6-mien-phi/c875a65f43/claude-sonnet-5-6-mien-phi/01-claude-sonnet-5-6-mien-phi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/claude-sonnet-5-6-mien-phi/c875a65f43/claude-sonnet-5-6-mien-phi/02-claude-sonnet-5-6-mien-phi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/claude-sonnet-5-6-mien-phi/c875a65f43/claude-sonnet-5-6-mien-phi/03-claude-sonnet-5-6-mien-phi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/claude-sonnet-5-6-mien-phi/c875a65f43/claude-sonnet-5-6-mien-phi/04-claude-sonnet-5-6-mien-phi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/claude-sonnet-5-6-mien-phi/c875a65f43/claude-sonnet-5-6-mien-phi/05-claude-sonnet-5-6-mien-phi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/claude-sonnet-5-6-mien-phi/c875a65f43/claude-sonnet-5-6-mien-phi/06-claude-sonnet-5-6-mien-phi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/claude-sonnet-5-6-mien-phi/c875a65f43/claude-sonnet-5-6-mien-phi/07-claude-sonnet-5-6-mien-phi.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/ai-marketing/business-intelligence-la-gi-marketing/</loc>
