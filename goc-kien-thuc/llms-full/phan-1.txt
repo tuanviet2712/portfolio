@@ -1,6 +1,210 @@
 # Lê Tuấn Việt: toàn văn Góc kiến thức, phần lưu trữ 1
 
-> Bài đăng từ 29/09/2026 đến 23/11/2026 (96 bài) của Lê Tuấn Việt, Marketing Leader tại TAKI Group. Mỗi bài ghi rõ địa chỉ gốc; khi trích dẫn, hãy dẫn về địa chỉ đó. Bài mới hơn: https://letuanviet.com/llms-full.txt. Hồ sơ tác giả: https://letuanviet.com/llms.txt
+> Bài đăng từ 29/09/2026 đến 23/11/2026 (97 bài) của Lê Tuấn Việt, Marketing Leader tại TAKI Group. Mỗi bài ghi rõ địa chỉ gốc; khi trích dẫn, hãy dẫn về địa chỉ đó. Bài mới hơn: https://letuanviet.com/llms-full.txt. Hồ sơ tác giả: https://letuanviet.com/llms.txt
+
+---
+
+## Nhân viên Nvidia muốn Jensen Huang trở lại: bạn cần để ý gì?
+
+- URL: https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/nhan-vien-nvidia-muon-jensen-huang-tro-lai/
+- Chủ đề: Tin tức và Góc nhìn
+- Tác giả: Lê Tuấn Việt
+- Xuất bản: 2026-11-23; cập nhật: 2026-11-23
+- Tóm tắt: Vì sao nhân viên Nvidia muốn Jensen Huang trở lại dù hội đồng đã bác? Bài tách số liệu Blind khỏi quyết định chính thức và nêu mốc người dùng nên theo dõi.
+
+Hội đồng quản trị Nvidia (nhóm bổ nhiệm lãnh đạo công ty) ngày 17/11/2026 nói không có ý định đưa Jensen Huang trở lại làm giám đốc điều hành (CEO), dù chuyện nhân viên Nvidia muốn Jensen Huang trở lại đang được bàn nhiều qua một kiến nghị trực tuyến và các bài đăng trên Blind. Với người dùng card đồ họa hay dịch vụ AI chạy trên chip Nvidia, điều đáng cân nhắc là công ty có giữ được lộ trình sản phẩm và hỗ trợ trong lúc chọn CEO mới hay không, hơn là ai thắng cuộc tranh luận này. Số chữ ký hay tỷ lệ ủng hộ trên mạng cho biết cảm xúc của người đã lên tiếng, còn quyền bổ nhiệm CEO thuộc hội đồng quản trị, nên cần đọc tách hai việc này. Tôi là Lê Tuấn Việt, Marketing Leader tại TAKI Group. Trong bài này, tôi tách điều đã được xác nhận khỏi điều còn là suy luận, rồi chỉ ra nhóm bị ảnh hưởng trước.
+
+### Tóm tắt nhanh
+
+- Ngày 17/11/2026, hội đồng quản trị Nvidia nói không có ý định đưa Jensen Huang trở lại làm CEO; Huang đã từ chức có hiệu lực từ 11/11/2026 theo hồ sơ của Nvidia.
+- Colette Kress đang là CEO tạm quyền và vẫn giữ chức giám đốc tài chính trong lúc Nvidia tìm CEO chính thức.
+- Tỷ lệ 56% từ Blind chỉ thuộc mẫu 627 bài đăng của 531 tài khoản, giai đoạn từ 12 đến 16/11/2026, nên không đại diện cho toàn bộ nhân viên Nvidia.
+- Nvidia nói lộ trình sản phẩm vẫn đúng kế hoạch, nhưng đó là tuyên bố của chính công ty, chưa phải đo lường độc lập.
+- Tín hiệu đáng theo dõi gồm thông báo CEO chính thức, cập nhật về cuộc điều tra và các mốc sản phẩm tiếp theo.
+
+### Nvidia và Jensen Huang vừa có chuyện gì?
+
+Hội đồng quản trị Nvidia (nhóm bổ nhiệm lãnh đạo công ty) nói không có ý định đưa Jensen Huang trở lại làm giám đốc điều hành (CEO), dù có người tự nhận là nhân viên Nvidia đang kêu gọi Huang quay lại. Huang đã từ chức ngày 11/11/2026 và Nvidia hiện do một người điều hành tạm thời.
+
+Hai mốc thời gian dưới đây thuộc phân tích các bài đăng trên Blind, nền tảng thảo luận của người đi làm:
+
+- Thời điểm sự kiện: 19/11/2026, ngày Blind công bố phân tích thảo luận công khai, theo Kyunghyang Shinmun.
+
+- Ngày đăng nguồn: 19/11/2026, khi báo Hàn Quốc Kyunghyang Shinmun đăng bài thuật lại phân tích này.
+
+Hai ngày trên là mốc của phân tích Blind, không phải mốc của quyết định bổ nhiệm CEO. Bốn mốc cần tách riêng gồm: 11/11/2026, hội đồng chấp thuận đơn từ chức của Huang; 12/11, Nvidia công bố; 17/11, hội đồng nói không có ý định đưa Huang trở lại; 19/11, Kyunghyang Shinmun đăng phân tích Blind.
+
+[Hình: Bốn mốc cần tách riêng khi đọc tin về Nvidia]
+
+#### Jensen Huang từ chức Nvidia
+
+Theo hồ sơ Form 8-K (báo cáo công ty niêm yết nộp cho Ủy ban Chứng khoán Hoa Kỳ, gọi tắt là SEC), hội đồng chấp thuận đơn từ chức của Huang, gồm vị trí CEO và ghế trong hội đồng, hiệu lực ngày 11/11/2026. Ngày 12/11, Nvidia công bố thông cáo chính thức và nói sẽ xem xét cả ứng viên nội bộ lẫn bên ngoài cho chức CEO chính thức.
+
+#### Ai đang điều hành Nvidia lúc này?
+
+Colette Kress đang là CEO tạm quyền, tức người điều hành công ty trong lúc hội đồng tìm CEO chính thức, và vẫn giữ chức giám đốc tài chính (CFO). Harvey C. Jones giữ chức Chủ tịch hội đồng quản trị. AP cũng mô tả Kress đang điều hành công ty trong lúc tìm người thay thế chính thức.
+
+#### Jensen Huang có trở lại Nvidia không?
+
+Nvidia có đưa Jensen Huang trở lại không? Theo tuyên bố chính thức gần nhất, câu trả lời hiện là không. Ngày 17/11/2026, trong biên bản cuộc gọi báo cáo kết quả kinh doanh, Chủ tịch Harvey Jones nói hội đồng không có ý định đưa Huang trở lại làm CEO, và AP ghi nhận cùng nội dung.
+
+Jones cho biết Nvidia đã thuê Heidrick & Struggles, công ty chuyên tìm nhân sự lãnh đạo, để dẫn dắt việc chọn CEO mới. Nvidia cũng xác nhận cuộc điều tra liên quan vẫn diễn ra và chưa nói thêm về hoàn cảnh từ chức, nên bài này không suy đoán chuyện đó, và quyết định có thể đổi nếu hội đồng công bố điều khác.
+
+[Hình: Tiếng nói trên mạng và quyền bổ nhiệm đi theo hai con đường khác nhau]
+
+### Vì sao nhân viên Nvidia muốn Jensen Huang trở lại?
+
+Theo dữ liệu công khai, một nhóm người tự nhận là nhân viên Nvidia muốn Jensen Huang trở lại, thể hiện qua bài đăng trên Blind và một kiến nghị trực tuyến. Các nguồn không nêu lý do của từng người, nên cần tách tình cảm với nhà sáng lập khỏi yêu cầu về quản trị công ty.
+
+#### Dữ liệu Blind và kiến nghị nói gì
+
+Theo Kyunghyang Shinmun, Blind phân tích 627 bài đăng công khai của 531 tài khoản được mô tả là nhân viên Nvidia tại Mỹ, từ 12 đến 16/11/2026. Trong mẫu này, 56% muốn Huang trở lại, 24% nghiêng về lãnh đạo nội bộ và 20% ủng hộ tuyển người bên ngoài.
+
+Theo Reuters (bản đăng ngày 17/11/2026), kiến nghị trực tuyến có hơn 180.200 chữ ký, trong đó hơn 8.800 người tự nhận là nhân viên Nvidia hiện tại. Chính chiến dịch cảnh báo thông tin nghề nghiệp này là dữ liệu tự khai, tức do người ký tự ghi và chưa được kiểm chứng độc lập. AP cho biết người ký còn gồm cựu nhân viên, nhà đầu tư và người ủng hộ trong giới công nghệ.
+
+Bảng dưới đây đối chiếu ba tín hiệu theo điều quan sát được và giới hạn khi đọc:
+
+Đối chiếu ba tín hiệu về Nvidia theo điều quan sát được và giới hạn khi đọc
+
+| Tín hiệu | Điều quan sát được | Giới hạn khi đọc |
+| Mẫu bài đăng Blind | 56% muốn Huang trở lại, 24% chọn lãnh đạo nội bộ, 20% chọn người ngoài | Chỉ gồm bài đăng công khai, chưa rõ cách xác minh danh tính từng tài khoản |
+| Kiến nghị trực tuyến | Hơn 180.200 chữ ký, trong đó hơn 8.800 người tự nhận là nhân viên hiện tại | Nghề nghiệp do người ký tự khai; người ký còn gồm nhà đầu tư, cựu nhân viên |
+| Quyết định của hội đồng | Ngày 17/11/2026: không có ý định đưa Huang trở lại làm CEO | Là quyết định chính thức, nhưng chưa nêu hạn chọn CEO mới |
+
+Giới hạn khi đọc bảng: các tỷ lệ chỉ thuộc một mẫu bài đăng, không phải khảo sát chọn ngẫu nhiên, và bài báo không nêu cách Blind chọn mẫu hay xác minh danh tính.
+
+[Hình: Ba tỷ lệ này chỉ mô tả một mẫu bài đăng, không mô tả toàn bộ nhân viên]
+
+#### Vì sao chưa thể suy rộng từ con số trên mạng
+
+Cách đọc sai là lấy một tỷ lệ trong mẫu bài đăng hay số chữ ký để kết luận đa số nhân viên Nvidia ủng hộ Huang. Cách đọc đúng là nêu rõ cỡ mẫu, giai đoạn thu thập và giới hạn xác minh của con số ấy trước khi trích lại.
+
+Tỷ lệ trong mẫu Blind và số chữ ký của kiến nghị đo hai nhóm khác nhau, nên không thể cộng gộp. Đơn vị đếm khác nhau thì không so được, như cách bài về các chỉ số Google Analytics 4 tách người dùng với phiên.
+
+Ủng hộ nhà sáng lập khác với quyết định quản trị: tiếng nói trên mạng cho biết cảm xúc của một nhóm người, còn quyền bổ nhiệm CEO thuộc hội đồng quản trị. Khác biệt nằm ở ai có quyền quyết định.
+
+[Hình: Cách đọc đúng luôn nêu mẫu, thời gian và giới hạn xác minh]
+
+### Ai chịu tác động từ thay đổi tại Nvidia?
+
+Người dùng và doanh nghiệp dùng sản phẩm Nvidia chịu tác động gián tiếp, vì tranh luận về CEO chưa cho thấy sản phẩm hay hỗ trợ bị gián đoạn. Nhân viên và nhà đầu tư chịu tác động trực tiếp hơn, qua cách hội đồng quản trị chọn CEO mới và diễn biến cuộc điều tra. Với tin về chip và thiết bị, đọc thêm chip Nvidia chuyển hướng để tách tin đã xác nhận khỏi phần còn chờ chứng minh.
+
+Bảng dưới đây xếp bốn nhóm từ người dùng đến nhà đầu tư, kèm tác động và điều cần theo dõi:
+
+Bốn nhóm chịu tác động từ việc Nvidia đổi CEO, xếp từ người dùng đến nhà đầu tư
+
+| Nhóm | Tác động | Điều cần theo dõi |
+| Người dùng cá nhân | Gián tiếp, qua cập nhật sản phẩm, giao hàng và hỗ trợ | Thông báo sản phẩm và hỗ trợ chính thức của Nvidia |
+| Doanh nghiệp dùng chip AI | Gián tiếp, qua lịch giao hàng và cam kết hỗ trợ kỹ thuật | Thông báo giao hàng và mốc hỗ trợ từ Nvidia hoặc nhà phân phối |
+| Nhân viên Nvidia | Trực tiếp, từ việc ai sẽ điều hành công ty sau chuyển giao | Thông báo CEO chính thức và cập nhật của hội đồng quản trị |
+| Nhà đầu tư | Trực tiếp, từ hồ sơ pháp lý, điều tra và quyết định chọn CEO | Hồ sơ nộp SEC và thông báo chính thức, không phải số chữ ký |
+
+Giới hạn khi đọc bảng: đây là cách phân nhóm theo mức phụ thuộc vào Nvidia, không phải kết quả khảo sát, nên tác động thật còn tùy từng người.
+
+[Hình: Mức tác động tăng dần từ người dùng cuối đến nhân viên và nhà đầu tư]
+
+#### Người dùng và doanh nghiệp dùng chip
+
+Trong thông cáo ngày 12/11/2026, hội đồng kỳ vọng hoạt động và cam kết với khách hàng tiếp tục không gián đoạn. Ngày 17/11, CEO tạm quyền Kress nói lộ trình sản phẩm vẫn đúng kế hoạch, theo thông cáo kết quả kinh doanh, và cam kết với khách hàng, đối tác, cổ đông sẽ không đổi. Đây là tuyên bố của chính Nvidia, chưa phải đo lường độc lập.
+
+Ví dụ: một doanh nghiệp nhỏ dùng GPU (bộ xử lý đồ họa, loại chip phổ biến để chạy AI) của Nvidia nên đối chiếu cam kết sản phẩm và hỗ trợ kỹ thuật với thông báo chính thức, thay vì đổi kế hoạch chỉ vì tin về CEO. Trong ví dụ này, tín hiệu đáng cân nhắc là thông báo giao hàng hoặc hỗ trợ thay đổi.
+
+#### Nhân viên và nhà đầu tư
+
+Nhân viên là nhóm gần quyết định này nhất, nhưng không nên gộp mọi nhân viên thành một khối, vì phân tích Blind chỉ nói về một mẫu bài đăng. Nhà đầu tư (người góp vốn mua cổ phiếu) cần đọc hồ sơ nộp SEC và thông báo của hội đồng. Bài này không khuyến nghị mua bán cổ phiếu hay dự báo giá Nvidia.
+
+Với người quan tâm tới nhóm công ty AI nói chung, bài về Anthropic lên sàn Nasdaq mô tả một biến động khác của thị trường.
+
+### Góc nhìn của Việt về Nvidia sau Jensen Huang
+
+Thước đo đúng cho giai đoạn này nằm ở vận hành, không nằm ở số chữ ký: Nvidia có giữ được lộ trình sản phẩm và cam kết với khách hàng trong lúc chọn CEO mới hay không. Ba lớp dưới đây tách điều đã có nguồn, phần suy luận và phần dự đoán có điều kiện.
+
+#### Tương lai Nvidia sau Jensen Huang
+
+Dữ kiện: Ngày 17/11/2026, hội đồng quản trị Nvidia nói không có ý định đưa Jensen Huang trở lại làm CEO. Colette Kress đang là CEO tạm quyền, Nvidia đã thuê Heidrick & Struggles tìm CEO chính thức và cuộc điều tra liên quan vẫn tiếp diễn.
+
+Suy luận: Tôi đọc làn sóng ủng hộ như tín hiệu về mức gắn bó của một nhóm người với nhà sáng lập, chưa phải tín hiệu về năng lực vận hành sau chuyển giao, vì nguồn không nêu cách xác minh danh tính và mẫu không đại diện toàn công ty. Hoạt động ổn định phụ thuộc vào đội ngũ và cơ chế quản trị, không chỉ vào một cá nhân.
+
+Dự đoán: Nếu Nvidia giữ đúng các mốc sản phẩm và cam kết với khách hàng đã công bố, tôi cho rằng tác động của việc đổi CEO tới người dùng sẽ hạn chế trong ngắn hạn; nếu lịch giao hàng hoặc hỗ trợ đổi, nhận định này cần viết lại. Mốc kiểm lại là thông báo CEO chính thức và cập nhật về cuộc điều tra từ Nvidia.
+
+[Hình: Càng lên cao càng cần điều kiện và mốc kiểm lại]
+
+### Nên làm gì khi nhân viên Nvidia muốn Jensen Huang trở lại?
+
+Người dùng chưa cần đổi quyết định về sản phẩm Nvidia chỉ vì tranh luận về lãnh đạo, trừ khi Nvidia thông báo thay đổi. Việc nên làm là kiểm tra nguồn, phân biệt tiếng nói ủng hộ với quyết định chính thức và theo dõi các mốc có thể ảnh hưởng tới sản phẩm hoặc hỗ trợ. Với ứng dụng AI như Claude Install as app, nên kiểm tra quyền truy cập trước khi cài.
+
+Bốn việc nên làm trong hai tuần tới gồm:
+
+- Kiểm tra ai đang điều hành: đọc hồ sơ nộp SEC hoặc trang quan hệ nhà đầu tư của Nvidia để biết CEO tạm quyền là ai và việc tìm CEO đang ở bước nào.
+
+- Đọc kỹ con số trên mạng: với tỷ lệ từ Blind hay kiến nghị, ghi lại mẫu, thời gian và cách xác minh rồi mới chia sẻ; nhờ thêm một người kiểm lại cũng là cách áp dụng nguyên tắc human-in-the-loop (con người duyệt ở khâu cuối).
+
+- Theo dõi thông báo sản phẩm: nếu đang dùng chip hoặc dịch vụ của Nvidia, xem trang sản phẩm và thông báo hỗ trợ để có mốc chính thức thay vì đoán từ tin lãnh đạo.
+
+- Chưa hành động theo tin đồn: mọi thông tin về lý do từ chức hay người kế nhiệm mà Nvidia chưa công bố đều là tin đồn chưa được xác nhận; câu trả lời của chatbot nghe trôi chảy vẫn có thể sai, như bài về ảo giác AI giải thích.
+
+[Hình: Bốn việc kiểm tra được trong hai tuần]
+
+Các tín hiệu cần theo dõi tiếp gồm thông báo CEO chính thức, cập nhật về cuộc điều tra, thay đổi trong cam kết với khách hàng và điều chỉnh lịch sản phẩm của Nvidia.
+
+Nếu muốn theo dõi thêm tin về hệ sinh thái AI, bạn có thể đọc bài về Google AI Studio tích hợp Cloud Credits và bài về Google Search mở AI sidebar.
+
+### Câu hỏi thường gặp về Nvidia và Jensen Huang
+
+#### Jensen Huang có trở lại Nvidia không?
+
+Không, theo tuyên bố chính thức gần nhất: ngày 17/11/2026, hội đồng quản trị nói không có ý định đưa Huang trở lại làm CEO. Quyết định có thể đổi nếu hội đồng công bố điều khác, nên cần đọc theo ngày của từng thông báo.
+
+#### Đổi CEO có làm sản phẩm Nvidia gián đoạn không?
+
+Không, theo tuyên bố của chính Nvidia: lộ trình sản phẩm vẫn đúng kế hoạch và cam kết với khách hàng sẽ không đổi. Đây chưa phải đo lường độc lập, nên người dùng vẫn nên theo dõi thông báo giao hàng và hỗ trợ.
+
+#### 56% trong dữ liệu Blind có đại diện cho nhân viên Nvidia không?
+
+Không, vì 56% chỉ thuộc mẫu 627 bài đăng công khai của 531 tài khoản trong giai đoạn từ 12 đến 16/11/2026. Mẫu này có thể nghiêng về người chủ động lên tiếng, và bài của Kyunghyang Shinmun không nêu cách chọn mẫu hay sai số.
+
+#### Khi nào không nên tin con số ủng hộ trên mạng?
+
+Không nên tin ngay khi con số thiếu mẫu, thời gian thu thập hoặc cách xác minh danh tính, vì khi đó không biết nó đại diện cho ai. Kiến nghị trực tuyến là ví dụ: Reuters ghi nhận chiến dịch cảnh báo thông tin nghề nghiệp của người ký là tự khai, chưa được kiểm chứng độc lập.
+
+#### Nvidia chọn CEO mới thế nào và ai đang điều hành?
+
+Colette Kress hiện là CEO tạm quyền, còn Nvidia nói sẽ xem xét cả ứng viên nội bộ lẫn bên ngoài và đã thuê Heidrick & Struggles dẫn dắt việc tìm kiếm. Công ty chưa nêu hạn chọn CEO mới, nên mốc đáng tin tiếp theo là thông báo chính thức hoặc hồ sơ nộp SEC.
+
+### Kết luận
+
+Một kiến nghị hay một mẫu bài đăng cho biết cảm xúc của người tham gia, nhưng không thay được quyết định của hội đồng quản trị: Nvidia đã nói rõ không định đưa Jensen Huang trở lại làm CEO. Trong tuần này, bạn có thể mở thông báo chính thức của Nvidia và đối chiếu các con số đang lan truyền với mẫu, thời gian và cách xác minh của chúng.
+
+Nếu bạn hay doanh nghiệp của bạn phụ thuộc nhiều vào chip hoặc dịch vụ của một nhà cung cấp, kiểm từng tin riêng lẻ là chưa đủ; nên giao một người theo dõi thông báo chính thức của nhà cung cấp đó theo lịch cố định. Các phân tích khác nằm trong chuyên mục Tin tức và Góc nhìn.
+
+Bạn đang dùng sản phẩm Nvidia ở mức nào, và sẽ dựa vào tín hiệu nào để quyết định giữ hay đổi?
+
+### Câu hỏi thường gặp
+
+**Jensen Huang có trở lại Nvidia không?**
+Không, theo tuyên bố chính thức gần nhất: ngày 17/11/2026, hội đồng quản trị nói không có ý định đưa Huang trở lại làm CEO. Quyết định có thể đổi nếu hội đồng công bố điều khác, nên cần đọc theo ngày của từng thông báo.
+
+**Đổi CEO có làm sản phẩm Nvidia gián đoạn không?**
+Không, theo tuyên bố của chính Nvidia: lộ trình sản phẩm vẫn đúng kế hoạch và cam kết với khách hàng sẽ không đổi. Đây chưa phải đo lường độc lập, nên người dùng vẫn nên theo dõi thông báo giao hàng và hỗ trợ.
+
+**56% trong dữ liệu Blind có đại diện cho nhân viên Nvidia không?**
+Không, vì 56% chỉ thuộc mẫu 627 bài đăng công khai của 531 tài khoản trong giai đoạn từ 12 đến 16/11/2026. Mẫu này có thể nghiêng về người chủ động lên tiếng, và bài của Kyunghyang Shinmun không nêu cách chọn mẫu hay sai số.
+
+**Khi nào không nên tin con số ủng hộ trên mạng?**
+Không nên tin ngay khi con số thiếu mẫu, thời gian thu thập hoặc cách xác minh danh tính, vì khi đó không biết nó đại diện cho ai. Kiến nghị trực tuyến là ví dụ: Reuters ghi nhận chiến dịch cảnh báo thông tin nghề nghiệp của người ký là tự khai, chưa được kiểm chứng độc lập.
+
+**Nvidia chọn CEO mới thế nào và ai đang điều hành?**
+Colette Kress hiện là CEO tạm quyền, còn Nvidia nói sẽ xem xét cả ứng viên nội bộ lẫn bên ngoài và đã thuê Heidrick & Struggles dẫn dắt việc tìm kiếm. Công ty chưa nêu hạn chọn CEO mới, nên mốc đáng tin tiếp theo là thông báo chính thức hoặc hồ sơ nộp SEC.
+
+### Nguồn tham khảo
+
+- U.S. Securities and Exchange Commission. NVIDIA Form 8-K, CEO transition. Đơn từ chức có hiệu lực ngày 11/11/2026, Colette Kress làm CEO tạm quyền, Harvey C. Jones làm Chủ tịch hội đồng quản trị. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm
+- NVIDIA Corporation, hồ sơ SEC. NVIDIA Announces CEO Transition. Thông cáo ngày 12/11/2026 về việc xem xét ứng viên nội bộ lẫn bên ngoài và kỳ vọng hoạt động không gián đoạn. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm
+- NVIDIA Investor Relations. NVIDIA Q3 FY2027 Earnings Call Transcript. Phát biểu ngày 17/11/2026 về việc không tái bổ nhiệm, Heidrick & Struggles, cuộc điều tra và cam kết với khách hàng. https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf
+- Reuters, bản đăng lại trên Euronext. Nvidia rules out Huang comeback as campaign grows. Số chữ ký kiến nghị và giới hạn thông tin tự khai. https://live.euronext.com/en/financial-news/nvidia-rules-out-huang-comeback-campaign-his-return-grows
+- Associated Press. Nvidia rejects Jensen Huang's offer to return as CEO. Xác nhận hội đồng không tái bổ nhiệm và thành phần người ký kiến nghị. https://apnews.com/article/nvidia-jensen-huang-china-national-security-chips-3026bcbe04ab57b844884382e583422a
+- Kyunghyang Shinmun. Analysis of Blind posts about Jensen Huang's return. Mẫu 627 bài đăng của 531 tài khoản và các tỷ lệ 56%, 24%, 20%. https://www.khan.co.kr/en/article/202611191003007
+- NVIDIA Corporation, hồ sơ SEC. NVIDIA Announces Financial Results for Third Quarter Fiscal 2027. Phát biểu về lộ trình sản phẩm ngày 17/11/2026. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm
 
 ---
 
