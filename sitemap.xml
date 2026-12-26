@@ -54,9 +54,42 @@
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/openai-dung-eim1-chatgpt/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/openai-dung-eim1-chatgpt/81de15a1ea/openai-dung-eim1-chatgpt.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/openai-dung-eim1-chatgpt/81de15a1ea/openai-dung-eim1-chatgpt/01-openai-dung-eim1-chatgpt.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/openai-dung-eim1-chatgpt/81de15a1ea/openai-dung-eim1-chatgpt/02-openai-dung-eim1-chatgpt.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/openai-dung-eim1-chatgpt/81de15a1ea/openai-dung-eim1-chatgpt/03-openai-dung-eim1-chatgpt.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/openai-dung-eim1-chatgpt/81de15a1ea/openai-dung-eim1-chatgpt/04-openai-dung-eim1-chatgpt.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/openai-dung-eim1-chatgpt/81de15a1ea/openai-dung-eim1-chatgpt/05-openai-dung-eim1-chatgpt.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/openai-dung-eim1-chatgpt/81de15a1ea/openai-dung-eim1-chatgpt/06-openai-dung-eim1-chatgpt.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/openai-dung-eim1-chatgpt/81de15a1ea/openai-dung-eim1-chatgpt/07-openai-dung-eim1-chatgpt.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/ai-marketing/data-science-la-gi/</loc>
