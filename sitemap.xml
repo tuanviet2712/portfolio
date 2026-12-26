@@ -30,13 +30,13 @@
   <!-- KB:SITEMAP (tạo bởi tools/kb/build-kb.cjs) -->
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/marketing/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -57,6 +57,39 @@
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/marketing/phoi-hop-sales-va-marketing/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/phoi-hop-sales-va-marketing/93f242ca26/phoi-hop-sales-va-marketing.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/phoi-hop-sales-va-marketing/93f242ca26/phoi-hop-sales-va-marketing/01-phoi-hop-sales-va-marketing.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/phoi-hop-sales-va-marketing/93f242ca26/phoi-hop-sales-va-marketing/02-phoi-hop-sales-va-marketing.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/phoi-hop-sales-va-marketing/93f242ca26/phoi-hop-sales-va-marketing/03-phoi-hop-sales-va-marketing.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/phoi-hop-sales-va-marketing/93f242ca26/phoi-hop-sales-va-marketing/04-phoi-hop-sales-va-marketing.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/phoi-hop-sales-va-marketing/93f242ca26/phoi-hop-sales-va-marketing/05-phoi-hop-sales-va-marketing.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/phoi-hop-sales-va-marketing/93f242ca26/phoi-hop-sales-va-marketing/06-phoi-hop-sales-va-marketing.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/phoi-hop-sales-va-marketing/93f242ca26/phoi-hop-sales-va-marketing/07-phoi-hop-sales-va-marketing.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/claude-sonnet-5-6-mien-phi/</loc>
