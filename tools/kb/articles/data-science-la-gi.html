@@ -1,0 +1,259 @@
+<!--
+  BÀI VIẾT: Data science là gì: mô hình đúng mà doanh thu không tăng?
+  Tiêu đề: Data science là gì: mô hình đúng mà doanh thu không tăng?
+  Pillar: AI Marketing (ai-marketing), bài Loop tầng 3 từ bài gốc Big data là gì
+  Từ khóa chính: data science là gì
+  Ý định: thông tin thiên về định nghĩa, kèm phân biệt với data analytics và quy trình thử nhỏ
+  Nguồn chính: NIST (2019, 2023), National Academies (2018), IBM CRISP-DM, Google for Developers, Microsoft Learn
+  Liên kết nội bộ: AI Marketing có kiểm duyệt, Big data là gì, làm sạch dữ liệu, dữ liệu có cấu trúc, vai trò người duyệt trong AI, ứng dụng AI trong kinh doanh, chuyên mục AI Marketing
+  Tạo bởi SEO-Agent · bài 01MA66TK4R5B89NMVTX06XA0XX · bản 1 · bộ não v7
+-->
+<script type="application/json" data-meta>
+{
+  "slug": "data-science-la-gi",
+  "pillar": "ai-marketing",
+  "title": "Data science là gì: mô hình đúng mà doanh thu không tăng?",
+  "titleHtml": "Data science là gì: <span class=\"grad\">mô hình đúng mà doanh thu không&nbsp;tăng?</span>",
+  "seoTitle": "Data science là gì? Mô hình tốt chưa chắc tăng doanh thu",
+  "description": "Hiểu data science là gì qua bốn mắt xích từ dữ liệu, mô hình đến người duyệt, kèm bảng phân biệt với data analytics, quy trình bốn bước và khung đo ba tầng.",
+  "excerpt": "Data science là chu trình biến dữ liệu thành quyết định, trong đó xây mô hình chỉ là một bước. Bài phân biệt với data analytics, nối dữ liệu với hành động qua bốn mắt xích, rồi đưa quy trình thử và khung đo cho\u00a0marketing\u00a0nhỏ.",
+  "sapo": "Data science là gì thì có thể trả lời gọn: khoa học dữ liệu là chu trình biến dữ liệu thành tri thức để hành động, không chỉ là xây mô hình. Với người phụ trách marketing, câu hỏi này thực ra là quyết định nên đầu tư vào dữ liệu nào, mô hình nào và giao ai duyệt kết quả trước khi chi thêm nhân sự hay hạ tầng. Khi phân tích mô tả đã đủ trả lời quyết định, thêm mô hình chỉ làm quy trình rối hơn; khi dữ liệu chưa đáng tin, độ chính xác của thuật toán cũng không cứu được kết luận. Tôi là Lê Tuấn Việt, Marketing Leader tại TAKI Group. Trong bài này, tôi chỉ ra khi nào một quyết định marketing đáng được hỗ trợ bằng mô hình, dữ liệu cần tin cậy đến mức nào và vì sao một mô hình chính xác vẫn có thể không đổi\u00a0được\u00a0doanh\u00a0thu.",
+  "keyword": "data science là gì",
+  "keywords": [
+    "data science là gì",
+    "khoa học dữ liệu là gì",
+    "data science làm gì",
+    "data science and analytics là gì",
+    "data scientist làm gì"
+  ],
+  "published": "2026-12-26T17:00:00+07:00",
+  "modified": "2026-12-26T17:00:00+07:00",
+  "cover": {
+    "base": "data-science-la-gi",
+    "alt": "Chuỗi từ câu hỏi kinh doanh, dữ liệu, mô hình đến người duyệt và hành động marketing trong data science",
+    "caption": "Data science nối câu hỏi kinh doanh với dữ liệu, mô hình và người duyệt",
+    "kicker": "Data science",
+    "line": "Dữ liệu, mô hình, người duyệt",
+    "src": "tools/kb/covers/data-science-la-gi.png"
+  },
+  "takeaways": [
+    "Data science là chu trình biến dữ liệu thành hành động của tổ chức, trong đó xây mô hình chỉ là một bước và phân tích dữ liệu chỉ là một phần của\u00a0chu\u00a0trình\u00a0đó.",
+    "Dự án chỉ đáng làm khi nối được bốn mắt xích: quyết định cần hỗ trợ, dữ liệu phù hợp, phương pháp đủ dùng và người duyệt\u00a0hành\u00a0động.",
+    "Bản thử nên có quyết định hẹp, baseline (mức đối chiếu), điều kiện dừng và vòng đo lại; hiệu quả đọc ở ba tầng dữ liệu, mô hình và kết quả\u00a0kinh\u00a0doanh."
+  ],
+  "about": [
+    {
+      "name": "Khoa học dữ liệu",
+      "sameAs": "https://en.wikipedia.org/wiki/Data_science"
+    },
+    {
+      "name": "Phân tích dữ liệu",
+      "sameAs": "https://en.wikipedia.org/wiki/Data_analysis"
+    },
+    {
+      "name": "Dữ liệu lớn",
+      "sameAs": "https://en.wikipedia.org/wiki/Big_data"
+    }
+  ],
+  "mentions": [
+    {
+      "type": "Organization",
+      "name": "National Institute of Standards and Technology",
+      "url": "https://www.nist.gov/"
+    },
+    {
+      "type": "Organization",
+      "name": "National Academies of Sciences, Engineering, and Medicine",
+      "url": "https://www.nationalacademies.org/"
+    },
+    {
+      "type": "Organization",
+      "name": "IBM",
+      "url": "https://www.ibm.com/"
+    },
+    {
+      "type": "Organization",
+      "name": "Google",
+      "url": "https://about.google/"
+    },
+    {
+      "type": "Organization",
+      "name": "Microsoft",
+      "url": "https://www.microsoft.com/"
+    },
+    {
+      "type": "Thing",
+      "name": "CRISP-DM",
+      "sameAs": "https://en.wikipedia.org/wiki/Cross-industry_standard_process_for_data_mining"
+    },
+    {
+      "type": "Thing",
+      "name": "Học máy",
+      "sameAs": "https://en.wikipedia.org/wiki/Machine_learning"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Doanh nghiệp có cần tuyển data scientist\u00a0ngay\u00a0không?",
+      "a": "Không nhất thiết, vì trước hết cần xác định bài toán, dữ liệu sẵn có và tần suất phát sinh nhu cầu. Bản thử nhỏ có thể do nhóm phân tích, kỹ thuật và marketing phối hợp hoặc thuê hỗ trợ theo phạm vi. Chỉ tuyển chuyên trách khi trách nhiệm vận hành dài\u00a0hạn\u00a0đã\u00a0rõ."
+    },
+    {
+      "q": "Vì sao mô hình tốt vẫn không cải thiện\u00a0doanh\u00a0thu?",
+      "a": "Mô hình tốt vẫn có thể không cải thiện doanh thu vì chỉ số mô hình và chỉ số kinh doanh đo hai lớp kết quả khác nhau. Đầu ra có thể đến muộn, không được đội marketing dùng hoặc dẫn tới hành động chưa phù hợp. Hãy kiểm chuỗi từ dự đoán đến kết quả trên cùng\u00a0phạm\u00a0vi\u00a0đo."
+    },
+    {
+      "q": "Dữ liệu khách hàng cũ có dùng lại\u00a0được\u00a0không?",
+      "a": "Có, nhưng chỉ khi dữ liệu còn phù hợp với câu hỏi hiện tại và doanh nghiệp có quyền sử dụng. Cần kiểm độ mới, thay đổi định nghĩa trường, dữ liệu thiếu và trạng thái đồng ý nhận tin. Dữ liệu từng đúng ở thời điểm cũ vẫn có thể không còn hợp với quyết định\u00a0hiện\u00a0tại."
+    },
+    {
+      "q": "Có thể bắt đầu data science khi chưa có kho dữ\u00a0liệu\u00a0không?",
+      "a": "Có, nếu dữ liệu cần cho một quyết định hẹp có thể tập hợp và kiểm tra bằng quy trình nhỏ. Kho dữ liệu chỉ cần mở rộng khi nguồn, tốc độ, định dạng hoặc yêu cầu vận hành trở thành điểm nghẽn. Chưa nên mua hạ tầng lớn trước khi bản thử chứng minh đầu ra phục vụ được quyết\u00a0định\u00a0thật."
+    },
+    {
+      "q": "Bao lâu nên đánh giá lại\u00a0mô\u00a0hình?",
+      "a": "Không có chu kỳ chung cho mọi mô hình, vì tần suất phụ thuộc tốc độ thay đổi của dữ liệu, loại quyết định và mức rủi ro. Hãy theo dõi tín hiệu dữ liệu lệch và hiệu suất giảm, rồi đặt lịch rà soát định kỳ kèm ngưỡng kích hoạt kiểm tra\u00a0sớm\u00a0hơn."
+    }
+  ],
+  "faqTitle": "Câu hỏi thường gặp về data science",
+  "references": [
+    {
+      "text": "National Institute of Standards and Technology. NIST Big Data Interoperability Framework: Volume 1, Definitions (NIST Special Publication 1500-1r2, 2019). Định nghĩa khoa học dữ liệu, vị trí của phân tích trong chu trình, năng lực của data scientist và bước hành động.",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1500-1r2.pdf",
+      "nofollow": false
+    },
+    {
+      "text": "National Academies of Sciences, Engineering, and Medicine. Data Science for Undergraduates: Opportunities and Options (2018). Phạm vi các khâu của khoa học dữ liệu và vai trò hỗ trợ ra quyết định.",
+      "url": "https://nap.nationalacademies.org/resource/25104/RH-dataundergrad.pdf",
+      "nofollow": false
+    },
+    {
+      "text": "IBM. CRISP-DM Help Overview. Tính lặp của quy trình và thứ tự không cố định của các giai đoạn.",
+      "url": "https://www.ibm.com/docs/sr/spss-modeler/saas?topic=dm-crisp-help-overview",
+      "nofollow": false
+    },
+    {
+      "text": "Google for Developers. Rules of Machine Learning. Vai trò của mô hình đơn giản làm baseline để đối chiếu với mô hình phức tạp hơn.",
+      "url": "https://developers.google.com/machine-learning/guides/rules-of-ml/",
+      "nofollow": false
+    },
+    {
+      "text": "Google for Developers. Measuring success. Chỉ số mô hình khác chỉ số kinh doanh và việc thống nhất chỉ số thành công từ đầu dự án.",
+      "url": "https://developers.google.com/machine-learning/managing-ml-projects/success",
+      "nofollow": false
+    },
+    {
+      "text": "National Institute of Standards and Technology. AI Risk Management Framework Core (AI RMF 1.0, 2023). Trách nhiệm của lãnh đạo tổ chức đối với quyết định rủi ro khi triển khai hệ thống AI.",
+      "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+      "nofollow": false
+    },
+    {
+      "text": "Microsoft Learn. Data science end-to-end scenario. Vòng đời dự án khoa học dữ liệu và tính lặp của các bước.",
+      "url": "https://learn.microsoft.com/en-us/fabric/data-science/tutorial-data-science-introduction",
+      "nofollow": false
+    },
+    {
+      "text": "National Institute of Standards and Technology. Big Data Glossary (2022). Định nghĩa dữ liệu lớn theo đặc điểm của tập dữ liệu.",
+      "url": "https://csrc.nist.gov/glossary/term/big_data",
+      "nofollow": false
+    }
+  ],
+  "ctaButtons": [
+    {
+      "text": "Quyết định marketing nào đang cần dữ liệu hỗ trợ?",
+      "label": "Nhắn Zalo cho tôi",
+      "href": "zalo"
+    },
+    {
+      "text": "Muốn xem dự án marketing đo bằng dữ liệu thật?",
+      "label": "Xem dự án",
+      "href": "/#du-an",
+      "style": "ghost"
+    }
+  ],
+  "ctaMid": {
+    "title": "Chưa rõ nên thử data science ở khâu nào?",
+    "text": "Nhắn tôi để rà quyết định, dữ liệu, người duyệt"
+  },
+  "ctaLate": {
+    "title": "Xem dự án cố vấn Marketing cho TOMEC",
+    "text": "Theo dõi chi phí mỗi data và khách tiềm năng"
+  },
+  "en": {
+    "title": "What is data science: the model is right but revenue stays flat?",
+    "excerpt": "Data science turns data into decisions, and building a model is only one step. This article separates it from data analytics, links data to action in four steps and offers a small pilot with a three-tier measurement frame."
+  },
+  "howto": {
+    "name": "Cách thử data science ở quy mô nhỏ",
+    "description": "Quy trình bốn bước chốt quyết định cần hỗ trợ, kiểm dữ liệu sẵn có, dựng baseline cùng mô hình thử rồi duyệt, hành động và đo lại trước khi mở rộng."
+  },
+  "img_base": "kb/data-science-la-gi/232cc5d966/"
+}
+</script>
+<h2>Data science là gì và làm gì trong doanh nghiệp?</h2>
+<p class="kb-def"><strong>Data science (khoa học dữ liệu)</strong> là phương pháp rút tri thức hữu ích trực tiếp từ dữ liệu, dựa trên hiểu biết bài toán kinh doanh, năng lực phân tích và kỹ thuật dữ liệu. Với doanh nghiệp, đó còn là câu hỏi dữ liệu nào đáng dùng và ai chịu trách nhiệm đưa kết quả vào&nbsp;hành&nbsp;động.</p>
+<p>Khoa học dữ liệu là gì trong thực tế thường bị hiểu hẹp thành việc xây thuật toán. Ấn phẩm năm 2019 về dữ liệu lớn của <a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1500-1r2.pdf">Viện Tiêu chuẩn và Công nghệ Quốc gia Hoa Kỳ (NIST)</a> coi cả bước hành động, tức dùng tri thức để tạo giá trị cho tổ chức, là một phần của&nbsp;chu&nbsp;trình.</p>
+<h3>Ba thành phần của khoa học dữ liệu</h3>
+<p>Ba thành phần cần phối hợp trong một dự&nbsp;án&nbsp;gồm:</p>
+<ul class="kb-list-cards"><li><strong>Hiểu bài toán kinh doanh:</strong> biết quyết định cần hỗ trợ và đo thành công&nbsp;bằng&nbsp;gì.</li><li><strong>Phân tích và phương pháp:</strong> chọn thống kê hoặc học máy (machine learning) vừa đủ, rồi&nbsp;kiểm&nbsp;định.</li><li><strong>Kỹ thuật dữ liệu và hệ thống:</strong> đưa dữ liệu về dạng dùng được và giữ đầu ra chạy ổn định khi&nbsp;vận&nbsp;hành.</li></ul>
+<figure class="kb-fig"><img src="/assets/kb/data-science-la-gi/01-data-science-la-gi.webp" srcset="/assets/kb/data-science-la-gi/01-data-science-la-gi-800.webp 800w, /assets/kb/data-science-la-gi/01-data-science-la-gi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Ba vòng giao nhau gồm hiểu bài toán kinh doanh, phân tích phương pháp và kỹ thuật dữ liệu quanh phần khoa học dữ liệu" width="1600" height="900"><figcaption>Ba năng lực cần phối hợp trong một dự án khoa học dữ liệu</figcaption></figure>
+<h3>Data science làm gì trong doanh nghiệp</h3>
+<p>Sáu việc nối tiếp nhau gồm: xác định câu hỏi, chuẩn bị dữ liệu, phân tích, truyền đạt kết quả, hỗ trợ hành động và đo lại. Báo cáo năm 2018 của <a href="https://nap.nationalacademies.org/resource/25104/RH-dataundergrad.pdf">National Academies of Sciences, Engineering, and Medicine</a> xếp cả việc hỗ trợ ra quyết định vào phạm vi này, không dừng ở xây&nbsp;mô&nbsp;hình.</p>
+<p>Phần học máy hay AI (trí tuệ nhân tạo) chỉ là một lựa chọn trong chu trình; cách đặt AI vào quy trình có người kiểm tra nằm ở bài về <a href="/goc-kien-thuc/ai-marketing/ai-marketing-la-gi/">AI Marketing có&nbsp;kiểm&nbsp;duyệt</a>.</p>
+<h3>Data scientist làm gì trong dự án marketing</h3>
+<p>Data scientist (nhà khoa học dữ liệu) là người nối nhu cầu kinh doanh với dữ liệu, phương pháp và kiểm định; <a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1500-1r2.pdf">NIST</a> mô tả năng lực này trải từ nhu cầu kinh doanh, kiến thức ngành, kỹ năng phân tích đến kỹ thuật phần mềm&nbsp;và&nbsp;hệ&nbsp;thống.</p>
+<p>Trong dự án marketing, bàn giao gồm ba thứ: danh sách khách ưu tiên kèm điểm số, bảng so với baseline (mức đối chiếu) cùng sai số, và ghi chú giới hạn dữ liệu cho&nbsp;người&nbsp;duyệt.</p>
+<h2>Data science là gì và khác data analytics ở đâu?</h2>
+<p>Data science khác data analytics (phân tích dữ liệu) ở phạm vi: phân tích trả lời một câu hỏi đã xác định, còn data science bao quát cả chu trình từ bài toán, dữ liệu, phương pháp đến hành động. Theo <a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1500-1r2.pdf">NIST</a>, phân tích chỉ là một bước trong chu&nbsp;trình&nbsp;đó.</p>
+<!-- cta:nut -->
+<p>Bốn tiêu chí đối chiếu gồm câu hỏi đầu vào, cách xử lý, đầu ra và điều kiện&nbsp;sử&nbsp;dụng:</p>
+<table><caption>Bảng phân biệt data science và data analytics theo bốn tiêu chí</caption><colgroup><col style="width:24%"><col style="width:38%"><col style="width:38%"></colgroup><thead><tr><th>Tiêu chí</th><th>Data science</th><th>Data analytics</th></tr></thead><tbody><tr><td>Câu hỏi&nbsp;đầu&nbsp;vào</td><td>Khám phá hoặc dự đoán cho một quyết định chưa có&nbsp;đáp&nbsp;án</td><td>Mô tả hoặc chẩn đoán một câu hỏi đã được&nbsp;xác&nbsp;định</td></tr><tr><td>Cách xử lý</td><td>Chu trình đầu cuối: dữ liệu, mô hình, triển khai,&nbsp;giám&nbsp;sát</td><td>Truy vấn, thống kê, trực quan hóa dữ liệu và&nbsp;báo&nbsp;cáo</td></tr><tr><td>Đầu ra</td><td>Mô hình, sản phẩm dữ liệu và cơ chế đưa vào&nbsp;hành&nbsp;động</td><td>Báo cáo, bảng điều khiển (dashboard) hoặc kết luận&nbsp;phân&nbsp;tích</td></tr><tr><td>Điều kiện&nbsp;sử&nbsp;dụng</td><td>Cần thử giả thuyết hoặc vận hành đầu ra lặp lại&nbsp;theo&nbsp;kỳ</td><td>Phân tích mô tả hiện có đã đủ trả lời&nbsp;quyết&nbsp;định</td></tr></tbody></table>
+<p>Bảng này phân biệt theo khái niệm, không theo chức danh: một nhóm có thể làm cả hai việc, nên hãy dùng nó để chọn cách tiếp cận cho từng câu&nbsp;hỏi&nbsp;riêng.</p>
+<figure class="kb-fig"><img src="/assets/kb/data-science-la-gi/02-data-science-la-gi.webp" srcset="/assets/kb/data-science-la-gi/02-data-science-la-gi-800.webp 800w, /assets/kb/data-science-la-gi/02-data-science-la-gi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Sơ đồ ba tầng khoa học dữ liệu, phân tích dữ liệu và dữ liệu lớn theo phạm vi và vai trò" width="1600" height="900"><figcaption>Ba khái niệm nằm ở ba tầng khác nhau và không thay thế cho nhau</figcaption></figure>
+<h3>Data science and analytics là gì</h3>
+<p>Data science and analytics là cách gọi chung khi hai nhóm việc cùng nằm trong một đội hoặc một chương trình, và chúng không loại trừ nhau. Với marketing, ranh giới này quyết định bạn cần người làm báo cáo hay người kiểm định mô hình. Khác biệt nằm ở phạm vi câu hỏi cần&nbsp;trả&nbsp;lời.</p>
+<h3>Big data không đồng nghĩa data science</h3>
+<p>Big data (dữ liệu lớn) mô tả đặc điểm của tập dữ liệu, không phải tên khác của data science. <a href="https://csrc.nist.gov/glossary/term/big_data">Bảng thuật ngữ của NIST</a> nhận diện nó qua khối lượng, độ đa dạng, tốc độ hoặc độ biến thiên, nên doanh nghiệp nhỏ vẫn thử được data science trên một quyết định hẹp. Khi nào cần nâng hạ tầng nằm ở bài <a href="/goc-kien-thuc/ai-marketing/big-data-la-gi-ai-marketing/">Big&nbsp;data&nbsp;là&nbsp;gì</a>.</p>
+<!-- cta:mid -->
+<h2>Bốn mắt xích từ dữ liệu đến quyết định</h2>
+<p>Một dự án data science đáng triển khai khi nối được bốn mắt xích: quyết định cần hỗ trợ, dữ liệu phù hợp, phương pháp đủ dùng và người có thẩm quyền duyệt hành động. Thiếu một mắt xích, độ chính xác kỹ thuật khó chuyển thành ích lợi kinh doanh. Bốn câu hỏi kiểm tương&nbsp;ứng&nbsp;gồm:</p>
+<ul class="kb-list-cards"><li><strong>Quyết định:</strong> ai chọn gì, vào lúc nào, theo tiêu&nbsp;chí&nbsp;nào?</li><li><strong>Dữ liệu:</strong> nguồn nào, kỳ nào, định nghĩa trường ra sao, có quyền&nbsp;dùng&nbsp;không?</li><li><strong>Phương pháp:</strong> baseline đơn giản nào làm mốc, phương án nào cần&nbsp;thử&nbsp;thêm?</li><li><strong>Người duyệt:</strong> ai xem giới hạn, được ghi đè và chịu trách nhiệm về&nbsp;hành&nbsp;động?</li></ul>
+<figure class="kb-fig"><img src="/assets/kb/data-science-la-gi/03-data-science-la-gi.webp" srcset="/assets/kb/data-science-la-gi/03-data-science-la-gi-800.webp 800w, /assets/kb/data-science-la-gi/03-data-science-la-gi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Chuỗi bốn mắt xích gồm quyết định cần hỗ trợ, dữ liệu phù hợp, phương pháp đủ dùng và người duyệt hành động" width="1600" height="900"><figcaption>Thiếu một mắt xích thì độ chính xác kỹ thuật khó thành ích lợi kinh doanh</figcaption></figure>
+<p>Cách làm sai là mua nền tảng dữ liệu hoặc chọn thuật toán trước rồi mới tìm bài toán cho nó. Cách làm đúng là chốt quyết định marketing trước, như chọn nhóm khách nào gọi lại trong tuần này, rồi mới hỏi cần dữ liệu nào. Dữ liệu nhiều chưa chắc là dữ&nbsp;liệu&nbsp;phù&nbsp;hợp.</p>
+<h3>Dữ liệu đầu vào và chất lượng tối thiểu</h3>
+<p>Dữ liệu đầu vào cần qua năm điểm kiểm: nguồn gốc, định nghĩa trường, kỳ dữ liệu, độ đầy đủ và quyền sử dụng; hai bài về <a href="/goc-kien-thuc/ai-marketing/cach-lam-sach-du-lieu-truoc-ai-marketing/">làm sạch dữ liệu</a> và <a href="/goc-kien-thuc/ai-marketing/du-lieu-co-cau-truc/">dữ liệu có cấu trúc</a> cho bảng CRM (hệ thống quản lý quan hệ khách hàng) đi sâu bước này. Chưa có nguồn nào nêu lượng dữ liệu tối thiểu chung, nên tiêu chí là độ phù hợp với&nbsp;câu&nbsp;hỏi.</p>
+<div class="kb-case"><p class="kb-case__t">Chọn nhóm khách gọi lại từ dữ liệu CRM và&nbsp;chiến&nbsp;dịch</p><p>Ví dụ: một trung tâm tiếng Anh nhỏ tại Đà Nẵng cần chọn nhóm khách gọi lại trước trong tuần này. Trong ví dụ này, bảng điểm ưu tiên đơn giản chạy cạnh cách gọi theo thứ tự thời gian,&nbsp;tức&nbsp;baseline.</p><dl class="kb-case__m"><div><dt>Dữ liệu đầu vào</dt><dd>Lịch sử tư vấn, nguồn chiến dịch, trạng thái đặt lịch&nbsp;học&nbsp;thử</dd></div><div><dt>Người duyệt, hành động</dt><dd>Trưởng bộ phận tuyển sinh loại ca không phù hợp, duyệt nhóm&nbsp;gọi&nbsp;trước</dd></div><div><dt>Cách đo</dt><dd>Tỷ lệ đặt lịch học thử của nhóm thử so với nhóm gọi theo&nbsp;cách&nbsp;cũ</dd></div></dl></div>
+<p>Điểm ưu tiên cao chưa chứng minh cuộc gọi là nguyên nhân khiến khách đặt lịch, vì nhóm đầu bảng vốn có thể quan tâm hơn từ đầu. Có mô hình chưa phải là có&nbsp;quyết&nbsp;định.</p>
+<figure class="kb-fig"><img src="/assets/kb/data-science-la-gi/04-data-science-la-gi.webp" srcset="/assets/kb/data-science-la-gi/04-data-science-la-gi-800.webp 800w, /assets/kb/data-science-la-gi/04-data-science-la-gi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Hai lộ trình song song, một bắt đầu từ hạ tầng và thuật toán, một bắt đầu từ quyết định marketing cần hỗ trợ" width="1600" height="900"><figcaption>Bắt đầu từ quyết định marketing thay vì từ hạ tầng hay thuật toán</figcaption></figure>
+<!-- cta:nut -->
+<h2>Quy trình thử data science ở quy mô nhỏ</h2>
+<p>Quy trình thử data science ở quy mô nhỏ gồm bốn bước: chốt quyết định hẹp, kiểm dữ liệu sẵn có, dựng baseline cùng mô hình thử, rồi duyệt, hành động và đo lại. Theo <a href="https://www.ibm.com/docs/sr/spss-modeler/saas?topic=dm-crisp-help-overview">CRISP-DM (quy trình chuẩn khai phá dữ liệu) của IBM</a>, thứ tự các giai đoạn không cố định; <a href="https://learn.microsoft.com/en-us/fabric/data-science/tutorial-data-science-introduction">Microsoft Learn</a> cũng mô tả các bước chạy theo&nbsp;vòng&nbsp;lặp.</p>
+<h3>Bước 1: Chốt quyết định cần hỗ trợ</h3>
+<p>Viết ra một câu hỏi kinh doanh, hành động có thể làm, người duyệt và chỉ số kết quả. Hướng dẫn <a href="https://developers.google.com/machine-learning/managing-ml-projects/success">Measuring success</a> của Google khuyên thống nhất chỉ số thành công trước khi bắt&nbsp;đầu&nbsp;dự&nbsp;án.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> một trang ghi câu hỏi, hành động, người duyệt, chỉ số và mức đối chiếu&nbsp;hiện&nbsp;tại.</p>
+<h3>Bước 2: Kiểm dữ liệu sẵn có</h3>
+<p>Lập danh mục nguồn, kỳ đo, quyền sử dụng, trường thiếu, bản ghi trùng và biến kết quả, tức cột ghi điều cần đo hoặc dự đoán. Dữ liệu không dùng được thì loại khỏi bản&nbsp;thử&nbsp;ngay.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> danh mục dữ liệu dùng được và danh sách khoảng trống cần&nbsp;xử&nbsp;lý.</p>
+<h3>Bước 3: Dựng baseline và mô hình thử</h3>
+<p>Dựng phương án đơn giản như quy tắc hiện hành làm baseline, vì <a href="https://developers.google.com/machine-learning/guides/rules-of-ml/">Rules of Machine Learning</a> của Google coi mô hình đơn giản là mốc đối chiếu cho các mô hình phức tạp hơn. Chỉ giữ mô hình khi nó tạo giá trị bổ sung so với baseline trên cùng&nbsp;kỳ&nbsp;đo.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> bảng so baseline với mô hình thử, kèm sai số và ngưỡng&nbsp;chấp&nbsp;nhận.</p>
+<h3>Bước 4: Duyệt, hành động và đo lại</h3>
+<p>Kết quả tự động mới chỉ là đề xuất, nên người sở hữu quyết định xem giới hạn, duyệt một nhóm thử nhỏ và đặt điều kiện dừng, chẳng hạn dữ liệu thiếu tin cậy hoặc đầu ra không đổi được hành động. Quyền ghi đè nằm ở người, như bài về <a href="/goc-kien-thuc/ai-marketing/human-in-the-loop-la-gi/">vai trò người duyệt trong AI</a> giải thích. Muốn mở rộng thì phải đo&nbsp;lại&nbsp;trước.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> nhật ký hành động, báo cáo đo lại và quyết định mở rộng, giữ nguyên&nbsp;hoặc&nbsp;dừng.</p>
+<figure class="kb-fig"><img src="/assets/kb/data-science-la-gi/05-data-science-la-gi.webp" srcset="/assets/kb/data-science-la-gi/05-data-science-la-gi-800.webp 800w, /assets/kb/data-science-la-gi/05-data-science-la-gi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Vòng bốn bước thử data science nhỏ có mũi tên quay lại bước trước và nhãn điều kiện dừng" width="1600" height="900"><figcaption>Bốn bước thử nhỏ có đầu ra, điều kiện dừng và vòng đo lại</figcaption></figure>
+<!-- cta:late -->
+<h2>Đo hiệu quả data science theo ba tầng</h2>
+<p>Hiệu quả data science cần đo ở ba tầng cùng lúc: chất lượng dữ liệu đầu vào, chất lượng mô hình và kết quả hành động kinh doanh. Tài liệu <a href="https://developers.google.com/machine-learning/managing-ml-projects/success">Measuring success</a> của Google lưu ý chỉ số mô hình tốt chưa chắc kéo theo chỉ số kinh doanh tốt, nên một tầng đẹp chưa đủ để kết luận. Bảng sau nối từng tầng với chỉ số theo dõi và điều kiện đọc&nbsp;kết&nbsp;quả:</p>
+<table><caption>Bảng khung đo ba tầng cho một dự án data science</caption><colgroup><col style="width:24%"><col style="width:38%"><col style="width:38%"></colgroup><thead><tr><th>Tầng đo</th><th>Chỉ số theo dõi</th><th>Điều kiện đọc kết quả</th></tr></thead><tbody><tr><td>Tầng 1:&nbsp;Dữ&nbsp;liệu</td><td>Tỷ lệ trường đủ, bản ghi hợp lệ, độ mới, định nghĩa&nbsp;nhất&nbsp;quán</td><td>So cùng nguồn và kỳ; lệch giữa dữ liệu xây mô hình và dữ liệu vận hành là&nbsp;cảnh&nbsp;báo</td></tr><tr><td>Tầng 2:&nbsp;Mô&nbsp;hình</td><td>Mức cải thiện so với baseline, sai số, độ ổn định theo kỳ, số ca bị&nbsp;ghi&nbsp;đè</td><td>Chỉ có nghĩa khi cùng phạm vi và kỳ với baseline, người duyệt hiểu được&nbsp;đầu&nbsp;ra</td></tr><tr><td>Tầng 3:&nbsp;Kinh&nbsp;doanh</td><td>Tỷ lệ đầu ra được hành động, hành vi đạt chuẩn, chuyển đổi, doanh thu hoặc&nbsp;chi&nbsp;phí</td><td>Cần nhóm so sánh và độ trễ kết quả; thay đổi đồng thời làm khó gán&nbsp;tác&nbsp;động</td></tr></tbody></table>
+<p>Khung ba tầng này giúp tự dựng bộ chỉ số, không phải ngưỡng dùng chung. Độ chính xác của mô hình khác với lợi ích kinh doanh: các nguồn đã mở không nêu mức cải thiện tối thiểu cho mọi doanh nghiệp, nên hãy chốt ngưỡng từ&nbsp;Bước&nbsp;1.</p>
+<figure class="kb-fig"><img src="/assets/kb/data-science-la-gi/06-data-science-la-gi.webp" srcset="/assets/kb/data-science-la-gi/06-data-science-la-gi-800.webp 800w, /assets/kb/data-science-la-gi/06-data-science-la-gi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Ba tầng đo xếp chồng gồm dữ liệu đầu vào, chất lượng mô hình và kết quả kinh doanh" width="1600" height="900"><figcaption>Một tầng đạt chuẩn chưa đủ để kết luận hiệu quả</figcaption></figure>
+<h2>Khi nào chưa nên dùng data science</h2>
+<p>Doanh nghiệp chưa nên đầu tư data science khi chưa có quyết định rõ, dữ liệu thiếu tin cậy, không ai sở hữu hành động hoặc phân tích mô tả đã đủ trả lời bài toán. Khi đó nên sửa dữ liệu, phép đo và quy trình quyết&nbsp;định&nbsp;trước.</p>
+<p>Bốn câu hỏi giúp tự kiểm; câu nào chưa trả lời được bằng có thì sửa trước khi nghĩ tới&nbsp;mô&nbsp;hình:</p>
+<ul><li>Bạn nêu được một hành động cụ thể sẽ làm khi nhận đầu ra&nbsp;hay&nbsp;không?</li><li>Nguồn dữ liệu, định nghĩa trường và quyền sử dụng đã rõ&nbsp;hay&nbsp;chưa?</li><li>Có một người duyệt ngưỡng, xử lý ngoại lệ và chịu trách nhiệm&nbsp;hay&nbsp;không?</li><li>Có baseline và cách đo lại để biết phương án mới tốt hơn&nbsp;hay&nbsp;không?</li></ul>
+<figure class="kb-fig"><img src="/assets/kb/data-science-la-gi/07-data-science-la-gi.webp" srcset="/assets/kb/data-science-la-gi/07-data-science-la-gi-800.webp 800w, /assets/kb/data-science-la-gi/07-data-science-la-gi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Danh sách kiểm bốn câu hỏi có hoặc không giúp quyết định chưa nên dùng data science" width="1600" height="900"><figcaption>Bốn câu hỏi kiểm trước khi đầu tư nhân sự hoặc hạ tầng</figcaption></figure>
+<p>Thiếu người sở hữu quyết định, đầu ra mô hình chỉ là con số không có chủ: khung <a href="https://airc.nist.gov/airmf-resources/airmf/5-sec-core/">AI RMF 1.0 (quản trị rủi ro AI) của NIST</a> năm 2023 coi lãnh đạo tổ chức chịu trách nhiệm về quyết định rủi ro khi triển khai hệ thống AI. Để chọn tác vụ AI hợp từng bài toán, hãy đọc bài về <a href="/goc-kien-thuc/ai-marketing/ung-dung-ai-trong-kinh-doanh/">ứng dụng AI trong&nbsp;kinh&nbsp;doanh</a>.</p>
+<!-- faq -->
+<h2>Kết luận</h2>
+<p>Data science là chu trình biến dữ liệu thành hành động, và giá trị nằm ở bốn mắt xích nối được với nhau: quyết định, dữ liệu, phương pháp, người duyệt. Thiếu một mắt xích thì mô hình chính xác chỉ cho ra con&nbsp;số&nbsp;đẹp.</p>
+<p>Việc nhỏ nên làm trong tuần này là viết ra một quyết định marketing và kiểm xem dữ liệu CRM hay chiến dịch đã trả lời được bao nhiêu phần của nó bằng phân tích mô tả. Khi quyết định lặp lại theo kỳ và đầu ra phải vào kênh marketing đều đặn, bài toán cần khung hoạch định và đo lường&nbsp;đồng&nbsp;bộ.</p>
+<p>Các bài cùng cụm nằm trong <a href="/goc-kien-thuc/ai-marketing/">chuyên mục AI Marketing</a>. Quyết định marketing nào của bạn trong quý này đang cần dữ liệu hỗ trợ mà chưa có&nbsp;người&nbsp;duyệt?</p>
