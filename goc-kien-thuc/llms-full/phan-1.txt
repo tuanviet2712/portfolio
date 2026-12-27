@@ -1,6 +1,219 @@
 # Lê Tuấn Việt: toàn văn Góc kiến thức, phần lưu trữ 1
 
-> Bài đăng từ 29/09/2026 đến 26/11/2026 (105 bài) của Lê Tuấn Việt, Marketing Leader tại TAKI Group. Mỗi bài ghi rõ địa chỉ gốc; khi trích dẫn, hãy dẫn về địa chỉ đó. Bài mới hơn: https://letuanviet.com/llms-full.txt. Hồ sơ tác giả: https://letuanviet.com/llms.txt
+> Bài đăng từ 29/09/2026 đến 26/11/2026 (106 bài) của Lê Tuấn Việt, Marketing Leader tại TAKI Group. Mỗi bài ghi rõ địa chỉ gốc; khi trích dẫn, hãy dẫn về địa chỉ đó. Bài mới hơn: https://letuanviet.com/llms-full.txt. Hồ sơ tác giả: https://letuanviet.com/llms.txt
+
+---
+
+## Gemini Computer Use trên Mac: Google vừa mở gì, ai dùng được?
+
+- URL: https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/gemini-computer-use-tren-mac/
+- Chủ đề: Tin tức và Góc nhìn
+- Tác giả: Lê Tuấn Việt
+- Xuất bản: 2026-11-26; cập nhật: 2026-11-26
+- Tóm tắt: Google mới mở Gemini Computer Use trên Mac cho người dùng đủ điều kiện tại Mỹ. Bài nêu phạm vi, quyền truy cập và việc nên kiểm tra trước khi thử ở Việt Nam.
+
+Google vừa công bố Gemini Computer Use trên Mac vào ngày 19/11/2026, cho phép trợ lý Gemini tự nhấp chuột, gõ chữ và chuyển qua lại giữa các ứng dụng thay người dùng. Đợt đầu chỉ mở bằng tiếng Anh tại Mỹ cho tài khoản cá nhân đủ điều kiện, nên phần lớn người dùng Việt Nam chưa dùng được ngay. Dù vậy, chuyện này đáng đọc vì trí tuệ nhân tạo (AI) không còn chỉ trả lời mà bắt đầu thao tác trực tiếp trên máy, kéo theo câu hỏi ai được cấp quyền vào tệp và tài khoản nào. Tôi là Lê Tuấn Việt, Marketing Leader tại TAKI Group. Trong bài này, tôi tách điều Google đã xác nhận khỏi điều còn là suy luận, chỉ ra ai bị ảnh hưởng trước và những việc có thể kiểm tra an toàn trong lúc chờ tính năng đến Việt Nam.
+
+### Tóm tắt nhanh
+
+- Google công bố Computer Use cho Gemini trên Mac ngày 19/11/2026: Gemini có thể tự nhấp, gõ và chuyển giữa tệp, ứng dụng và website thay người dùng.
+- Đợt đầu chỉ có tiếng Anh tại Mỹ, tài khoản cá nhân từ 18 tuổi, gói Google AI Plus, Pro hoặc Ultra, trên Mac dùng Apple Silicon và macOS Sequoia 15.0 trở lên. Google chưa nêu lộ trình cho Việt Nam.
+- Cửa sổ nền và bước phê duyệt giúp quan sát được thao tác, nhưng Google vẫn cảnh báo về phiên đăng nhập, nội dung lạ trên màn hình và hành động khó hoàn tác.
+- Với đội Marketing, nên thử bằng dữ liệu giả lập, quyền Allow once và một người duyệt có tên; chỉ mở rộng khi kết quả ổn định lại.
+
+### Gemini Computer Use trên Mac có gì mới?
+
+Ngày 19/11/2026, Google công bố Gemini Computer Use trên Mac, khả năng để trợ lý Gemini tự nhấp, gõ và chuyển giữa tệp, ứng dụng và website theo yêu cầu của người dùng. Đợt đầu chỉ mở bằng tiếng Anh tại Mỹ cho tài khoản cá nhân đủ điều kiện, và Google chưa nêu lộ trình cho Việt Nam.
+
+Hai mốc thời gian của sự kiện, lấy từ nguồn gốc của Google, được tách riêng như sau:
+
+- Thời điểm sự kiện: 19/11/2026, theo thông báo của Google về Computer Use trong ứng dụng Gemini cho Mac.
+
+- Ngày đăng nguồn: 19/11/2026, cùng ngày với bài đối chiếu của TechCrunch và nhật ký phát hành Gemini.
+
+#### Gemini Computer Use là gì?
+
+Gemini Computer Use là chế độ để Gemini tự nhấp, gõ và chuyển giữa ứng dụng nhằm hoàn thành tác vụ nhiều bước. 9to5Google ghi nhận trước đó chức năng Task trên Mac chủ yếu truy cập tệp cục bộ cùng các ứng dụng được kết nối, nên khả năng mới mở rộng sang thao tác trực tiếp trên ứng dụng máy tính và website.
+
+Có thể hình dung đây là khác biệt giữa người tư vấn đứng cạnh và người được mượn chuột, bàn phím. Phép so sánh chỉ để tách hai vai trò, không nói gì về độ chính xác của Gemini. Muốn hiểu rõ hơn mức tự chủ ấy, bạn có thể đọc bài về AI agent khác chatbot dành cho doanh nghiệp vừa và nhỏ.
+
+[Hình: Tư vấn và thao tác là hai vai khác nhau, mức rủi ro cũng khác theo]
+
+#### Phạm vi mở đầu của Computer Use
+
+Theo thông báo của Google, đợt mở đầu có ba điều kiện: tài khoản Google cá nhân từ 18 tuổi, gói Google AI Plus, Pro hoặc Ultra, và máy Mac dùng chip Apple Silicon (chip do Apple tự thiết kế) chạy macOS Sequoia 15.0 trở lên. Tính năng chỉ triển khai bằng tiếng Anh tại Mỹ, và TechCrunch đối chiếu cùng phạm vi này.
+
+Điều kiện thương mại của sản phẩm AI cũng đổi theo từng thông báo, như trường hợp Google AI Studio và Cloud Credits, nên cần đọc điều kiện riêng của từng tính năng.
+
+#### Gemini Computer Use có ở Việt Nam không?
+
+Không, ít nhất tính đến ngày 21/11/2026. TechCrunch cho biết Google không nói khi nào mở Computer Use sang thị trường hoặc nền tảng khác, và Trung tâm trợ giúp Gemini ghi tính năng chỉ dành cho tài khoản cá nhân, chưa áp dụng cho tài khoản công việc hoặc trường học.
+
+Ngay tại Mỹ, việc triển khai cũng diễn ra dần. Một biên tập viên của Macworld tải ứng dụng đúng ngày đưa tin vẫn nhận bản cũ chưa có tính năng. Đây chỉ là quan sát đơn lẻ, nhưng khớp với việc Google mô tả đây là đợt triển khai dần.
+
+### Vì sao Gemini Computer Use trên Mac đáng quan tâm?
+
+Gemini Computer Use trên Mac đáng quan tâm vì Gemini mở rộng từ trả lời và xử lý tệp sang trực tiếp thao tác trên nhiều ứng dụng và website. Google tách luồng này vào cửa sổ nền để người dùng theo dõi, nhưng cửa sổ nền không đồng nghĩa với quyền truy cập không có rủi ro. Ở Siri AI tiếng Việt trên iOS 27.3, câu hỏi về quyền truy cập cũng cần xem trước khi bật.
+
+Bảng dưới đây đối chiếu ba tiêu chí giữa AI chỉ tư vấn và AI thao tác trực tiếp trên máy:
+
+Đối chiếu AI chỉ tư vấn với AI thao tác trực tiếp theo ba tiêu chí
+
+| Tiêu chí | AI chỉ tư vấn | AI thao tác và giới hạn |
+| Phạm vi thao tác | Gợi ý các bước, người dùng tự làm trong từng ứng dụng | Tự nhấp và gõ trong ứng dụng, website; chưa có phép đo độ chính xác |
+| Quyền kiểm soát | Người dùng tự bấm nên tự quyết từng thao tác ngay lúc làm | Xem trực tiếp, dừng được, duyệt hành động chính; Always allow bớt hỏi lại |
+| Rủi ro dữ liệu | Dữ liệu chỉ vào công cụ khi người dùng dán hoặc tải lên | Có thể chạm phiên đăng nhập đang mở và nội dung lạ trên màn hình |
+
+Giới hạn khi đọc bảng: cột giữa là mô hình chung của AI chỉ tư vấn, không mô tả riêng sản phẩm nào, còn cột phải dựa trên mô tả của Google, và tài liệu Tasks vẫn xếp khả năng xử lý tác vụ của Gemini vào nhóm thử nghiệm.
+
+#### Gemini trên Mac điều khiển ứng dụng ra sao?
+
+Gemini làm việc trong một cửa sổ nền tách biệt. Theo Google, người dùng có thể xem từng bước trực tiếp, dừng bất kỳ lúc nào và phê duyệt các hành động chính trước khi chúng xảy ra. Nhật ký phát hành thêm rằng Gemini dừng ở bước đăng nhập hoặc thanh toán và có thể xin xác nhận trước hành động nhạy cảm.
+
+Để thao tác được, người dùng phải bật hai quyền trên macOS theo tài liệu trợ giúp: Accessibility (trợ năng) và Screen & System Audio Recording (ghi màn hình và âm thanh hệ thống). Tên hai quyền cho thấy Gemini cần điều khiển thao tác và ghi lại nội dung đang hiện trên màn hình.
+
+#### Quyền truy cập và điểm phê duyệt
+
+Hai mức quyền cần phân biệt theo Trung tâm trợ giúp Gemini: Allow once (cho phép một lần) chỉ duyệt bước hiện tại và Gemini sẽ hỏi lại ở lần sau, còn Always allow (luôn cho phép) áp dụng cho luồng hiện tại và các tác vụ về sau. Với Computer Use, Gemini không hỏi lại quyền ứng dụng cho tới khi người dùng xóa ứng dụng khỏi danh sách cho phép.
+
+Google cho biết một số hành động vẫn cần xác nhận dù đã chọn Always allow, nhưng đó là lớp bảo vệ bổ sung chứ không phải bảo đảm ngăn mọi rủi ro. Ít bị hỏi lại không có nghĩa là ít rủi ro hơn.
+
+### Ai chịu tác động từ Gemini trên Mac?
+
+Người chịu tác động trực tiếp là người dùng Mac tại Mỹ đáp ứng điều kiện tài khoản, thiết bị và gói thuê bao. Với người dùng và đội Marketing tại Việt Nam, tác động hiện nằm ở việc chuẩn bị tiêu chí thử nghiệm, vì Google chưa nêu lộ trình cho thị trường này. Phạm vi tại Việt Nam của Hạn mức ChatGPT và Codex dùng chung chưa được công bố.
+
+Bảng dưới đây xếp ba nhóm theo điều thay đổi và việc cần cân nhắc của từng nhóm:
+
+Ba nhóm chịu tác động từ Gemini Computer Use và việc cần cân nhắc
+
+| Nhóm | Điều thay đổi | Việc cần cân nhắc |
+| Người dùng Mac tại Mỹ | Có thể giao tác vụ nhiều bước cho Gemini nếu đủ gói và thiết bị | Chọn quyền tối thiểu, xem từng bước và tự sao lưu tệp quan trọng |
+| Đội Marketing tại Việt Nam | Chưa có lộ trình chính thức, tài khoản công việc chưa được hỗ trợ | Chưa đổi quy trình, theo dõi thông báo mở rộng của Google |
+| Nhóm phân tích, vận hành | Tác vụ lặp trên bảng tính, báo cáo hoặc ảnh chụp có thể bớt thủ công | Dùng dữ liệu giả lập, không cấp quyền vào tài khoản đang đăng nhập |
+
+Giới hạn khi đọc bảng: đây là cách phân nhóm theo điều kiện Google nêu, không phải khảo sát doanh nghiệp, nên mức tác động thật còn tùy cách từng đội làm việc.
+
+#### Gemini Computer Use cho Marketing
+
+Đội Marketing có nhiều việc lặp giữa tệp, bảng tính và website, như gom số liệu vào báo cáo hoặc chuẩn bị bản nháp nội dung theo mẫu bài viết blog đã chọn. Google mô tả Computer Use ở mức chung là tác vụ nhiều bước trên tệp, ứng dụng và website, và thông báo của Google không kèm số liệu về độ chính xác hay thời gian tiết kiệm.
+
+Vì vậy cần tách ba điều thường bị gộp làm một: Gemini làm được thao tác, thao tác đó đúng, và thao tác đúng tạo ra kết quả kinh doanh. Khả năng làm khác với làm đúng. Cách tách này cũng áp dụng khi đọc một bản demo do người tạo tự công bố: làm được một lần chưa phải là đúng.
+
+### Góc nhìn của Việt về Computer Use trên Mac
+
+Giá trị của Computer Use phụ thuộc vào cách người dùng giới hạn dữ liệu, quyền ứng dụng và điểm duyệt, chứ không phụ thuộc vào việc Gemini làm được bao nhiêu thao tác. Mở quyền quá sớm sẽ làm hậu quả lớn hơn khi Gemini xử lý sai hoặc gặp nội dung độc hại. Hướng đi chuẩn hóa AI, như tiêu chuẩn AI quốc tế, đáng theo dõi khi giao quyền cho AI.
+
+#### Rủi ro AI điều khiển máy tính
+
+Dữ kiện: Theo tài liệu trợ giúp, Gemini có thể truy cập các phiên đăng nhập đang hoạt động trong ứng dụng Mac được cấp quyền, và nội dung không đáng tin ở một ứng dụng có thể điều hướng Gemini làm việc ngoài ý muốn ở ứng dụng khác. Tài liệu Tasks gọi đó là prompt injection (tấn công chèn lệnh) và coi giám sát chủ động của người dùng là biện pháp quan trọng nhất.
+
+Suy luận: Cửa sổ nền chỉ tách không gian thao tác, không ngăn Gemini tiếp xúc với phiên đăng nhập hay nội dung lạ, nên điểm duyệt của con người mới là lớp bảo vệ cuối. Tôi ưu tiên cấp quyền theo từng tác vụ trước, và chỉ cân nhắc quyền lâu dài khi tác vụ đã ổn định, dữ liệu đã giới hạn và thao tác khôi phục được. Khác biệt nằm ở người giữ quyền duyệt.
+
+Dự đoán: Nếu Google mở thêm thị trường hoặc tài khoản công việc, tôi cho rằng câu hỏi quan trọng sẽ chuyển từ việc Gemini làm được gì sang việc ai chịu trách nhiệm duyệt và quyền nào được cấp theo từng tác vụ. Mốc để kiểm lại là thông báo mở rộng kế tiếp của Google, thay đổi về loại tài khoản được hỗ trợ và các kiểm thử độc lập sau triển khai. Cách đọc này cũng áp dụng cho giấy phép vệ tinh AI của SpaceX, nơi cấp phép và triển khai là hai việc khác nhau.
+
+### Người dùng và đội Marketing nên làm gì tiếp theo?
+
+Người dùng và đội Marketing nên bắt đầu bằng môi trường thử nghiệm dùng dữ liệu giả lập, quyền ứng dụng tối thiểu và một người phê duyệt rõ ràng. Chỉ mở rộng khi kết quả ổn định, sai sót khôi phục được và Gemini không chạm vào dữ liệu ngoài phạm vi đã đặt. Trước khi cắt chi phí ảnh quảng cáo, đội nên thử tạo ảnh theo tiêu chí rõ trước.
+
+#### Ai nên dùng Gemini Computer Use?
+
+Ở đợt mở đầu, nhóm phù hợp nhất là người dùng Mac cá nhân tại Mỹ đủ điều kiện, muốn giao việc lặp ít rủi ro và chấp nhận theo dõi từng bước. Với doanh nghiệp tại Việt Nam, câu trả lời hiện là chưa, vì Google chưa mở cho tài khoản công việc hoặc nêu lộ trình cho thị trường này. Về ba đội AI Việt Nam tham gia chung khảo, xem thêm bài giải AI Việt Nam.
+
+Bảng dưới đây xếp ba nhóm tác vụ Marketing theo mức nhạy cảm của dữ liệu, để biết khi nào nên giao và khi nào chưa nên giao:
+
+Ba nhóm tác vụ Marketing theo mức nhạy cảm của dữ liệu và điểm duyệt
+
+| Tác vụ | Mức nhạy cảm dữ liệu | Điểm duyệt và điều kiện dừng |
+| Sắp xếp tệp mẫu | Thấp: dữ liệu giả lập, không chứa thông tin khách hàng | Người duyệt xem danh sách thay đổi, dừng nếu chạm thư mục ngoài phạm vi |
+| Nháp báo cáo từ số liệu giả | Vừa: số liệu có cấu trúc, chưa gắn với tài khoản quảng cáo thật | Đối chiếu từng con số với bảng gốc, dừng nếu Gemini mở tài khoản thật |
+| Tài khoản, thanh toán | Cao: phiên đăng nhập, mã xác thực, dữ liệu khách hàng | Chưa nên giao; tự làm và chỉ dùng AI để soạn hướng dẫn từng bước |
+
+Giới hạn khi đọc bảng: các mức nhạy cảm là gợi ý thử nghiệm của bài này, không phải tiêu chuẩn của Google, nên mỗi doanh nghiệp cần chỉnh theo dữ liệu thực tế.
+
+#### Checklist thử nghiệm an toàn
+
+Năm mục kiểm tra trước khi cho Gemini thao tác gồm:
+
+- Phạm vi dữ liệu: chỉ để Gemini chạm vào thư mục thử, không chạm tệp khách hàng hay tài khoản thật.
+
+- Quyền ứng dụng: chọn Allow once cho từng bước, chưa dùng Always allow ở giai đoạn thử.
+
+- Bản sao lưu: tự sao lưu tệp quan trọng, vì bản sao tạm của Gemini chỉ giữ 24 giờ hoặc tới câu lệnh tiếp theo và không phải lúc nào cũng tạo được.
+
+- Người duyệt: một người có tên ngồi xem trực tiếp, có quyền dừng và chịu trách nhiệm về kết quả.
+
+- Tiêu chí mở rộng: chỉ nới phạm vi khi nhiều lượt thử liên tiếp ổn định và mọi sai sót đều khôi phục được.
+
+Ví dụ: một doanh nghiệp nhỏ tạo thư mục thử chứa bảng số liệu quảng cáo giả lập, có cấu trúc giống báo cáo từ GA4 và GSC, rồi nhờ Gemini gom thành bản nháp báo cáo. Trong ví dụ này, đội chỉ chọn Allow once, một người ngồi xem trực tiếp và đối chiếu từng con số với bảng gốc trước khi cho phép chạm vào tệp hay tài khoản thật.
+
+#### Tín hiệu dừng hoặc mở rộng
+
+Hai tín hiệu dừng nên đặt trước: Gemini mở sai ứng dụng hoặc lấy dữ liệu ngoài phạm vi, và nội dung lạ trên màn hình khiến Gemini đổi hướng. Tín hiệu mở rộng thì nên theo dõi cả hai phía, gồm kết quả thử ổn định của đội và thông báo mở thị trường hoặc loại tài khoản mới từ Google.
+
+### Câu hỏi thường gặp về Gemini Computer Use
+
+#### Dùng Gemini Computer Use có phải trả thêm tiền không?
+
+Có, bạn cần một gói trả phí vì Google chỉ mở cho người đăng ký Google AI Plus, Pro hoặc Ultra. Thông báo của Google không nêu giá riêng cho tính năng này, nên chưa cần mua gói chỉ để thử khi chưa ở phạm vi được hỗ trợ.
+
+#### Đủ điều kiện thì có dùng được ngay không?
+
+Không chắc, vì Google mô tả đây là đợt triển khai dần và một biên tập viên Macworld vẫn nhận bản cũ chưa có tính năng. Hãy kiểm tra phiên bản ứng dụng và mục cài đặt trước khi lên kế hoạch dựa vào nó.
+
+#### Tài khoản công việc có dùng được Gemini Computer Use không?
+
+Không, ở thời điểm này. Tài liệu trợ giúp của Google ghi Computer Use chỉ dành cho tài khoản cá nhân, chưa áp dụng cho tài khoản công việc hoặc trường học. Vì vậy doanh nghiệp chưa nên đưa nó vào quy trình chính thức.
+
+#### Always allow khác Allow once ở điểm nào?
+
+Khác ở thời hạn của quyền. Allow once chỉ cấp quyền cho bước hiện tại và Gemini sẽ hỏi lại lần sau, còn Always allow áp dụng cho các tác vụ về sau. Khi thử nghiệm, nên ưu tiên Allow once để giữ điểm duyệt của con người.
+
+#### Bản sao lưu của Gemini có khôi phục mọi thay đổi không?
+
+Không, vì Google nói Gemini không phải lúc nào cũng tạo được bản sao lưu và một số ứng dụng không hỗ trợ. Bản sao tạm chỉ giữ 24 giờ hoặc tới câu lệnh tiếp theo, nên hãy tự sao lưu tệp quan trọng trước khi giao việc.
+
+#### Khi nào nên dừng ngay một tác vụ của Gemini?
+
+Nên dừng ngay khi Gemini mở sai ứng dụng, lấy dữ liệu ngoài phạm vi hoặc chuẩn bị làm việc khó hoàn tác. Google cho phép xem từng bước trực tiếp và dừng bất kỳ lúc nào; sau đó hãy rà lại tệp đã sửa và quyền đã cấp.
+
+### Kết luận
+
+Computer Use đưa Gemini từ vai người tư vấn sang vai người thao tác, nhưng đợt đầu vẫn giới hạn ở tiếng Anh tại Mỹ, tài khoản cá nhân và quyền do người dùng tự cấp. Điều cần giữ là ranh giới giữa khả năng thao tác và độ tin cậy của kết quả. Cùng hướng này, Microsoft đưa Copilot Code trên Windows 11 vào thử nghiệm cho Windows Insider tại Mỹ và Canada.
+
+Việc nhỏ có thể làm ngay trong tuần này, dù chưa có tính năng trong tay, là liệt kê tác vụ lặp của đội và xếp chúng theo mức nhạy cảm của dữ liệu. Khi tác vụ chạm tới tài khoản quảng cáo, dữ liệu khách hàng hay thanh toán, bài toán đã vượt khỏi một lần thử lẻ và cần khung phân quyền, duyệt và đo lường đồng bộ.
+
+Bài về Anthropic lên sàn Nasdaq bàn thêm về rủi ro phụ thuộc vào một nhà cung cấp AI, và nên theo dõi cùng hệ sinh thái AI của Google. Các bài cùng chủ đề nằm trong chuyên mục Tin tức và Góc nhìn. Đội của bạn đã biết tác vụ nào được giao cho AI và ai là người duyệt chưa?
+
+### Câu hỏi thường gặp
+
+**Dùng Gemini Computer Use có phải trả thêm tiền không?**
+Có, bạn cần một gói trả phí vì Google chỉ mở cho người đăng ký Google AI Plus, Pro hoặc Ultra. Thông báo của Google không nêu giá riêng cho tính năng này, nên chưa cần mua gói chỉ để thử khi chưa ở phạm vi được hỗ trợ.
+
+**Đủ điều kiện thì có dùng được ngay không?**
+Không chắc, vì Google mô tả đây là đợt triển khai dần và một biên tập viên Macworld vẫn nhận bản cũ chưa có tính năng. Hãy kiểm tra phiên bản ứng dụng và mục cài đặt trước khi lên kế hoạch dựa vào nó.
+
+**Tài khoản công việc có dùng được Gemini Computer Use không?**
+Không, ở thời điểm này. Tài liệu trợ giúp của Google ghi Computer Use chỉ dành cho tài khoản cá nhân, chưa áp dụng cho tài khoản công việc hoặc trường học. Vì vậy doanh nghiệp chưa nên đưa nó vào quy trình chính thức.
+
+**Always allow khác Allow once ở điểm nào?**
+Khác ở thời hạn của quyền. Allow once chỉ cấp quyền cho bước hiện tại và Gemini sẽ hỏi lại lần sau, còn Always allow áp dụng cho các tác vụ về sau. Khi thử nghiệm, nên ưu tiên Allow once để giữ điểm duyệt của con người.
+
+**Bản sao lưu của Gemini có khôi phục mọi thay đổi không?**
+Không, vì Google nói Gemini không phải lúc nào cũng tạo được bản sao lưu và một số ứng dụng không hỗ trợ. Bản sao tạm chỉ giữ 24 giờ hoặc tới câu lệnh tiếp theo, nên hãy tự sao lưu tệp quan trọng trước khi giao việc.
+
+**Khi nào nên dừng ngay một tác vụ của Gemini?**
+Nên dừng ngay khi Gemini mở sai ứng dụng, lấy dữ liệu ngoài phạm vi hoặc chuẩn bị làm việc khó hoàn tác. Google cho phép xem từng bước trực tiếp và dừng bất kỳ lúc nào; sau đó hãy rà lại tệp đã sửa và quyền đã cấp.
+
+### Nguồn tham khảo
+
+- Google. Let Gemini tackle repetitive chores on your Mac. Thông báo Computer Use ngày 19/11/2026, điều kiện thiết bị, tài khoản, gói đăng ký và phạm vi tiếng Anh tại Mỹ. https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/
+- Google Gemini Apps Help. Use Gemini to work with apps on your Mac. Quyền hệ thống, quyền ứng dụng, bản sao lưu và cảnh báo rủi ro của Computer Use. https://support.google.com/gemini/answer/18956635?hl=en-GB
+- TechCrunch. Google gives Gemini the ability to use your Mac for you. Đối chiếu độc lập ngày công bố, phạm vi Mỹ và việc Google chưa nêu thời điểm mở rộng. https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/
+- Google Gemini. Gemini Apps release updates and improvements. Nhật ký phát hành ngày 19/11/2026 và cơ chế dừng ở bước đăng nhập, thanh toán. https://gemini.google/release-notes/
+- Google Gemini Apps Help. Manage browser and app permissions for tasks in Gemini. Khác biệt giữa Allow once và Always allow. https://support.google.com/gemini/answer/18766567
+- Google Gemini Apps Help. Manage your tasks and workflows in Gemini Apps. Tính chất thử nghiệm, prompt injection và vai trò giám sát của người dùng. https://support.google.com/gemini/answer/17094507
+- Macworld. Gemini can now tap into your Mac for app automation. Quan sát về việc triển khai dần của một biên tập viên trong ngày đưa tin. https://www.macworld.com/article/3291400/gemini-can-now-tap-into-your-mac-for-app-automation.html
+- 9to5Google. Gemini app for Mac adds computer use to control desktop apps. Mô tả trạng thái trước đó và cách gọi khả năng mới. https://9to5google.com/2026/11/19/gemini-mac-computer-use/
 
 ---
 
