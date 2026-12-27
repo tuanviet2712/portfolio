@@ -54,9 +54,42 @@
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/spacex-thu-hoi-hai-tang-starship/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/spacex-thu-hoi-hai-tang-starship/1e3351a884/spacex-thu-hoi-hai-tang-starship.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/spacex-thu-hoi-hai-tang-starship/1e3351a884/spacex-thu-hoi-hai-tang-starship/01-spacex-thu-hoi-hai-tang-starship.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/spacex-thu-hoi-hai-tang-starship/1e3351a884/spacex-thu-hoi-hai-tang-starship/02-spacex-thu-hoi-hai-tang-starship.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/spacex-thu-hoi-hai-tang-starship/1e3351a884/spacex-thu-hoi-hai-tang-starship/03-spacex-thu-hoi-hai-tang-starship.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/spacex-thu-hoi-hai-tang-starship/1e3351a884/spacex-thu-hoi-hai-tang-starship/04-spacex-thu-hoi-hai-tang-starship.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/spacex-thu-hoi-hai-tang-starship/1e3351a884/spacex-thu-hoi-hai-tang-starship/05-spacex-thu-hoi-hai-tang-starship.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/spacex-thu-hoi-hai-tang-starship/1e3351a884/spacex-thu-hoi-hai-tang-starship/06-spacex-thu-hoi-hai-tang-starship.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/spacex-thu-hoi-hai-tang-starship/1e3351a884/spacex-thu-hoi-hai-tang-starship/07-spacex-thu-hoi-hai-tang-starship.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/ai-marketing/machine-learning-la-gi-marketing/</loc>
