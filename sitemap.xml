@@ -30,13 +30,13 @@
   <!-- KB:SITEMAP (tạo bởi tools/kb/build-kb.cjs) -->
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/marketing/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -57,6 +57,39 @@
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/marketing/quy-trinh-marketing-6-buoc-cho-doi-ngu-nho/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/quy-trinh-marketing-6-buoc-cho-doi-ngu-nho/0a5b563777/quy-trinh-marketing-6-buoc-cho-doi-ngu-nho.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/quy-trinh-marketing-6-buoc-cho-doi-ngu-nho/0a5b563777/quy-trinh-marketing-6-buoc-cho-doi-ngu-nho/01-quy-trinh-marketing-6-buoc-cho-doi-ngu-nho.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/quy-trinh-marketing-6-buoc-cho-doi-ngu-nho/0a5b563777/quy-trinh-marketing-6-buoc-cho-doi-ngu-nho/02-quy-trinh-marketing-6-buoc-cho-doi-ngu-nho.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/quy-trinh-marketing-6-buoc-cho-doi-ngu-nho/0a5b563777/quy-trinh-marketing-6-buoc-cho-doi-ngu-nho/03-quy-trinh-marketing-6-buoc-cho-doi-ngu-nho.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/quy-trinh-marketing-6-buoc-cho-doi-ngu-nho/0a5b563777/quy-trinh-marketing-6-buoc-cho-doi-ngu-nho/04-quy-trinh-marketing-6-buoc-cho-doi-ngu-nho.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/quy-trinh-marketing-6-buoc-cho-doi-ngu-nho/0a5b563777/quy-trinh-marketing-6-buoc-cho-doi-ngu-nho/05-quy-trinh-marketing-6-buoc-cho-doi-ngu-nho.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/quy-trinh-marketing-6-buoc-cho-doi-ngu-nho/0a5b563777/quy-trinh-marketing-6-buoc-cho-doi-ngu-nho/06-quy-trinh-marketing-6-buoc-cho-doi-ngu-nho.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/quy-trinh-marketing-6-buoc-cho-doi-ngu-nho/0a5b563777/quy-trinh-marketing-6-buoc-cho-doi-ngu-nho/07-quy-trinh-marketing-6-buoc-cho-doi-ngu-nho.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/openai-dung-eim1-chatgpt/</loc>
