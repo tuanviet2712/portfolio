@@ -4,7 +4,283 @@
 
 Tệp này chứa 106 bài mới nhất. Bài cũ hơn nằm ở các phần lưu trữ (đánh số từ bài cũ nhất):
 
-- [Phần 1: 29/09/2026 đến 27/11/2026, 108 bài](https://letuanviet.com/goc-kien-thuc/llms-full/phan-1.txt)
+- [Phần 1: 29/09/2026 đến 27/11/2026, 109 bài](https://letuanviet.com/goc-kien-thuc/llms-full/phan-1.txt)
+
+---
+
+## Ngân sách marketing được tính thế nào khi dữ liệu còn ít?
+
+- URL: https://letuanviet.com/goc-kien-thuc/marketing/ngan-sach-marketing/
+- Chủ đề: Marketing
+- Tác giả: Lê Tuấn Việt
+- Xuất bản: 2026-12-28; cập nhật: 2026-12-28
+- Tóm tắt: Bảng chọn bốn cách tính, mẫu theo hạng mục và khung chẩn đoán giúp doanh nghiệp nhỏ chốt ngân sách marketing và biết lúc nào nên tăng, giảm hay giữ khoản chi.
+
+Ngân sách marketing là kế hoạch nguồn lực cho các hoạt động tiếp thị trong một kỳ, mỗi khoản chi gắn với một mục tiêu. Với doanh nghiệp vừa và nhỏ chưa có nhiều dữ liệu kỳ trước, chọn cách tính cũng là chọn giả định nào được chấp nhận và khi nào phải mở lại con số đã duyệt. Nếu chép tỷ lệ phần trăm doanh thu từ một khảo sát nước ngoài hoặc chia đều tiền cho từng kênh, khoản chi dễ lệch khỏi biên lợi nhuận và năng lực bán hàng thực tế. Tôi là Lê Tuấn Việt, Marketing Leader tại TAKI Group. Trong bài viết này, tôi làm rõ những khoản chi cần tính, điều kiện để chọn từng cách tính và dấu hiệu cho biết khi nào nên tăng, giảm hay giữ nguyên ngân sách.
+
+### Tóm tắt nhanh
+
+- Ngân sách là kế hoạch nguồn lực của cả kỳ, không chỉ tiền chạy quảng cáo; tiền trả nền tảng chỉ là một nhóm chi cạnh nội dung, công cụ, nghiên cứu và nhân sự.
+- Khi dữ liệu còn ít, hãy chọn một cách tính chính theo dữ liệu đang có rồi kiểm tra chéo bằng cách thứ hai, thay vì chép tỷ lệ doanh thu của khảo sát có mẫu khác hẳn.
+- Mỗi khoản chi cần mục tiêu, người phụ trách và giả định đi kèm; chỉ tăng, giảm hay giữ sau khi đối chiếu tương tác, khách đạt chuẩn và kết quả kinh doanh trong cùng một kỳ.
+
+### Ngân sách marketing là gì và gồm những khoản nào?
+
+Ngân sách marketing (marketing budget) là kế hoạch nguồn lực cho các hoạt động marketing trong một kỳ, nối từng khoản chi với mục tiêu, người phụ trách và cách kiểm soát. Phạm vi này rộng hơn tiền mua quảng cáo, vì nội dung, nghiên cứu, công cụ, nhân sự và nhà cung cấp đều nằm trong đó.
+
+Giáo trình Principles of Marketing của OpenStax mô tả phần ngân sách đi kèm kế hoạch như một báo cáo lãi lỗ dự kiến, nên khoản chi chỉ có nghĩa khi đặt cạnh doanh thu và chi phí của cùng kỳ. Với doanh nghiệp vừa và nhỏ (SME, small and medium-sized enterprise), bảng chi vì vậy không nên đứng tách khỏi bảng doanh thu.
+
+[Hình: Mỗi nhóm chi cần gắn với một mục tiêu cụ thể]
+
+Bốn nhóm chi thường gặp trong ngân sách gồm:
+
+- Tiền trả nền tảng: phí quảng cáo, phí sàn và khoản trả cho kênh phân phối.
+
+- Nội dung và sản xuất: chi phí viết, thiết kế, quay dựng và vật phẩm truyền thông.
+
+- Công cụ và nghiên cứu: phần mềm, khảo sát, dữ liệu thị trường và hệ thống đo lường.
+
+- Nhân sự và nhà cung cấp: đội nội bộ, người làm tự do và đơn vị thuê ngoài theo hợp đồng.
+
+Mỗi nhóm cần một mục tiêu đi kèm, vì khoản chi thiếu mục tiêu rất khó giải thích khi duyệt. Chi phí SEO (tối ưu hóa công cụ tìm kiếm) chỉ là một hạng mục trong đó, phần dành riêng cho nó nằm ở bài về ngân sách dự án SEO. Ngân sách năm giữ trần chi, ngân sách quý chia nhịp theo mùa vụ, còn ngân sách tháng kiểm soát dòng tiền.
+
+### Ngân sách quảng cáo khác tổng chi marketing ở đâu?
+
+Ngân sách quảng cáo (advertising budget) là phần tiền dùng để mua và vận hành quảng cáo trong một kỳ, nên chỉ là một bộ phận của tổng nguồn lực marketing. Theo giáo trình OpenStax về kế hoạch quảng cáo, khoản này còn là một thành phần của ngân sách xúc tiến (chi cho truyền thông và bán hàng).
+
+Ba tiêu chí dưới đây tách hai loại ngân sách theo khoản chi, dữ liệu đầu vào và quyết định mà mỗi loại hỗ trợ:
+
+Đối chiếu tổng nguồn lực marketing và ngân sách quảng cáo theo ba tiêu chí
+
+| Tiêu chí | Tổng nguồn lực marketing | Ngân sách quảng cáo |
+| Khoản chi bao gồm | Nghiên cứu, nội dung, công cụ, nhân sự, nhà cung cấp và cả tiền mua quảng cáo | Phí mua lượt hiển thị, lượt nhấp hoặc lượt xem trên các nền tảng quảng cáo |
+| Dữ liệu đầu vào | Mục tiêu kinh doanh, biên lợi nhuận, dòng tiền và năng lực bán hàng | Chi phí mỗi hành động, tỷ lệ chuyển đổi và lịch sử kết quả từng kênh |
+| Quyết định hỗ trợ | Ưu tiên mục tiêu và mức đầu tư cho cả kỳ giữa các nhóm chi | Chọn nền tảng, mức giá thầu và nhịp chạy trong từng chiến dịch |
+
+Ranh giới giữa hai khoản còn tùy cách mỗi doanh nghiệp ghi nhận chi phí, nên cần thống nhất định nghĩa trước khi so sánh các kỳ. Tiền quảng cáo không phải là tổng chi.
+
+[Hình: Tiền quảng cáo chỉ là một phần của tổng nguồn lực]
+
+Ngân sách bán hàng phục vụ khâu biến cơ hội thành doanh thu, như hoa hồng, phần mềm quản lý khách hàng và thời gian tư vấn. Marketing tạo cơ hội, bán hàng xử lý cơ hội đó, nên phần chi marketing chỉ thành doanh thu khi bên bán đủ năng lực chốt đơn. Cách chọn loại quảng cáo nằm ở bài về các hình thức quảng cáo.
+
+### Cách tính ngân sách marketing khi ít dữ liệu
+
+Cách tính ngân sách marketing phù hợp phụ thuộc vào dữ liệu đang có và trần dòng tiền, nên không có công thức dùng chung cho doanh nghiệp nhỏ. Khi dữ liệu còn ít, nên chọn một cách tính chính theo mức dữ liệu, rồi dùng cách thứ hai để kiểm tra chéo trước khi trình duyệt.
+
+Bốn cách tính gồm tỷ lệ doanh thu, mục tiêu và nhiệm vụ, tham chiếu đối thủ, cùng giới hạn nguồn lực kèm lập ngân sách từ gốc (zero-based budgeting). Bảng chọn dưới đây xếp chúng theo mức dữ liệu doanh nghiệp đang có:
+
+Bảng chọn bốn cách tính theo mức dữ liệu
+
+| Mức dữ liệu | Cách tính phù hợp | Đánh đổi cần kiểm tra |
+| Doanh thu kỳ trước ổn định | Lấy tỷ lệ doanh thu làm điểm tham chiếu, rồi chỉnh theo mục tiêu kỳ này | Doanh thu chỉ là một biến trong nhiều biến, nên tỷ lệ cũ có thể không còn hợp lý |
+| Có mục tiêu, thiếu lịch sử | Mục tiêu và nhiệm vụ: định giá từng việc cần làm rồi cộng thành tổng chi | Tốn thời gian ước tính, dễ vượt trần nếu chưa đối chiếu với biên lợi nhuận |
+| Thị trường có đối thủ rõ | Tham chiếu đối thủ để thấy khoảng đầu tư, không dùng làm mục tiêu nội bộ | Mức chi của đối thủ thường chỉ là ước đoán và có thể xa mục tiêu của mình |
+| Dòng tiền hẹp, nhiều giả định | Đặt trần theo khả năng chi, rồi để từng khoản chứng minh lý do tồn tại | Cần nhiều dữ liệu và thời gian hơn so với cách tăng giảm từ kỳ trước |
+
+Bảng chỉ giúp chọn cách tính chính chứ không xếp hạng. OpenStax lưu ý doanh thu không nên là căn cứ duy nhất vì nhiều yếu tố cùng ảnh hưởng tới doanh số, còn phương pháp mục tiêu và nhiệm vụ định giá từng công việc rồi cộng thành ngân sách.
+
+[Hình: Một cách tính chính, một cách tính để đối chiếu]
+
+Vậy lấy tỷ lệ của khảo sát nào làm mốc? Không khảo sát nào nên làm mốc chuẩn, vì mức tham chiếu đổi theo mẫu. Gartner khảo sát 402 lãnh đạo marketing từ tháng 2 đến tháng 3/2025 tại Bắc Mỹ, Anh và châu Âu, phần lớn thuộc doanh nghiệp doanh thu trên 1 tỷ USD, ghi nhận ngân sách marketing năm 2025 trung bình bằng 7,7% doanh thu công ty.
+
+The CMO Survey 2025 (khảo sát giám đốc marketing) hỏi 281 lãnh đạo tại doanh nghiệp vì lợi nhuận ở Mỹ từ 21/1 đến 12/2/2025, tỷ lệ phản hồi 13,7%, và ghi nhận chi phí marketing trung bình bằng 9,4% doanh thu, hay 11,4% tổng ngân sách công ty. Hai số không gộp được và không phải chuẩn cho doanh nghiệp nhỏ tại Việt Nam.
+
+Cách làm sai là chép một tỷ lệ từ báo cáo rồi chia đều cho các kênh. Cách làm đúng là kiểm tra bốn điều trước khi chốt: mục tiêu của kỳ, biên lợi nhuận, năng lực bán hàng và dữ liệu kỳ trước.
+
+Tham chiếu đối thủ chỉ nên dùng để thấy khoảng đầu tư, vì OpenStax cảnh báo cách này dễ xa rời mục tiêu nội bộ; nếu đối thủ là người dẫn đầu thị trường, hãy đọc xem họ đang bảo vệ hay mở rộng thị phần.
+
+Zero-based budgeting buộc mỗi khoản có lý do kinh doanh, theo hiệp hội kế toán công chứng ACCA, nhưng tốn nhiều thời gian quản lý hơn, nên hãy áp trước cho hạng mục lớn nhất. Chi theo kế hoạch khác với chi theo quán tính.
+
+### Cách lập ngân sách marketing trong 4 bước
+
+Quy trình lập ngân sách đi theo bốn bước: chốt mục tiêu và giới hạn chi, lập hạng mục kèm giả định, chia quỹ theo độ chắc của dữ liệu, rồi duyệt và theo dõi. Đầu ra của mỗi bước là đầu vào của bước kế tiếp, nên đảo thứ tự sẽ làm con số mất căn cứ.
+
+[Hình: Đầu ra của mỗi bước là đầu vào của bước kế tiếp]
+
+#### Bước 1: Chốt mục tiêu và giới hạn chi
+
+Đầu vào là mục tiêu kinh doanh của kỳ, biên lợi nhuận, dòng tiền và năng lực bán hàng; quyết định cần đưa ra là kết quả nào được ưu tiên trước. Mục tiêu kiểu “tăng nhận diện” khiến mọi khoản chi sau đó đều giải thích được mà không kiểm tra được.
+
+Đầu ra: một đến ba mục tiêu đo được trong kỳ và trần chi tối đa mà dòng tiền cho phép.
+
+#### Bước 2: Lập hạng mục và giả định chi phí
+
+Từ trần chi ở bước 1, ghi cho mỗi mục tiêu công việc, người thực hiện, thời điểm và chi phí, đúng khung chương trình hành động mà OpenStax mô tả. Quyết định ở bước này là việc nào được làm trong kỳ; mỗi dòng cần một giả định đi kèm, chẳng hạn báo giá nhà cung cấp, để biết giả định nào phải mở lại. Bảng chỉ có tên kênh mà thiếu việc và người phụ trách thì chưa dùng được.
+
+Đầu ra: danh mục chi có công việc, người phụ trách, đơn giá và giả định cho từng dòng.
+
+#### Bước 3: Chia quỹ lõi, thử nghiệm, dự phòng
+
+Đầu vào là danh mục chi đã có giả định; quyết định là phần nào vào quỹ lõi cho hoạt động đã có dữ liệu, quỹ thử nghiệm cho giả định chưa kiểm chứng và quỹ dự phòng cho biến động chi phí. Tỷ lệ giữa ba quỹ phụ thuộc độ chắc của dữ liệu và rủi ro dòng tiền, nên tôi không đưa tỷ lệ chung khi chưa có nguồn đo cho doanh nghiệp nhỏ Việt Nam.
+
+Đầu ra: phương án phân bổ ba quỹ, mỗi quỹ ghi điều kiện được mở thêm tiền.
+
+#### Bước 4: Duyệt, theo dõi và điều chỉnh
+
+Đầu vào là phương án phân bổ; quyết định là ai duyệt, kỳ đọc kết quả nào và ngưỡng nào buộc mở lại giả định, chốt trước khi chi khoản đầu tiên. Khi kết quả ra ngoài khoảng mong muốn, OpenStax khuyến nghị tìm nguyên nhân gốc rồi mới điều chỉnh, nên bảng chi cần chủ sở hữu cho từng dòng.
+
+Đầu ra: ngân sách đã duyệt kèm bảng theo dõi, lịch đọc kết quả và người đứng tên từng khoản.
+
+### Mẫu ngân sách marketing theo giai đoạn
+
+Mẫu ngân sách hữu ích khi nối từng hạng mục với căn cứ chi và giới hạn điều chỉnh, thay vì chỉ ghi số tiền theo kênh. Cùng một mẫu có thể tổng hợp theo tháng, quý hoặc năm, miễn là giữ nguyên phạm vi đo và cách phân nhóm chi.
+
+#### Kế hoạch ngân sách marketing theo kỳ
+
+Bảng mẫu có bốn hạng mục; mỗi dòng ghi căn cứ chi và giới hạn điều chỉnh để người duyệt biết khi nào được tự quyết và khi nào phải hỏi lại:
+
+Mẫu bốn hạng mục với căn cứ chi và giới hạn điều chỉnh
+
+| Hạng mục | Căn cứ chi | Giới hạn điều chỉnh |
+| Nghiên cứu, công cụ, nhân sự | Báo giá khảo sát, gói công cụ, công giờ phân tích và hợp đồng hiện hành | Giữ cố định trong kỳ; đổi nhà cung cấp cần người có thẩm quyền ký |
+| Nội dung và sản xuất | Số sản phẩm cần ra theo lịch và đơn giá của từng sản phẩm | Đổi theo nhịp sản xuất, không vượt trần quý khi chưa được duyệt |
+| Quảng cáo trả phí | Mục tiêu khách mới, chi phí mỗi hành động dự kiến và trần từng kênh | Đổi theo ngưỡng đã duyệt, sau khi đọc đủ một kỳ dữ liệu của kênh |
+| Thử nghiệm và dự phòng | Số giả định chưa kiểm chứng và mức biến động chi phí đã quan sát | Chỉ mở khi đạt điều kiện ghi sẵn, không dùng để bù khoản vượt trần |
+
+Bảng không ghi số tiền vì tỷ trọng giữa các hạng mục phụ thuộc mô hình kinh doanh và dữ liệu từng doanh nghiệp; phần số minh họa nằm ở tình huống bên dưới.
+
+[Hình: Mỗi quỹ cần một điều kiện mở khóa ghi sẵn]
+
+Cửa hàng nội thất điều chỉnh khi tỷ lệ chốt giảm
+
+Ví dụ: một cửa hàng nội thất ở Hà Nội đặt kế hoạch quý với doanh thu 600 triệu đồng và trần chi marketing 60 triệu đồng, chia thành quỹ lõi 40 triệu, quỹ thử nghiệm 12 triệu và quỹ dự phòng 8 triệu. Giả định lúc lập là 300 khách đạt chuẩn trong quý, tỷ lệ chốt 10% và giá trị đơn trung bình 20 triệu đồng. Các số này chỉ để tính toán.
+
+130
+Khách đạt chuẩn chỉ sau sáu tuần, so với nhịp kế hoạch đặt ra ban đầu khoảng 138
+
+5%
+Tỷ lệ chốt sau sáu tuần, giả định ban đầu là 10%
+
+5 triệu
+Chuyển quỹ thử nghiệm sang thử kịch bản tư vấn
+
+Sau sáu tuần, trong ví dụ này, lượng khách vẫn sát nhịp kế hoạch nhưng tỷ lệ chốt chỉ còn 5%, nên điểm nghẽn nhiều khả năng nằm ở tư vấn và báo giá hơn là ở nguồn khách. Vì mẫu mới sáu tuần còn nhỏ, kết luận chỉ mang tính điều kiện.
+
+Quyết định trong ví dụ này là giữ nguyên quỹ lõi, tạm dừng mở rộng quảng cáo và dùng 5 triệu từ quỹ thử nghiệm thử một kịch bản tư vấn mới trong hai tuần. Nếu tỷ lệ chốt lên trên 8% thì xét tăng quỹ lõi; nếu vẫn quanh 5% thì mở lại giả định về giá và biên lợi nhuận.
+
+#### Ngân sách marketing cho sản phẩm mới
+
+Sản phẩm mới khác sản phẩm hiện hữu ở chỗ chưa có mốc nền về doanh thu, tỷ lệ chuyển đổi hay chi phí mỗi khách, nên khoản chi phải ưu tiên việc học trước việc bán. OpenStax mô tả kế hoạch marketing sơ bộ nối định vị, giá, phân phối, xúc tiến và ngân sách với mục tiêu ngắn hạn lẫn dài hạn, rồi thử ở số ít cửa hàng hoặc vùng địa lý trước khi mở rộng.
+
+Vì vậy quỹ thử nghiệm của sản phẩm mới thường nặng hơn cho tới khi có mốc nền; hướng lập kế hoạch nằm ở bài chiến lược cho sản phẩm mới. Sản phẩm hiện hữu dựa nhiều hơn vào dữ liệu kỳ trước, nhưng vẫn phải mở lại giả định khi giá, biên lợi nhuận hay năng lực bán hàng đổi.
+
+#### Ai lập, ai duyệt và ai theo dõi
+
+Bốn vai trò tham gia vòng đời của ngân sách gồm:
+
+- Người phụ trách marketing: lập giả định, danh mục chi và đề xuất điều chỉnh.
+
+- Bộ phận thực thi: báo nhu cầu thật, tiến độ và chi phí phát sinh theo đầu việc.
+
+- Tài chính: kiểm tra dòng tiền, phạm vi ghi nhận chi phí và khoản vượt trần.
+
+- Lãnh đạo: duyệt các đánh đổi lớn, ký trần chi và quyết định mở lại giả định.
+
+### Đọc kết quả và điều chỉnh ngân sách thế nào?
+
+Quyết định tăng, giảm hay giữ ngân sách cần đối chiếu ba lớp tín hiệu trong cùng một kỳ: tương tác, hành vi đạt chuẩn và kết quả kinh doanh. Không nên kết luận từ một chỉ số hoặc doanh thu của một kỳ ngắn, vì mỗi chỉ số chỉ trả lời một phần của câu hỏi.
+
+#### CAC, CPL, ROAS và ROI
+
+Bốn chỉ số hay bị đọc lẫn nhau là CAC (chi phí thu hút khách mới), CPL (chi phí mỗi khách hàng tiềm năng), ROAS (doanh thu trên chi quảng cáo) và ROI (lợi nhuận trên tổng chi). Bảng sau ghi cách tính và giới hạn khi đọc từng chỉ số:
+
+Bốn chỉ số đo hiệu quả chi và giới hạn khi đọc
+
+| Chỉ số | Cách tính và nguồn dữ liệu | Giới hạn khi đọc |
+| CAC | Chi bán hàng và marketing chia số khách mới, lấy từ sổ sách và đơn hàng | Phải thống nhất khoản nào được tính; kỳ ngắn làm số biến động mạnh |
+| CPL | Chi phí chia số khách tiềm năng ghi nhận, lấy từ nền tảng và biểu mẫu | Chưa phân biệt khách đạt chuẩn với người chỉ để lại thông tin |
+| ROAS | Giá trị chuyển đổi chia chi quảng cáo, theo bảng thuật ngữ Google Ads | Chỉ là giá trị hệ thống ghi nhận, chưa phải lợi nhuận của doanh nghiệp |
+| ROI | Tổng lợi nhuận chia tổng chi, theo cùng bảng thuật ngữ và số liệu tài chính | Phụ thuộc phạm vi chi phí được tính và độ đầy đủ của dữ liệu lợi nhuận |
+
+ROAS và ROI dùng tử số và mẫu số khác nhau, nên một chiến dịch có ROAS đẹp vẫn có thể chưa có lợi nhuận. Kết quả theo kênh còn đổi khi đổi mô hình phân bổ, theo tài liệu Google Analytics, nên không chỉnh ngân sách từ một báo cáo kênh; hướng dẫn theo dõi chuyển đổi và cách đọc báo cáo Google Analytics giúp dựng lớp đo này trước.
+
+[Hình: Ba lớp tín hiệu cần đọc cùng nhau trước khi đổi ngân sách]
+
+#### Tăng, giảm hay giữ ngân sách
+
+Ba tình huống dưới đây là dấu hiệu hay gặp, kèm nguyên nhân có thể và việc cần kiểm tra trước:
+
+Ba dấu hiệu khi cần tăng, giảm hoặc giữ khoản chi
+
+| Dấu hiệu | Nguyên nhân có thể | Việc kiểm tra trước |
+| Khách tăng, doanh thu đứng | Khách chưa đạt chuẩn hoặc khâu tư vấn xử lý chậm | Tỷ lệ chốt, thời gian phản hồi và định nghĩa khách đạt chuẩn |
+| Chi phí mỗi khách tăng vọt | Giá thầu cạnh tranh hơn, mẫu quảng cáo cũ hoặc lỗi đo lường | Đối chiếu số liệu nền tảng với dữ liệu trang đích và đơn hàng |
+| Doanh thu lệch kế hoạch | Giả định lúc lập đã đổi, như giá, mùa vụ hoặc tỷ lệ chốt | Mở lại giả định bằng số liệu mới trước khi cắt hay tăng chi |
+
+Các nguyên nhân chỉ là giả thuyết cần kiểm tra, vì hai biến cùng đổi chưa chứng minh biến này gây ra biến kia. Tôi ưu tiên giữ nguyên khoản chi và sửa điểm nghẽn trước khi tăng; chỉ tăng khi dữ liệu đủ ổn định, bên bán còn dư sức xử lý và hiệu quả của khoản chi thêm chưa giảm dưới ngưỡng đã ghi.
+
+#### Ba lỗi làm lệch quyết định phân bổ
+
+Ba lỗi hay làm lệch quyết định phân bổ gồm:
+
+- Phân bổ theo thói quen: giữ nguyên tỷ trọng kỳ trước dù mục tiêu đã đổi.
+
+- Đổi ngân sách quá sớm: kết luận từ một kỳ ngắn khi mẫu còn nhỏ và chưa qua hết chu kỳ mua.
+
+- Đánh đồng chỉ số nền tảng với lợi nhuận: ROAS đẹp trong khi biên lợi nhuận hoặc hoàn hủy làm kết quả không tăng.
+
+OpenStax lưu ý khó xác định chính xác quảng cáo, phương tiện hay chiến dịch nào tạo ra phần lợi nhuận được ghi nhận, nên số theo kênh chỉ là tín hiệu chẩn đoán. Khác biệt nằm ở việc chỉ số đó ghi lại lượt nhấp, khách đạt chuẩn hay lợi nhuận.
+
+[Hình: Kiểm tra điều kiện trước khi chọn nhánh tăng, giữ hay giảm]
+
+### Câu hỏi thường gặp về lập ngân sách
+
+#### Doanh nghiệp mới chưa có doanh thu lấy mốc nào?
+
+Doanh nghiệp mới nên lấy mục tiêu, danh sách việc cần làm và trần dòng tiền làm mốc, thay vì áp một tỷ lệ doanh thu chưa tồn tại. Chi phí được ước tính từ báo giá, nguồn lực nội bộ và thử nghiệm quy mô nhỏ, mỗi giả định ghi rõ để thay bằng dữ liệu thật sau kỳ đầu.
+
+#### Có nên tính lương đội marketing vào ngân sách?
+
+Có, nếu doanh nghiệp dùng phạm vi tổng nguồn lực marketing, vì nhân sự là một nhóm chi cùng với nội dung, công cụ và nhà cung cấp. Nếu báo cáo chỉ theo chi phí chiến dịch thì tách lương ra nhưng vẫn ghi ở bảng nguồn lực, miễn là định nghĩa nhất quán giữa các kỳ.
+
+#### Khi nào không nên tăng hoặc cắt ngân sách?
+
+Không nên đổi ngân sách khi chỉ có dữ liệu của một kỳ ngắn, khi đo lường chưa được kiểm tra hoặc khi bên bán chưa đủ sức xử lý thêm khách. Trong các trường hợp đó, thay đổi có thể đến từ lỗi đo, mùa vụ hay điểm nghẽn bán hàng chứ chưa phải từ khoản chi. Hãy sửa điểm nghẽn và đọc thêm một kỳ trước khi quyết định.
+
+#### Ngân sách thử nghiệm hết mà dữ liệu vẫn ít thì sao?
+
+Không nên tự động nạp thêm tiền chỉ để kéo dài thử nghiệm. Hãy kiểm tra độ đúng của đo lường, quy mô mẫu, thông điệp và khả năng xử lý khách trước. Chỉ mở vòng thử mới khi biết dữ liệu nào còn thiếu và quyết định nào dữ liệu đó sẽ hỗ trợ.
+
+#### Vì sao dữ liệu nền tảng quảng cáo lệch số liệu tài chính?
+
+Hai nguồn lệch nhau vì thường dùng cửa sổ thời gian, mô hình phân bổ và định nghĩa doanh thu khác nhau. Hãy đối chiếu mã giao dịch, hoàn hủy, thuế và chiết khấu trước, rồi chọn số liệu tài chính làm chuẩn cho kết quả kinh doanh, còn dữ liệu kênh dùng để chẩn đoán.
+
+### Kết luận
+
+Khi dữ liệu còn ít, ngân sách nên được xem là tập hợp giả định có giới hạn, người chịu trách nhiệm và lịch kiểm tra, không phải một con số đã chốt. Việc nhỏ làm được ngay trong tuần này là xếp số chi của kỳ gần nhất vào bốn hạng mục của bảng mẫu, rồi ghi cạnh mỗi dòng một giả định cùng người phụ trách.
+
+Khi nhiều khoản không còn gắn được với mục tiêu, hoặc số liệu nền tảng và tài chính liên tục lệch nhau, bài toán đã vượt quá việc chỉnh từng điểm lẻ và cần một khung hoạch định, đo lường đồng bộ, như phần nối với kế hoạch marketing tổng thể. Khoản chi lớn nhất của bạn hiện gắn với mục tiêu nào, và ai đứng tên cho con số đó?
+
+Các bài cùng chủ đề nằm trong chuyên mục Marketing của Góc kiến thức.
+
+### Câu hỏi thường gặp
+
+**Doanh nghiệp mới chưa có doanh thu lấy mốc nào?**
+Doanh nghiệp mới nên lấy mục tiêu, danh sách việc cần làm và trần dòng tiền làm mốc, thay vì áp một tỷ lệ doanh thu chưa tồn tại. Chi phí được ước tính từ báo giá, nguồn lực nội bộ và thử nghiệm quy mô nhỏ, mỗi giả định ghi rõ để thay bằng dữ liệu thật sau kỳ đầu.
+
+**Có nên tính lương đội marketing vào ngân sách?**
+Có, nếu doanh nghiệp dùng phạm vi tổng nguồn lực marketing, vì nhân sự là một nhóm chi cùng với nội dung, công cụ và nhà cung cấp. Nếu báo cáo chỉ theo chi phí chiến dịch thì tách lương ra nhưng vẫn ghi ở bảng nguồn lực, miễn là định nghĩa nhất quán giữa các kỳ.
+
+**Khi nào không nên tăng hoặc cắt ngân sách?**
+Không nên đổi ngân sách khi chỉ có dữ liệu của một kỳ ngắn, khi đo lường chưa được kiểm tra hoặc khi bên bán chưa đủ sức xử lý thêm khách. Trong các trường hợp đó, thay đổi có thể đến từ lỗi đo, mùa vụ hay điểm nghẽn bán hàng chứ chưa phải từ khoản chi. Hãy sửa điểm nghẽn và đọc thêm một kỳ trước khi quyết định.
+
+**Ngân sách thử nghiệm hết mà dữ liệu vẫn ít thì sao?**
+Không nên tự động nạp thêm tiền chỉ để kéo dài thử nghiệm. Hãy kiểm tra độ đúng của đo lường, quy mô mẫu, thông điệp và khả năng xử lý khách trước. Chỉ mở vòng thử mới khi biết dữ liệu nào còn thiếu và quyết định nào dữ liệu đó sẽ hỗ trợ.
+
+**Vì sao dữ liệu nền tảng quảng cáo lệch số liệu tài chính?**
+Hai nguồn lệch nhau vì thường dùng cửa sổ thời gian, mô hình phân bổ và định nghĩa doanh thu khác nhau. Hãy đối chiếu mã giao dịch, hoàn hủy, thuế và chiết khấu trước, rồi chọn số liệu tài chính làm chuẩn cho kết quả kinh doanh, còn dữ liệu kênh dùng để chẩn đoán.
+
+### Nguồn tham khảo
+
+- OpenStax, Rice University. Purpose and Structure of the Marketing Plan. Ngân sách đi kèm kế hoạch như báo cáo lãi lỗ dự kiến, khung chương trình hành động và phân tích nguyên nhân gốc khi kết quả lệch. https://openstax.org/books/principles-marketing/pages/2-3-purpose-and-structure-of-the-marketing-plan
+- OpenStax, Rice University. Steps in the IMC Planning Process. Phương pháp mục tiêu và nhiệm vụ, giới hạn của căn cứ doanh thu. https://openstax.org/books/principles-marketing/pages/13-4-steps-in-the-imc-planning-process
+- OpenStax, Rice University. Major Decisions in Developing an Advertising Plan. Ngân sách quảng cáo là một bộ phận của ngân sách xúc tiến, giới hạn của tham chiếu đối thủ và của phép đo ROI. https://openstax.org/books/principles-marketing/pages/14-2-major-decisions-in-developing-an-advertising-plan
+- OpenStax, Rice University. Stages of the New Product Development Process. Kế hoạch marketing sơ bộ và thử nghiệm phạm vi giới hạn cho sản phẩm mới. https://openstax.org/books/principles-marketing/pages/10-2-stages-of-the-new-product-development-process
+- Association of Chartered Certified Accountants. All about budgeting, part 4. Zero-based budgeting yêu cầu lý do kinh doanh cho từng khoản và tốn thời gian quản lý hơn. https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/budgeting4.html
+- Gartner. Gartner 2025 CMO Spend Survey. Ngân sách marketing trung bình bằng 7,7% doanh thu trong mẫu 402 lãnh đạo marketing. https://www.gartner.com/en/newsroom/press-releases/2025-05-12-gartner-2025-cmo-spend-survey-reveals-marketing-budgets-have-flatlined-at-seven-percent-of-overall-company-revenue
+- The CMO Survey, Duke University, Deloitte và American Marketing Association. The CMO Survey, Highlights and Insights Report 2025. Chi phí marketing theo doanh thu và theo tổng ngân sách, mẫu 281 lãnh đạo tại Mỹ. https://cmosurvey.org/wp-content/uploads/2025/03/The_CMO_Survey-Highlights_and_Insights_Report-2025.pdf
+- Google Ads Help. Google Ads Glossary. Định nghĩa ROAS dựa trên giá trị chuyển đổi và ROI dựa trên lợi nhuận. https://support.google.com/google-ads/answer/12851704?hl=en
+- Google Analytics Help. How to attribute credit for key events. Kết quả theo kênh thay đổi khi đổi mô hình phân bổ. https://support.google.com/analytics/answer/12958241?hl=en
 
 ---
 
@@ -28618,240 +28894,3 @@ Kiểm tra phạm vi ngày và tiền tệ trước, rồi đến thuế, phí v
 - Meta for Developers. Graph API Reference v27.0: Ad Set. Mức ngân sách minh họa có thể thay đổi và ngân sách ngày tối thiểu khác nhau theo tiền tệ. https://developers.facebook.com/docs/graph-api/reference/ad-campaign
 - Văn phòng Quốc hội. Văn bản hợp nhất 93/VBHN-VPQH về thuế giá trị gia tăng. Thuế suất 10% cho nhóm không thuộc mức riêng và cơ chế giảm 2% đến hết 31/12/2026 cho nhóm đủ điều kiện. https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Integrated-document-93-VBHN-VPQH-2025-Law-on-value-added-tax-681746.aspx
 - Chính phủ Việt Nam. Nghị định 181/2025/NĐ-CP. Phạm vi người nộp thuế là nhà cung cấp nước ngoài kinh doanh trên nền tảng số. https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Nghi-dinh-181-2025-ND-CP-huong-dan-Luat-Thue-gia-tri-gia-tang-646124.aspx?tab=4
-
----
-
-## Gemini tạo ảnh GIF: người dùng Việt Nam đã dùng được chưa?
-
-- URL: https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/gemini-tao-anh-gif/
-- Chủ đề: Tin tức và Góc nhìn
-- Tác giả: Lê Tuấn Việt
-- Xuất bản: 2026-11-27; cập nhật: 2026-11-27
-- Tóm tắt: Google công bố Gemini tạo ảnh GIF ngày 20/11/2026 nhưng danh sách nước hỗ trợ chưa có Việt Nam. Bài chỉ ra điều đã chắc, điều còn lệch và việc cần kiểm tra.
-
-Google đã công bố ngày 20/11/2026 tính năng Gemini tạo ảnh GIF, tức tạo ảnh động ngắn tự phát lặp lại từ mô tả bằng chữ, ảnh hoặc video ngay trong ứng dụng Gemini. Với người dùng Việt Nam, khoảng cách giữa tin ra mắt và công cụ tạo GIF hiện trên tài khoản của mình là chỗ dễ hiểu nhầm nhất, vì Google mở theo từng nước và danh sách trên trang trợ giúp chưa có Việt Nam tính đến 22/11/2026. Hiểu lệch ở đây có hệ quả thật: người ta dễ mất công tìm cách vào một tính năng chưa mở với mình, hoặc tải ảnh người khác lên khi chưa có quyền sử dụng. Tôi là Lê Tuấn Việt, Marketing Leader tại TAKI Group. Trong bài viết này, tôi tách điều Google đã xác nhận khỏi điều còn là suy luận, chỉ ra ai bị ảnh hưởng trước và việc nên kiểm tra trước khi tải bất kỳ tấm ảnh nào lên.
-
-### Tóm tắt nhanh
-
-- Google công bố Gemini tạo ảnh GIF ngày 20/11/2026, nhưng công bố chưa có nghĩa là mọi tài khoản đã dùng được.
-- Danh sách nước trên trang trợ giúp của Google có tám nước và chưa có Việt Nam, tính đến 22/11/2026.
-- Việc có mất tiền hay không còn chưa rõ, vì thông báo và trang trợ giúp của Google chưa khớp nhau về gói miễn phí.
-- Chỉ tải lên ảnh hoặc video bạn có quyền sử dụng, và xem lại cài đặt lịch sử hoạt động của Gemini trước khi gửi tư liệu có dữ liệu cá nhân.
-
-### Gemini tạo ảnh GIF, chuyện gì vừa xảy ra?
-
-Gemini tạo ảnh GIF là tính năng Google công bố ngày 20/11/2026, cho phép tạo GIF (ảnh động ngắn tự phát lặp lại) từ chữ, ảnh hoặc video bằng Gemini Omni 1.2 Flash, mô hình trí tuệ nhân tạo (AI) tạo video của Google. Tính năng mở theo từng nước, và trang trợ giúp chưa nêu Việt Nam.
-
-Hai mốc thời gian của sự kiện, theo các nguồn đã đối chiếu, gồm:
-
-- Thời điểm sự kiện: 20/11/2026, ngày tài khoản Google Gemini đăng bài công bố, theo Digital Trends dẫn lại bài đăng
-
-- Ngày đăng nguồn: 21/11/2026, ngày Digital Trends đăng bài đối chiếu với trang trợ giúp chính thức của Google
-
-Báo Thanh Niên, đăng ngày 22/11/2026, đối chiếu tin này với tài liệu của Google và nêu tám thị trường dùng miễn phí: Mỹ, Nhật Bản, Hàn Quốc, Úc, Canada, Anh, Đức và Pháp.
-
-[Hình: Ba mốc cần tách riêng khi đọc tin về tính năng mới]
-
-#### Gemini tạo GIF có mất tiền không?
-
-Gemini tạo GIF miễn phí hay không thì chưa có câu trả lời chung, vì thông báo và trang trợ giúp của Google chưa khớp nhau. Theo Digital Trends, tài khoản miễn phí được mở tại tám nước, trong khi trang trợ giúp vẫn yêu cầu tài khoản cá nhân có gói Google AI (tên gói đăng ký, theo cách gọi của chính trang đó).
-
-Bảng sau xếp ba nhóm tài khoản theo điều kiện để bạn tự đối chiếu.
-
-Điều kiện dùng Gemini tạo GIF theo ba nhóm tài khoản, tính đến 22/11/2026
-
-| Nhóm tài khoản | Điều kiện theo nguồn | Việc cần lưu ý |
-
-| Gói Google AI cá nhân | Trang trợ giúp yêu cầu gói này cho tài khoản cá nhân, kèm danh sách tám nước | Danh sách nước để tạo GIF trên trang trợ giúp không có Việt Nam |
-
-| Tài khoản miễn phí | Digital Trends và Thanh Niên nêu tám nước; trang trợ giúp vẫn yêu cầu gói | Việt Nam không nằm trong tám nước được nêu, tính đến 22/11/2026 |
-
-| Người dưới 18 tuổi | Trang trợ giúp ghi tính năng chưa dành cho người dưới 18 tuổi | Chưa dùng được, dù ở quốc gia nào trong danh sách |
-
-Google cho biết tính năng đang mở dần theo từng đợt, nên tài khoản đủ điều kiện vẫn có thể chưa thấy công cụ tạo GIF. Bảng dựa trên trang trợ giúp của Google, Digital Trends và Báo Thanh Niên, tính đến 22/11/2026 và có thể đổi khi Google cập nhật.
-
-[Hình: Hai mô tả của Google chưa khớp nhau về gói miễn phí]
-
-#### Việt Nam đã có tên trong danh sách chưa?
-
-Chưa. Trang trợ giúp của Google liệt kê tám nước được hỗ trợ tạo GIF và không có Việt Nam, tính đến 22/11/2026. Google đồng thời cho biết tính năng đang mở dần, nên đây là hiện trạng tại thời điểm này, chưa phải lời từ chối dành cho Việt Nam.
-
-### Vì sao Gemini tạo ảnh GIF đáng quan tâm?
-
-Gemini tạo ảnh GIF đáng quan tâm vì nó đổi cách có được một ảnh động: thay vì tìm GIF có sẵn, bạn mô tả hoặc đưa tư liệu của mình để Gemini tạo bản mới. Lợi ích là chủ động hơn về nội dung; giới hạn nằm ở quyền truy cập, đầu vào và độ dài khoảng ba giây.
-
-Bảng sau đặt hai cách có ảnh động cạnh nhau theo ba tiêu chí.
-
-So sánh tìm GIF có sẵn với nhờ Gemini tạo GIF mới theo ba tiêu chí
-
-| Tiêu chí | Trước | Sau |
-
-| Nguồn ảnh động | Tìm GIF có sẵn rồi chọn bản gần ý mình nhất | Mô tả bằng chữ hoặc đưa tư liệu để Gemini tạo GIF mới |
-
-| Đầu vào | Chủ yếu là từ khóa tìm kiếm, không cần tư liệu riêng | Chữ mô tả, kèm một video và tối đa năm ảnh mỗi lượt |
-
-| Quyền với ảnh | Quyền sử dụng tùy từng GIF và nơi lưu trữ GIF đó | Người tải ảnh lên phải có quyền với ảnh đó, theo Google |
-
-Cột Sau dựa trên trang trợ giúp của Google, tính đến 22/11/2026 và có thể đổi khi tính năng mở rộng.
-
-[Hình: Đầu vào có giới hạn, đầu ra là GIF ngắn tải về dạng tệp .gif]
-
-#### Gemini tạo GIF dài bao lâu và nhận đầu vào nào?
-
-Theo trang trợ giúp của Google, GIF do Gemini tạo dài khoảng ba giây và lặp lại liên tục. Theo hướng dẫn cho máy tính, một lượt tạo có thể kèm một video và tối đa năm ảnh tham chiếu, còn GIF xong được sao chép hoặc tải xuống dạng tệp .gif. Báo Thanh Niên cũng ghi độ dài khoảng ba giây.
-
-#### Gemini Omni 1.2 Flash khác gì tính năng GIF?
-
-Theo bài giới thiệu của Google ngày 05/11/2026, Gemini Omni 1.2 Flash là mô hình tạo video, hỗ trợ video 15 giây và chỉnh sửa qua nhiều lượt trò chuyện. Mốc 15 giây là khả năng của mô hình, chứ không phải độ dài GIF khoảng ba giây.
-
-Nếu muốn đọc thêm tin về AI của Google, trong chuyên mục còn có bài về Cloud Credits trong Google AI Studio (tín dụng Google Cloud) và bài về AI sidebar của Google Search trên máy tính.
-
-### Ai chịu tác động từ Gemini tạo ảnh GIF?
-
-Người dùng bình thường ở các nước được hỗ trợ chịu tác động trước, rồi tới chủ cửa hàng nhỏ và người làm nội dung. Người dùng Việt Nam chưa nên coi tin ra mắt là quyền dùng thật, vì danh sách nước chính thức chưa có Việt Nam.
-
-Bảng sau tách bốn nhóm theo điều thay đổi và việc nên cân nhắc.
-
-Tác động của Gemini tạo GIF theo bốn nhóm người dùng
-
-| Nhóm | Điều thay đổi | Việc cần cân nhắc |
-
-| Người dùng ở nước hỗ trợ | Có thêm cách tạo ảnh động ngay trong Gemini nếu tài khoản đủ điều kiện | Kiểm tra tuổi, loại gói và việc công cụ đã hiện trên tài khoản |
-
-| Người dùng ở Việt Nam | Chưa thấy tên trong danh sách nước của trang trợ giúp, tính đến 22/11/2026 | Theo dõi cập nhật chính thức, không tìm cách vượt giới hạn vùng |
-
-| Người có ảnh làm đầu vào | Ảnh hoặc video tải lên là dữ liệu bạn chia sẻ với Gemini | Cần có quyền với ảnh và xem lại cài đặt lịch sử hoạt động |
-
-| Cửa hàng, người làm nội dung | Có thêm định dạng ảnh động nhanh cho bài đăng và quảng cáo | Rà quyền với ảnh sản phẩm, người mẫu và logo trước khi thử |
-
-Điều kiện về quyền ảnh và dữ liệu trong bảng dựa trên trang trợ giúp và thông báo quyền riêng tư của Gemini, tính đến 22/11/2026.
-
-Cửa hàng định đưa GIF vào quảng cáo nên chuẩn bị cách theo dõi chuyển đổi từ trước, để biết ảnh động có kéo thêm hành động mua hay không.
-
-#### Gemini tạo GIF tại Việt Nam
-
-Tính đến 22/11/2026, trang trợ giúp của Google liệt kê tám nước và chưa có Việt Nam, nên Gemini tạo GIF tại Việt Nam chưa có xác nhận chính thức.
-
-Cách hiểu sai là thấy tin Google ra mắt rồi kết luận tài khoản nào ở Việt Nam cũng dùng được. Cách hiểu đúng là kiểm tra lần lượt quốc gia, độ tuổi, loại gói và việc công cụ đã hiện trên tài khoản. Công bố chưa có nghĩa là đã mở. Bài về Copilot Code Preview trên Windows 11 cho thấy phạm vi công bố hiện chỉ gồm Mỹ và Canada.
-
-[Hình: Tin ra mắt chưa đồng nghĩa với việc công cụ đã hiện trên tài khoản của bạn]
-
-#### Quyền ảnh và dữ liệu khi tải lên
-
-Google yêu cầu bạn có quyền với mọi ảnh tải lên, còn Điều khoản dịch vụ nhắc người tải nội dung phải bảo đảm có quyền cần thiết. Chính sách sử dụng AI tạo sinh (loại AI tạo ra ảnh, video hoặc văn bản mới) cũng cấm vi phạm quyền riêng tư hoặc quyền sở hữu trí tuệ của người khác.
-
-Về dữ liệu, thông báo quyền riêng tư của Gemini, cập nhật ngày 16/11/2026, nêu những gì bạn chia sẻ gồm tệp, video và ảnh. Khi lịch sử hoạt động bật, ảnh hoặc video chia sẻ qua tính năng đính kèm có thể được dùng để cải thiện dịch vụ với sự trợ giúp của người đánh giá. Tài khoản công việc hoặc trường học có thể theo điều khoản khác.
-
-Cửa hàng nhỏ muốn tạo GIF từ ảnh sản phẩm
-Ví dụ: một cửa hàng nhỏ muốn biến ảnh sản phẩm thành GIF. Trong ví dụ này, cửa hàng chỉ nên thử khi tài khoản đủ điều kiện và có quyền với toàn bộ ảnh đầu vào, kể cả ảnh có người. Với ảnh dùng làm ảnh quảng cáo, nên kiểm tra kỹ chữ nhỏ trước khi đăng.
-
-[Hình: Ba câu hỏi nên trả lời trước khi tải ảnh lên]
-
-### Góc nhìn của Việt về Gemini tạo ảnh GIF
-
-Điểm cần làm rõ là sự khác nhau giữa các lớp trong đợt triển khai theo từng nước: tính năng đã được công bố, tài khoản đã đủ điều kiện và công cụ đã hiện thật trên màn hình. Ba lớp này không đồng nghĩa với nhau, và tin tức thường chỉ cho thấy lớp đầu tiên. Cách đọc tương tự áp dụng cho Ảnh tức thì (Instants) trên Messenger: ngày được nhắc trên báo chưa phải thông báo chính thức.
-
-Dữ kiện: Theo trang trợ giúp của Google, Gemini tạo GIF bằng Gemini Omni 1.2 Flash, danh sách nước gồm tám nước và chưa có Việt Nam. Digital Trends ghi nhận thông báo về tài khoản miễn phí và trang trợ giúp chưa khớp nhau về gói.
-
-Suy luận: GIF theo yêu cầu có ích khi bạn cần ảnh động riêng cho nội dung của mình, vì tạo mới linh hoạt hơn chọn bản có sẵn. Tôi ưu tiên kiểm tra quyền với ảnh trước khi thử công cụ, vì chờ thêm thì chỉ mất sự tò mò, còn tải nhầm ảnh người khác thì khó rút lại.
-
-Dự đoán: Nếu Google bổ sung Việt Nam vào danh sách và làm rõ điều kiện gói, tôi cho rằng người dùng trong nước sẽ biết ngay mình thuộc nhóm nào mà không cần đoán qua bài báo. Mốc để kiểm lại là lần cập nhật kế tiếp của trang trợ giúp; chưa có cập nhật đó thì mọi mốc mở tại Việt Nam chỉ là phỏng đoán. Câu hỏi tương tự cũng đặt ra với Siri AI trên iOS 27.3: Apple chưa nêu hạn mức và giá tại Việt Nam.
-
-[Hình: Dữ kiện, suy luận và dự đoán có mức chắc chắn khác nhau]
-
-### Người dùng nên làm gì tiếp theo?
-
-Việc nên làm tiếp theo gồm ba bước: kiểm tra tài khoản và trang trợ giúp trước khi thử, chỉ tải lên tư liệu mình có quyền sử dụng, rồi theo dõi phạm vi chính thức thay vì tìm cách lách giới hạn vùng. Tại Việt Nam, chờ cập nhật của Google là lựa chọn an toàn hơn cả.
-
-#### Kiểm tra quyền truy cập trên tài khoản
-
-Bốn điểm cần đối chiếu trên chính tài khoản của bạn gồm:
-
-- Quốc gia: tên nước của bạn có trong danh sách trên trang trợ giúp của Google không
-
-- Độ tuổi: tính năng chưa dành cho người dưới 18 tuổi
-
-- Gói tài khoản: trang trợ giúp yêu cầu gói Google AI cho tài khoản cá nhân, nên hãy xem thông báo về gói ngay trong ứng dụng
-
-- Công cụ: công cụ tạo GIF đã hiện trên tài khoản chưa, vì Google mở theo từng đợt
-
-#### Cách tạo GIF bằng Gemini với tư liệu có quyền dùng
-
-Khi tài khoản đủ điều kiện, cách tạo GIF bằng Gemini gồm bốn việc dưới đây; giao diện có thể đổi theo từng đợt, nên hãy theo hướng dẫn hiện hành của trang trợ giúp.
-
-- Chọn tư liệu: ảnh hoặc video bạn có quyền dùng, tối đa một video và năm ảnh cho mỗi lượt tạo
-
-- Mô tả GIF: viết điều muốn thấy thật ngắn và cụ thể, vì kết quả chỉ dài khoảng ba giây
-
-- Xem lại kết quả: đối chiếu GIF với điều đã mô tả, và bỏ bản để lộ thông tin cá nhân hoặc hình của người khác khi chưa có sự đồng ý
-
-- Tải về hoặc sao chép: lưu thành tệp .gif trước khi chia sẻ
-
-Chỉ tải lên ảnh hoặc video thuộc quyền của bạn và hỏi ý người xuất hiện trong ảnh. Khi đăng công khai, đừng trình bày nội dung do AI tạo như thể hoàn toàn do con người làm nhằm đánh lừa, vì chính sách của Google cấm cách làm này.
-
-#### Theo dõi phạm vi mở tại Việt Nam
-
-Ba tín hiệu cần theo dõi gồm: Việt Nam xuất hiện trong danh sách nước, Google làm rõ điều kiện gói và công cụ tạo GIF hiện trên tài khoản của bạn. Một bài báo hay bài đăng mạng xã hội chưa đủ để kết luận tài khoản của bạn dùng được. Logic này cũng áp dụng cho đồ chơi tích hợp AI, khi Amazon yêu cầu phê duyệt trước khi bán.
-
-Trong lúc chờ, bạn có thể thử các công cụ AI miễn phí khác theo đúng việc cần làm, miễn là vẫn kiểm tra quyền với tư liệu đầu vào.
-
-[Hình: Ba tín hiệu chính thức cần chờ trước khi kết luận]
-
-### Câu hỏi thường gặp về Gemini tạo GIF
-
-#### Tôi ở Việt Nam, có nên dùng VPN để thử tính năng này không?
-
-Không, tôi không khuyến nghị dùng VPN (mạng riêng ảo) cho việc này. Trang trợ giúp của Google nêu danh sách nước được hỗ trợ, nên chờ Google cập nhật danh sách là lựa chọn ít rủi ro hơn.
-
-#### Đủ điều kiện nhưng chưa thấy công cụ tạo GIF thì sao?
-
-Chờ thêm là lựa chọn hợp lý, vì Google cho biết tính năng đang mở dần theo từng đợt. Hãy đối chiếu lại quốc gia, độ tuổi và loại gói trên trang trợ giúp rồi kiểm tra lại sau; thông báo ngay trên tài khoản là nguồn đúng nhất.
-
-#### Dùng GIF do Gemini tạo để bán hàng có được không?
-
-Việc dùng GIF để bán hàng phụ thuộc vào quyền của bạn với từng ảnh hoặc video đã tải lên, không chỉ vào Gemini. Google nói không nhận quyền sở hữu nội dung nguyên gốc bạn tạo, nhưng điều đó không thay cho quyền với ảnh sản phẩm, người mẫu hay logo của bên khác.
-
-#### Khi nào không nên tải ảnh lên Gemini để tạo GIF?
-
-Không nên tải khi bạn chưa có quyền với ảnh đó, hoặc khi ảnh có người chưa đồng ý hay chứa thông tin cá nhân nhạy cảm. Với lịch sử hoạt động đang bật, ảnh hoặc video chia sẻ có thể được dùng để cải thiện dịch vụ với sự trợ giúp của người đánh giá, nên hãy cân nhắc trước khi gửi.
-
-#### GIF do Gemini tạo có dấu hiệu nhận biết là AI không?
-
-Google nói đầu ra của Gemini Omni 1.2 Flash có dấu chìm SynthID mà mắt thường không nhận ra, nhưng chưa xác nhận riêng cho tệp GIF tải xuống. Khi đăng công khai, đừng trình bày GIF do AI tạo như thể hoàn toàn do con người làm nhằm đánh lừa, vì chính sách của Google cấm điều này.
-
-### Kết luận
-
-Gemini tạo ảnh GIF đã được Google công bố, nhưng việc bạn dùng được hay không còn tùy quốc gia, độ tuổi, loại gói và đợt triển khai. Công bố chưa có nghĩa là đã mở cho mọi tài khoản. Nguyên tắc phân theo độ tuổi cũng thấy ở quy định mạng xã hội dưới 16 tuổi của Anh.
-
-Trong tuần này, việc nhỏ nên làm là mở trang trợ giúp của Gemini, đối chiếu danh sách nước và xem tài khoản của bạn đã có công cụ tạo GIF chưa. Chỉ khi cửa hàng hay đội nội dung định dùng GIF thường xuyên thì mới cần quy tắc chung về quyền ảnh, người duyệt và nơi lưu tư liệu.
-
-Bạn có thể đọc thêm bài Anthropic lên sàn Nasdaq, hoặc xem các tin tương tự ở chuyên mục Tin tức và Góc nhìn.
-
-Nếu bạn định dùng ảnh sản phẩm hay ảnh khách hàng để tạo GIF, bạn đã chắc mình có quyền với từng tấm ảnh chưa?
-
-### Câu hỏi thường gặp
-
-**Tôi ở Việt Nam, có nên dùng VPN để thử tính năng này không?**
-Không, tôi không khuyến nghị dùng VPN (mạng riêng ảo) cho việc này. Trang trợ giúp của Google nêu danh sách nước được hỗ trợ, nên chờ Google cập nhật danh sách là lựa chọn ít rủi ro hơn.
-
-**Đủ điều kiện nhưng chưa thấy công cụ tạo GIF thì sao?**
-Chờ thêm là lựa chọn hợp lý, vì Google cho biết tính năng đang mở dần theo từng đợt. Hãy đối chiếu lại quốc gia, độ tuổi và loại gói trên trang trợ giúp rồi kiểm tra lại sau; thông báo ngay trên tài khoản là nguồn đúng nhất.
-
-**Dùng GIF do Gemini tạo để bán hàng có được không?**
-Việc dùng GIF để bán hàng phụ thuộc vào quyền của bạn với từng ảnh hoặc video đã tải lên, không chỉ vào Gemini. Google nói không nhận quyền sở hữu nội dung nguyên gốc bạn tạo, nhưng điều đó không thay cho quyền với ảnh sản phẩm, người mẫu hay logo của bên khác.
-
-**Khi nào không nên tải ảnh lên Gemini để tạo GIF?**
-Không nên tải khi bạn chưa có quyền với ảnh đó, hoặc khi ảnh có người chưa đồng ý hay chứa thông tin cá nhân nhạy cảm. Với lịch sử hoạt động đang bật, ảnh hoặc video chia sẻ có thể được dùng để cải thiện dịch vụ với sự trợ giúp của người đánh giá, nên hãy cân nhắc trước khi gửi.
-
-**GIF do Gemini tạo có dấu hiệu nhận biết là AI không?**
-Google nói đầu ra của Gemini Omni 1.2 Flash có dấu chìm SynthID mà mắt thường không nhận ra, nhưng chưa xác nhận riêng cho tệp GIF tải xuống. Khi đăng công khai, đừng trình bày GIF do AI tạo như thể hoàn toàn do con người làm nhằm đánh lừa, vì chính sách của Google cấm điều này.
-
-### Nguồn tham khảo
-
-- Google Gemini Apps Help. Generate videos with Gemini Apps. Điều kiện gói, danh sách quốc gia, độ tuổi, độ dài GIF, giới hạn đầu vào và việc triển khai theo từng đợt. https://support.google.com/gemini/answer/16126339?hl=en-GB
-- Digital Trends. Forget searching for GIFs, Gemini can now make its own. Bài đăng ngày 21/11/2026 dẫn thông báo ngày 20/11/2026 của Google Gemini và ghi nhận độ lệch về gói miễn phí. https://www.digitaltrends.com/cool-tech/google-gemini-ai-gif-generation/
-- Báo Thanh Niên. Google tung tính năng mới cho người dùng Gemini miễn phí. Bài đăng ngày 22/11/2026 đối chiếu danh sách tám thị trường và độ dài GIF. https://thanhnien.vn/google-tung-tinh-nang-moi-cho-nguoi-dung-gemini-mien-phi-185261122154912566.htm
-- Google. Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips. Bài giới thiệu mô hình ngày 05/11/2026, khả năng video 15 giây, chỉnh sửa nhiều lượt và dấu chìm SynthID. https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/
-- Google Gemini Apps Help. Gemini Apps Privacy Hub. Thông báo quyền riêng tư cập nhật ngày 16/11/2026 về ảnh, video chia sẻ và việc dùng dữ liệu để cải thiện dịch vụ. https://support.google.com/gemini/answer/13594961?hl=en
-- Google. Generative AI Prohibited Use Policy. Quy định cấm vi phạm quyền riêng tư, quyền sở hữu trí tuệ và xuyên tạc nguồn gốc nội dung do AI tạo. https://policies.google.com/terms/generative-ai/use-policy?hl=en-US
-- Google. Google Terms of Service. Nghĩa vụ bảo đảm quyền cần thiết khi tải nội dung lên dịch vụ của Google và việc Google không nhận quyền sở hữu nội dung nguyên gốc của người dùng. https://policies.google.com/terms?hl=en-US

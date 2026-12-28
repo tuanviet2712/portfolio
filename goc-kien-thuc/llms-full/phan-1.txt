@@ -1,6 +1,243 @@
 # Lê Tuấn Việt: toàn văn Góc kiến thức, phần lưu trữ 1
 
-> Bài đăng từ 29/09/2026 đến 27/11/2026 (108 bài) của Lê Tuấn Việt, Marketing Leader tại TAKI Group. Mỗi bài ghi rõ địa chỉ gốc; khi trích dẫn, hãy dẫn về địa chỉ đó. Bài mới hơn: https://letuanviet.com/llms-full.txt. Hồ sơ tác giả: https://letuanviet.com/llms.txt
+> Bài đăng từ 29/09/2026 đến 27/11/2026 (109 bài) của Lê Tuấn Việt, Marketing Leader tại TAKI Group. Mỗi bài ghi rõ địa chỉ gốc; khi trích dẫn, hãy dẫn về địa chỉ đó. Bài mới hơn: https://letuanviet.com/llms-full.txt. Hồ sơ tác giả: https://letuanviet.com/llms.txt
+
+---
+
+## Gemini tạo ảnh GIF: người dùng Việt Nam đã dùng được chưa?
+
+- URL: https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/gemini-tao-anh-gif/
+- Chủ đề: Tin tức và Góc nhìn
+- Tác giả: Lê Tuấn Việt
+- Xuất bản: 2026-11-27; cập nhật: 2026-11-27
+- Tóm tắt: Google công bố Gemini tạo ảnh GIF ngày 20/11/2026 nhưng danh sách nước hỗ trợ chưa có Việt Nam. Bài chỉ ra điều đã chắc, điều còn lệch và việc cần kiểm tra.
+
+Google đã công bố ngày 20/11/2026 tính năng Gemini tạo ảnh GIF, tức tạo ảnh động ngắn tự phát lặp lại từ mô tả bằng chữ, ảnh hoặc video ngay trong ứng dụng Gemini. Với người dùng Việt Nam, khoảng cách giữa tin ra mắt và công cụ tạo GIF hiện trên tài khoản của mình là chỗ dễ hiểu nhầm nhất, vì Google mở theo từng nước và danh sách trên trang trợ giúp chưa có Việt Nam tính đến 22/11/2026. Hiểu lệch ở đây có hệ quả thật: người ta dễ mất công tìm cách vào một tính năng chưa mở với mình, hoặc tải ảnh người khác lên khi chưa có quyền sử dụng. Tôi là Lê Tuấn Việt, Marketing Leader tại TAKI Group. Trong bài viết này, tôi tách điều Google đã xác nhận khỏi điều còn là suy luận, chỉ ra ai bị ảnh hưởng trước và việc nên kiểm tra trước khi tải bất kỳ tấm ảnh nào lên.
+
+### Tóm tắt nhanh
+
+- Google công bố Gemini tạo ảnh GIF ngày 20/11/2026, nhưng công bố chưa có nghĩa là mọi tài khoản đã dùng được.
+- Danh sách nước trên trang trợ giúp của Google có tám nước và chưa có Việt Nam, tính đến 22/11/2026.
+- Việc có mất tiền hay không còn chưa rõ, vì thông báo và trang trợ giúp của Google chưa khớp nhau về gói miễn phí.
+- Chỉ tải lên ảnh hoặc video bạn có quyền sử dụng, và xem lại cài đặt lịch sử hoạt động của Gemini trước khi gửi tư liệu có dữ liệu cá nhân.
+
+### Gemini tạo ảnh GIF, chuyện gì vừa xảy ra?
+
+Gemini tạo ảnh GIF là tính năng Google công bố ngày 20/11/2026, cho phép tạo GIF (ảnh động ngắn tự phát lặp lại) từ chữ, ảnh hoặc video bằng Gemini Omni 1.2 Flash, mô hình trí tuệ nhân tạo (AI) tạo video của Google. Tính năng mở theo từng nước, và trang trợ giúp chưa nêu Việt Nam.
+
+Hai mốc thời gian của sự kiện, theo các nguồn đã đối chiếu, gồm:
+
+- Thời điểm sự kiện: 20/11/2026, ngày tài khoản Google Gemini đăng bài công bố, theo Digital Trends dẫn lại bài đăng
+
+- Ngày đăng nguồn: 21/11/2026, ngày Digital Trends đăng bài đối chiếu với trang trợ giúp chính thức của Google
+
+Báo Thanh Niên, đăng ngày 22/11/2026, đối chiếu tin này với tài liệu của Google và nêu tám thị trường dùng miễn phí: Mỹ, Nhật Bản, Hàn Quốc, Úc, Canada, Anh, Đức và Pháp.
+
+[Hình: Ba mốc cần tách riêng khi đọc tin về tính năng mới]
+
+#### Gemini tạo GIF có mất tiền không?
+
+Gemini tạo GIF miễn phí hay không thì chưa có câu trả lời chung, vì thông báo và trang trợ giúp của Google chưa khớp nhau. Theo Digital Trends, tài khoản miễn phí được mở tại tám nước, trong khi trang trợ giúp vẫn yêu cầu tài khoản cá nhân có gói Google AI (tên gói đăng ký, theo cách gọi của chính trang đó).
+
+Bảng sau xếp ba nhóm tài khoản theo điều kiện để bạn tự đối chiếu.
+
+Điều kiện dùng Gemini tạo GIF theo ba nhóm tài khoản, tính đến 22/11/2026
+
+| Nhóm tài khoản | Điều kiện theo nguồn | Việc cần lưu ý |
+
+| Gói Google AI cá nhân | Trang trợ giúp yêu cầu gói này cho tài khoản cá nhân, kèm danh sách tám nước | Danh sách nước để tạo GIF trên trang trợ giúp không có Việt Nam |
+
+| Tài khoản miễn phí | Digital Trends và Thanh Niên nêu tám nước; trang trợ giúp vẫn yêu cầu gói | Việt Nam không nằm trong tám nước được nêu, tính đến 22/11/2026 |
+
+| Người dưới 18 tuổi | Trang trợ giúp ghi tính năng chưa dành cho người dưới 18 tuổi | Chưa dùng được, dù ở quốc gia nào trong danh sách |
+
+Google cho biết tính năng đang mở dần theo từng đợt, nên tài khoản đủ điều kiện vẫn có thể chưa thấy công cụ tạo GIF. Bảng dựa trên trang trợ giúp của Google, Digital Trends và Báo Thanh Niên, tính đến 22/11/2026 và có thể đổi khi Google cập nhật.
+
+[Hình: Hai mô tả của Google chưa khớp nhau về gói miễn phí]
+
+#### Việt Nam đã có tên trong danh sách chưa?
+
+Chưa. Trang trợ giúp của Google liệt kê tám nước được hỗ trợ tạo GIF và không có Việt Nam, tính đến 22/11/2026. Google đồng thời cho biết tính năng đang mở dần, nên đây là hiện trạng tại thời điểm này, chưa phải lời từ chối dành cho Việt Nam.
+
+### Vì sao Gemini tạo ảnh GIF đáng quan tâm?
+
+Gemini tạo ảnh GIF đáng quan tâm vì nó đổi cách có được một ảnh động: thay vì tìm GIF có sẵn, bạn mô tả hoặc đưa tư liệu của mình để Gemini tạo bản mới. Lợi ích là chủ động hơn về nội dung; giới hạn nằm ở quyền truy cập, đầu vào và độ dài khoảng ba giây.
+
+Bảng sau đặt hai cách có ảnh động cạnh nhau theo ba tiêu chí.
+
+So sánh tìm GIF có sẵn với nhờ Gemini tạo GIF mới theo ba tiêu chí
+
+| Tiêu chí | Trước | Sau |
+
+| Nguồn ảnh động | Tìm GIF có sẵn rồi chọn bản gần ý mình nhất | Mô tả bằng chữ hoặc đưa tư liệu để Gemini tạo GIF mới |
+
+| Đầu vào | Chủ yếu là từ khóa tìm kiếm, không cần tư liệu riêng | Chữ mô tả, kèm một video và tối đa năm ảnh mỗi lượt |
+
+| Quyền với ảnh | Quyền sử dụng tùy từng GIF và nơi lưu trữ GIF đó | Người tải ảnh lên phải có quyền với ảnh đó, theo Google |
+
+Cột Sau dựa trên trang trợ giúp của Google, tính đến 22/11/2026 và có thể đổi khi tính năng mở rộng.
+
+[Hình: Đầu vào có giới hạn, đầu ra là GIF ngắn tải về dạng tệp .gif]
+
+#### Gemini tạo GIF dài bao lâu và nhận đầu vào nào?
+
+Theo trang trợ giúp của Google, GIF do Gemini tạo dài khoảng ba giây và lặp lại liên tục. Theo hướng dẫn cho máy tính, một lượt tạo có thể kèm một video và tối đa năm ảnh tham chiếu, còn GIF xong được sao chép hoặc tải xuống dạng tệp .gif. Báo Thanh Niên cũng ghi độ dài khoảng ba giây.
+
+#### Gemini Omni 1.2 Flash khác gì tính năng GIF?
+
+Theo bài giới thiệu của Google ngày 05/11/2026, Gemini Omni 1.2 Flash là mô hình tạo video, hỗ trợ video 15 giây và chỉnh sửa qua nhiều lượt trò chuyện. Mốc 15 giây là khả năng của mô hình, chứ không phải độ dài GIF khoảng ba giây.
+
+Nếu muốn đọc thêm tin về AI của Google, trong chuyên mục còn có bài về Cloud Credits trong Google AI Studio (tín dụng Google Cloud) và bài về AI sidebar của Google Search trên máy tính.
+
+### Ai chịu tác động từ Gemini tạo ảnh GIF?
+
+Người dùng bình thường ở các nước được hỗ trợ chịu tác động trước, rồi tới chủ cửa hàng nhỏ và người làm nội dung. Người dùng Việt Nam chưa nên coi tin ra mắt là quyền dùng thật, vì danh sách nước chính thức chưa có Việt Nam.
+
+Bảng sau tách bốn nhóm theo điều thay đổi và việc nên cân nhắc.
+
+Tác động của Gemini tạo GIF theo bốn nhóm người dùng
+
+| Nhóm | Điều thay đổi | Việc cần cân nhắc |
+
+| Người dùng ở nước hỗ trợ | Có thêm cách tạo ảnh động ngay trong Gemini nếu tài khoản đủ điều kiện | Kiểm tra tuổi, loại gói và việc công cụ đã hiện trên tài khoản |
+
+| Người dùng ở Việt Nam | Chưa thấy tên trong danh sách nước của trang trợ giúp, tính đến 22/11/2026 | Theo dõi cập nhật chính thức, không tìm cách vượt giới hạn vùng |
+
+| Người có ảnh làm đầu vào | Ảnh hoặc video tải lên là dữ liệu bạn chia sẻ với Gemini | Cần có quyền với ảnh và xem lại cài đặt lịch sử hoạt động |
+
+| Cửa hàng, người làm nội dung | Có thêm định dạng ảnh động nhanh cho bài đăng và quảng cáo | Rà quyền với ảnh sản phẩm, người mẫu và logo trước khi thử |
+
+Điều kiện về quyền ảnh và dữ liệu trong bảng dựa trên trang trợ giúp và thông báo quyền riêng tư của Gemini, tính đến 22/11/2026.
+
+Cửa hàng định đưa GIF vào quảng cáo nên chuẩn bị cách theo dõi chuyển đổi từ trước, để biết ảnh động có kéo thêm hành động mua hay không.
+
+#### Gemini tạo GIF tại Việt Nam
+
+Tính đến 22/11/2026, trang trợ giúp của Google liệt kê tám nước và chưa có Việt Nam, nên Gemini tạo GIF tại Việt Nam chưa có xác nhận chính thức.
+
+Cách hiểu sai là thấy tin Google ra mắt rồi kết luận tài khoản nào ở Việt Nam cũng dùng được. Cách hiểu đúng là kiểm tra lần lượt quốc gia, độ tuổi, loại gói và việc công cụ đã hiện trên tài khoản. Công bố chưa có nghĩa là đã mở. Bài về Copilot Code Preview trên Windows 11 cho thấy phạm vi công bố hiện chỉ gồm Mỹ và Canada.
+
+[Hình: Tin ra mắt chưa đồng nghĩa với việc công cụ đã hiện trên tài khoản của bạn]
+
+#### Quyền ảnh và dữ liệu khi tải lên
+
+Google yêu cầu bạn có quyền với mọi ảnh tải lên, còn Điều khoản dịch vụ nhắc người tải nội dung phải bảo đảm có quyền cần thiết. Chính sách sử dụng AI tạo sinh (loại AI tạo ra ảnh, video hoặc văn bản mới) cũng cấm vi phạm quyền riêng tư hoặc quyền sở hữu trí tuệ của người khác.
+
+Về dữ liệu, thông báo quyền riêng tư của Gemini, cập nhật ngày 16/11/2026, nêu những gì bạn chia sẻ gồm tệp, video và ảnh. Khi lịch sử hoạt động bật, ảnh hoặc video chia sẻ qua tính năng đính kèm có thể được dùng để cải thiện dịch vụ với sự trợ giúp của người đánh giá. Tài khoản công việc hoặc trường học có thể theo điều khoản khác.
+
+Cửa hàng nhỏ muốn tạo GIF từ ảnh sản phẩm
+Ví dụ: một cửa hàng nhỏ muốn biến ảnh sản phẩm thành GIF. Trong ví dụ này, cửa hàng chỉ nên thử khi tài khoản đủ điều kiện và có quyền với toàn bộ ảnh đầu vào, kể cả ảnh có người. Với ảnh dùng làm ảnh quảng cáo, nên kiểm tra kỹ chữ nhỏ trước khi đăng.
+
+[Hình: Ba câu hỏi nên trả lời trước khi tải ảnh lên]
+
+### Góc nhìn của Việt về Gemini tạo ảnh GIF
+
+Điểm cần làm rõ là sự khác nhau giữa các lớp trong đợt triển khai theo từng nước: tính năng đã được công bố, tài khoản đã đủ điều kiện và công cụ đã hiện thật trên màn hình. Ba lớp này không đồng nghĩa với nhau, và tin tức thường chỉ cho thấy lớp đầu tiên. Cách đọc tương tự áp dụng cho Ảnh tức thì (Instants) trên Messenger: ngày được nhắc trên báo chưa phải thông báo chính thức.
+
+Dữ kiện: Theo trang trợ giúp của Google, Gemini tạo GIF bằng Gemini Omni 1.2 Flash, danh sách nước gồm tám nước và chưa có Việt Nam. Digital Trends ghi nhận thông báo về tài khoản miễn phí và trang trợ giúp chưa khớp nhau về gói.
+
+Suy luận: GIF theo yêu cầu có ích khi bạn cần ảnh động riêng cho nội dung của mình, vì tạo mới linh hoạt hơn chọn bản có sẵn. Tôi ưu tiên kiểm tra quyền với ảnh trước khi thử công cụ, vì chờ thêm thì chỉ mất sự tò mò, còn tải nhầm ảnh người khác thì khó rút lại.
+
+Dự đoán: Nếu Google bổ sung Việt Nam vào danh sách và làm rõ điều kiện gói, tôi cho rằng người dùng trong nước sẽ biết ngay mình thuộc nhóm nào mà không cần đoán qua bài báo. Mốc để kiểm lại là lần cập nhật kế tiếp của trang trợ giúp; chưa có cập nhật đó thì mọi mốc mở tại Việt Nam chỉ là phỏng đoán. Câu hỏi tương tự cũng đặt ra với Siri AI trên iOS 27.3: Apple chưa nêu hạn mức và giá tại Việt Nam.
+
+[Hình: Dữ kiện, suy luận và dự đoán có mức chắc chắn khác nhau]
+
+### Người dùng nên làm gì tiếp theo?
+
+Việc nên làm tiếp theo gồm ba bước: kiểm tra tài khoản và trang trợ giúp trước khi thử, chỉ tải lên tư liệu mình có quyền sử dụng, rồi theo dõi phạm vi chính thức thay vì tìm cách lách giới hạn vùng. Tại Việt Nam, chờ cập nhật của Google là lựa chọn an toàn hơn cả.
+
+#### Kiểm tra quyền truy cập trên tài khoản
+
+Bốn điểm cần đối chiếu trên chính tài khoản của bạn gồm:
+
+- Quốc gia: tên nước của bạn có trong danh sách trên trang trợ giúp của Google không
+
+- Độ tuổi: tính năng chưa dành cho người dưới 18 tuổi
+
+- Gói tài khoản: trang trợ giúp yêu cầu gói Google AI cho tài khoản cá nhân, nên hãy xem thông báo về gói ngay trong ứng dụng
+
+- Công cụ: công cụ tạo GIF đã hiện trên tài khoản chưa, vì Google mở theo từng đợt
+
+#### Cách tạo GIF bằng Gemini với tư liệu có quyền dùng
+
+Khi tài khoản đủ điều kiện, cách tạo GIF bằng Gemini gồm bốn việc dưới đây; giao diện có thể đổi theo từng đợt, nên hãy theo hướng dẫn hiện hành của trang trợ giúp.
+
+- Chọn tư liệu: ảnh hoặc video bạn có quyền dùng, tối đa một video và năm ảnh cho mỗi lượt tạo
+
+- Mô tả GIF: viết điều muốn thấy thật ngắn và cụ thể, vì kết quả chỉ dài khoảng ba giây
+
+- Xem lại kết quả: đối chiếu GIF với điều đã mô tả, và bỏ bản để lộ thông tin cá nhân hoặc hình của người khác khi chưa có sự đồng ý
+
+- Tải về hoặc sao chép: lưu thành tệp .gif trước khi chia sẻ
+
+Chỉ tải lên ảnh hoặc video thuộc quyền của bạn và hỏi ý người xuất hiện trong ảnh. Khi đăng công khai, đừng trình bày nội dung do AI tạo như thể hoàn toàn do con người làm nhằm đánh lừa, vì chính sách của Google cấm cách làm này.
+
+#### Theo dõi phạm vi mở tại Việt Nam
+
+Ba tín hiệu cần theo dõi gồm: Việt Nam xuất hiện trong danh sách nước, Google làm rõ điều kiện gói và công cụ tạo GIF hiện trên tài khoản của bạn. Một bài báo hay bài đăng mạng xã hội chưa đủ để kết luận tài khoản của bạn dùng được. Logic này cũng áp dụng cho đồ chơi tích hợp AI, khi Amazon yêu cầu phê duyệt trước khi bán.
+
+Trong lúc chờ, bạn có thể thử các công cụ AI miễn phí khác theo đúng việc cần làm, miễn là vẫn kiểm tra quyền với tư liệu đầu vào.
+
+[Hình: Ba tín hiệu chính thức cần chờ trước khi kết luận]
+
+### Câu hỏi thường gặp về Gemini tạo GIF
+
+#### Tôi ở Việt Nam, có nên dùng VPN để thử tính năng này không?
+
+Không, tôi không khuyến nghị dùng VPN (mạng riêng ảo) cho việc này. Trang trợ giúp của Google nêu danh sách nước được hỗ trợ, nên chờ Google cập nhật danh sách là lựa chọn ít rủi ro hơn.
+
+#### Đủ điều kiện nhưng chưa thấy công cụ tạo GIF thì sao?
+
+Chờ thêm là lựa chọn hợp lý, vì Google cho biết tính năng đang mở dần theo từng đợt. Hãy đối chiếu lại quốc gia, độ tuổi và loại gói trên trang trợ giúp rồi kiểm tra lại sau; thông báo ngay trên tài khoản là nguồn đúng nhất.
+
+#### Dùng GIF do Gemini tạo để bán hàng có được không?
+
+Việc dùng GIF để bán hàng phụ thuộc vào quyền của bạn với từng ảnh hoặc video đã tải lên, không chỉ vào Gemini. Google nói không nhận quyền sở hữu nội dung nguyên gốc bạn tạo, nhưng điều đó không thay cho quyền với ảnh sản phẩm, người mẫu hay logo của bên khác.
+
+#### Khi nào không nên tải ảnh lên Gemini để tạo GIF?
+
+Không nên tải khi bạn chưa có quyền với ảnh đó, hoặc khi ảnh có người chưa đồng ý hay chứa thông tin cá nhân nhạy cảm. Với lịch sử hoạt động đang bật, ảnh hoặc video chia sẻ có thể được dùng để cải thiện dịch vụ với sự trợ giúp của người đánh giá, nên hãy cân nhắc trước khi gửi.
+
+#### GIF do Gemini tạo có dấu hiệu nhận biết là AI không?
+
+Google nói đầu ra của Gemini Omni 1.2 Flash có dấu chìm SynthID mà mắt thường không nhận ra, nhưng chưa xác nhận riêng cho tệp GIF tải xuống. Khi đăng công khai, đừng trình bày GIF do AI tạo như thể hoàn toàn do con người làm nhằm đánh lừa, vì chính sách của Google cấm điều này.
+
+### Kết luận
+
+Gemini tạo ảnh GIF đã được Google công bố, nhưng việc bạn dùng được hay không còn tùy quốc gia, độ tuổi, loại gói và đợt triển khai. Công bố chưa có nghĩa là đã mở cho mọi tài khoản. Nguyên tắc phân theo độ tuổi cũng thấy ở quy định mạng xã hội dưới 16 tuổi của Anh.
+
+Trong tuần này, việc nhỏ nên làm là mở trang trợ giúp của Gemini, đối chiếu danh sách nước và xem tài khoản của bạn đã có công cụ tạo GIF chưa. Chỉ khi cửa hàng hay đội nội dung định dùng GIF thường xuyên thì mới cần quy tắc chung về quyền ảnh, người duyệt và nơi lưu tư liệu.
+
+Bạn có thể đọc thêm bài Anthropic lên sàn Nasdaq, hoặc xem các tin tương tự ở chuyên mục Tin tức và Góc nhìn.
+
+Nếu bạn định dùng ảnh sản phẩm hay ảnh khách hàng để tạo GIF, bạn đã chắc mình có quyền với từng tấm ảnh chưa?
+
+### Câu hỏi thường gặp
+
+**Tôi ở Việt Nam, có nên dùng VPN để thử tính năng này không?**
+Không, tôi không khuyến nghị dùng VPN (mạng riêng ảo) cho việc này. Trang trợ giúp của Google nêu danh sách nước được hỗ trợ, nên chờ Google cập nhật danh sách là lựa chọn ít rủi ro hơn.
+
+**Đủ điều kiện nhưng chưa thấy công cụ tạo GIF thì sao?**
+Chờ thêm là lựa chọn hợp lý, vì Google cho biết tính năng đang mở dần theo từng đợt. Hãy đối chiếu lại quốc gia, độ tuổi và loại gói trên trang trợ giúp rồi kiểm tra lại sau; thông báo ngay trên tài khoản là nguồn đúng nhất.
+
+**Dùng GIF do Gemini tạo để bán hàng có được không?**
+Việc dùng GIF để bán hàng phụ thuộc vào quyền của bạn với từng ảnh hoặc video đã tải lên, không chỉ vào Gemini. Google nói không nhận quyền sở hữu nội dung nguyên gốc bạn tạo, nhưng điều đó không thay cho quyền với ảnh sản phẩm, người mẫu hay logo của bên khác.
+
+**Khi nào không nên tải ảnh lên Gemini để tạo GIF?**
+Không nên tải khi bạn chưa có quyền với ảnh đó, hoặc khi ảnh có người chưa đồng ý hay chứa thông tin cá nhân nhạy cảm. Với lịch sử hoạt động đang bật, ảnh hoặc video chia sẻ có thể được dùng để cải thiện dịch vụ với sự trợ giúp của người đánh giá, nên hãy cân nhắc trước khi gửi.
+
+**GIF do Gemini tạo có dấu hiệu nhận biết là AI không?**
+Google nói đầu ra của Gemini Omni 1.2 Flash có dấu chìm SynthID mà mắt thường không nhận ra, nhưng chưa xác nhận riêng cho tệp GIF tải xuống. Khi đăng công khai, đừng trình bày GIF do AI tạo như thể hoàn toàn do con người làm nhằm đánh lừa, vì chính sách của Google cấm điều này.
+
+### Nguồn tham khảo
+
+- Google Gemini Apps Help. Generate videos with Gemini Apps. Điều kiện gói, danh sách quốc gia, độ tuổi, độ dài GIF, giới hạn đầu vào và việc triển khai theo từng đợt. https://support.google.com/gemini/answer/16126339?hl=en-GB
+- Digital Trends. Forget searching for GIFs, Gemini can now make its own. Bài đăng ngày 21/11/2026 dẫn thông báo ngày 20/11/2026 của Google Gemini và ghi nhận độ lệch về gói miễn phí. https://www.digitaltrends.com/cool-tech/google-gemini-ai-gif-generation/
+- Báo Thanh Niên. Google tung tính năng mới cho người dùng Gemini miễn phí. Bài đăng ngày 22/11/2026 đối chiếu danh sách tám thị trường và độ dài GIF. https://thanhnien.vn/google-tung-tinh-nang-moi-cho-nguoi-dung-gemini-mien-phi-185261122154912566.htm
+- Google. Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips. Bài giới thiệu mô hình ngày 05/11/2026, khả năng video 15 giây, chỉnh sửa nhiều lượt và dấu chìm SynthID. https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/
+- Google Gemini Apps Help. Gemini Apps Privacy Hub. Thông báo quyền riêng tư cập nhật ngày 16/11/2026 về ảnh, video chia sẻ và việc dùng dữ liệu để cải thiện dịch vụ. https://support.google.com/gemini/answer/13594961?hl=en
+- Google. Generative AI Prohibited Use Policy. Quy định cấm vi phạm quyền riêng tư, quyền sở hữu trí tuệ và xuyên tạc nguồn gốc nội dung do AI tạo. https://policies.google.com/terms/generative-ai/use-policy?hl=en-US
+- Google. Google Terms of Service. Nghĩa vụ bảo đảm quyền cần thiết khi tải nội dung lên dịch vụ của Google và việc Google không nhận quyền sở hữu nội dung nguyên gốc của người dùng. https://policies.google.com/terms?hl=en-US
 
 ---
 
@@ -1830,7 +2067,7 @@ Ví dụ: một phòng khám nha khoa ở Hà Nội cần tìm khách tư vấn 
 
 ### Chi phí chạy quảng cáo TikTok và điều kiện cần
 
-Chi phí chạy quảng cáo TikTok thực tế gồm ngân sách đấu giá trả cho nền tảng cộng với chi phí sản xuất video dọc và nhân sự xử lý chuyển đổi. Để triển khai bền vững, doanh nghiệp cần biên lợi nhuận chịu được biến động tuần đầu, nguồn video đều đặn và khâu phản hồi khách nhanh.
+Chi phí chạy quảng cáo TikTok thực tế gồm ngân sách đấu giá trả cho nền tảng cộng với chi phí sản xuất video dọc và nhân sự xử lý chuyển đổi. Để triển khai bền vững, doanh nghiệp cần biên lợi nhuận chịu được biến động tuần đầu, nguồn video đều đặn và khâu phản hồi khách nhanh. Khi dự toán ngân sách marketing cho khoản này, tách riêng chi phí sản xuất khỏi tiền đấu giá.
 
 #### Cơ chế tính phí CPM, CPC, oCPM, CPV và ngân sách sàn
 
@@ -2622,7 +2859,7 @@ Lỗi thứ tư nằm ngoài công cụ quảng cáo: nạp tiền mua lưu lư�
 
 ### Cách chạy quảng cáo Facebook hiệu quả và đo lường
 
-Để triển khai cách chạy quảng cáo Facebook hiệu quả, doanh nghiệp cần tách bạch ba tầng chỉ số từ tương tác kênh đến doanh thu thực. Đồng thời, người quản lý phải tính đến độ lệch tự nhiên từ cửa sổ quy kết mặc định của nền tảng.
+Để triển khai cách chạy quảng cáo Facebook hiệu quả, doanh nghiệp cần tách bạch ba tầng chỉ số từ tương tác kênh đến doanh thu thực. Đồng thời, người quản lý phải tính đến độ lệch tự nhiên từ cửa sổ quy kết mặc định của nền tảng. Cách phân bổ ngân sách marketing theo ba tầng này giúp tránh nâng vốn quá sớm.
 
 Nhiều đội ngũ thấy CTR (tỷ lệ nhấp chuột) cao đã vội nâng ngân sách, dù CR (tỷ lệ chuyển đổi) và ROAS (tỷ suất doanh thu trên chi phí quảng cáo) đi xuống. Bảng sau chia khung đo lường thành ba tầng gồm Tầng 1 (tương tác), Tầng 2 (khách đạt chuẩn) và Tầng 3 là doanh thu xác nhận:
 
@@ -6288,7 +6525,7 @@ Khi ngân sách hẹp hoặc cần phân bổ nguồn lực cho sản phẩm m�
 
 Quy đổi toàn bộ phạm vi công việc ở Bước 2 thành chi phí trực tiếp bằng cách nhân khối lượng sản lượng bàn giao (số bài viết, số hồ sơ thực thể, số liên kết) với đơn giá từng mục, rồi cộng với số giờ công chuyên môn nhân đơn giá giờ công.
 
-Tại sao không nên áp một công thức chia phần trăm cố định cho mọi dự án? Vì khi website đang bị lỗi chặn thu thập dữ liệu nặng, phần lớn ngân sách quý đầu phải dồn vào giờ công kỹ thuật viên và SEO Leader chứ không phải mua bài viết hàng loạt.
+Tại sao không nên áp một công thức chia phần trăm cố định cho mọi dự án? Vì khi website đang bị lỗi chặn thu thập dữ liệu nặng, phần lớn ngân sách quý đầu phải dồn vào giờ công kỹ thuật viên và SEO Leader chứ không phải mua bài viết hàng loạt. Với dữ liệu còn ít, cách tính ngân sách marketing bắt đầu từ mục tiêu và trần dòng tiền thay vì tỷ lệ cố định.
 
 Đầu ra: Bảng tính chi phí cơ sở tách bạch rõ từng dòng hạng mục theo sản lượng, theo giờ công và chi phí bản quyền công cụ dùng chung.
 
@@ -7577,7 +7814,7 @@ Bên cạnh đó, khi website triển khai CMP (nền tảng quản lý sự đ�
 
 ### Khi nào SME dùng bản miễn phí hay nâng cấp gói 360
 
-Phần lớn doanh nghiệp vừa và nhỏ tại Việt Nam chỉ cần sử dụng tổ hợp công cụ miễn phí gồm Google Ads, Google Analytics 4 bản tiêu chuẩn, Google Tag Manager và Looker Studio vì lưu lượng dữ liệu chưa chạm ngưỡng giới hạn kỹ thuật của gói 360. Việc nâng cấp lên bản trả phí cấp doanh nghiệp chỉ hợp lý khi quy mô sự kiện hàng tháng vượt trần tiêu chuẩn hoặc cần mua quảng cáo lập trình đa sàn.
+Phần lớn doanh nghiệp vừa và nhỏ tại Việt Nam chỉ cần sử dụng tổ hợp công cụ miễn phí gồm Google Ads, Google Analytics 4 bản tiêu chuẩn, Google Tag Manager và Looker Studio vì lưu lượng dữ liệu chưa chạm ngưỡng giới hạn kỹ thuật của gói 360. Việc nâng cấp lên bản trả phí cấp doanh nghiệp chỉ hợp lý khi quy mô sự kiện hàng tháng vượt trần tiêu chuẩn hoặc cần mua quảng cáo lập trình đa sàn. Với dữ liệu còn ít, nên giữ chi phí công cụ ở mức tối thiểu khi lập ngân sách marketing.
 
 Để đánh giá khách quan thời điểm cần nâng cấp, người quản lý phải nhìn vào thông số kỹ thuật thực tế thay vì cảm tính. Theo tài liệu so sánh năm 2026 của Google Analytics Help giữa tài sản GA4 Standard và GA4 360, bản tiêu chuẩn miễn phí cho phép gửi tối đa 25 tham số trên mỗi sự kiện, trong khi bản Analytics 360 nâng giới hạn này lên 100 tham số mỗi sự kiện.
 
