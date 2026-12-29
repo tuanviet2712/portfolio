@@ -262,7 +262,7 @@
       "inLanguage": "vi-VN",
       "articleSection": "AI Marketing",
       "keywords": "agentic workflow là gì, human-in-the-loop, agentic workflow, ai agent workflow, no-code workflow",
-      "wordCount": 4515,
+      "wordCount": 4534,
       "timeRequired": "PT20M",
       "about": [
         {
@@ -692,7 +692,7 @@
 <h2 id="rui-ro-khi-trien-khai-agentic-workflow-la-gi">Rủi ro khi triển khai agentic workflow là gì?</h2>
 <p>Rủi ro khi triển khai agentic workflow gồm bốn nhóm: vòng lặp và chi phí, dữ liệu và quyền công cụ, đầu vào không đáng tin, phản hồi sai đến khách. Rào chắn nên đứng ngoài mô hình: hành động gửi ra ngoài cần điểm duyệt hoặc cơ chế chặn độc lập với quyết định của&nbsp;mô&nbsp;hình.</p>
 <h3 id="chi-phi-api-va-vong-lap-loi">Chi phí API và vòng lặp lỗi</h3>
-<p>Khi thiếu điều kiện dừng, một lỗi lặp lại có thể khiến agent gọi công cụ và API liên tục, đẩy chi phí lên mà không ai hay biết. Vì vậy mỗi lượt chạy cần giới hạn số lần gọi, thời gian và ngân sách; vượt ngưỡng thì ngắt và chuyển người&nbsp;xử&nbsp;lý.</p>
+<p>Khi thiếu điều kiện dừng, một lỗi lặp lại có thể khiến agent gọi công cụ và API liên tục, đẩy chi phí lên mà không ai hay biết. Vì vậy mỗi lượt chạy cần giới hạn số lần gọi, thời gian và ngân sách; vượt ngưỡng thì ngắt và chuyển người&nbsp;xử&nbsp;lý. Mỗi lần gọi công cụ đều thêm <a href="../../../goc-kien-thuc/ai-marketing/token-ai-la-gi-han-muc-thay-doi/">token</a> AI vào lượt chạy, nên chi phí cần được giới hạn.</p>
 <h3 id="du-lieu-crm-va-quyen-truy-cap">Dữ liệu CRM và quyền truy cập</h3>
 <p>Chỉ đưa vào mô hình những trường CRM thật sự cần cho nhiệm vụ. <a href="https://airc.nist.gov/airmf-resources/playbook/measure/" target="_blank" rel="noopener">AI RMF Playbook</a> (NIST, năm 2023) nêu giảm thiểu dữ liệu bằng khử định danh hoặc tổng hợp là một biện pháp hỗ trợ kiểm soát rủi ro riêng tư, nhưng có thể đánh đổi độ chính xác của&nbsp;hệ&nbsp;thống.</p>
 <p>Về quyền, hướng dẫn <a href="https://genai.owasp.org/llm2026/llm032026-excessive-agency/" target="_blank" rel="noopener">Excessive Agency</a> (bản 2026) của OWASP (tổ chức cộng đồng về an toàn phần mềm) quy rủi ro trao quyền quá mức về ba nhóm nguyên nhân: chức năng quá rộng, quyền quá cao và mức tự chủ quá lớn. Khuyến nghị đi kèm là chỉ cấp những công cụ tối thiểu cần cho&nbsp;nhiệm&nbsp;vụ.</p>

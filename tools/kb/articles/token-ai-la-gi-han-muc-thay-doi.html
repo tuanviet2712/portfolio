@@ -1,0 +1,262 @@
+<!--
+  BÀI VIẾT: Token AI được tính thế nào khi prompt, tệp và đầu ra cùng tăng?
+  Tiêu đề: Token AI được tính thế nào khi prompt, tệp và đầu ra cùng tăng?
+  Pillar: AI Marketing (ai-marketing), bài Loop tầng 2 phát triển từ một bài tin tức về hạn mức dùng AI
+  Từ khóa chính: token ai
+  Ý định tìm kiếm: thông tin kết hợp hướng dẫn, hiểu token AI, cách tính đầu vào và đầu ra, vì sao hạn mức dùng thay đổi
+  Nguồn chính: OpenAI Help Center và OpenAI Developers, tài liệu chính thức kiểm tra ngày 20/12/2026
+  Liên kết nội bộ: câu hỏi gói Plus dùng được bao nhiêu, prompt là gì, AI workflow, tác vụ AI nhiều bước, hạ tầng dữ liệu cho AI, chuyên mục AI Marketing
+  Tạo bởi SEO-Agent · bài 01MA9BTD3R3G1KC2H5NJ4DMDBE · bản 2 · bộ não v7
+-->
+<script type="application/json" data-meta>
+{
+  "slug": "token-ai-la-gi-han-muc-thay-doi",
+  "pillar": "ai-marketing",
+  "title": "Token AI được tính thế nào khi prompt, tệp và đầu ra cùng tăng?",
+  "titleHtml": "Token AI được tính thế nào <span class=\"grad\">khi prompt, tệp và đầu ra cùng&nbsp;tăng?</span>",
+  "seoTitle": "Token AI là gì? Cách tính token đầu vào, đầu ra và hạn mức",
+  "description": "Token AI chia văn bản thành các mảnh nhỏ để mô hình xử lý. Bài giúp người làm marketing tách token, cửa sổ ngữ cảnh, hạn mức và ước tính trước một tác vụ.",
+  "excerpt": "Token AI là đơn vị dữ liệu mô hình xử lý ở đầu vào và đầu ra. Bài phân biệt token, cửa sổ ngữ cảnh và hạn mức, chỉ ra một lượt dùng gồm những phần nào và cách đo lại bằng một tác vụ mẫu.",
+  "sapo": "Token AI là đơn vị dữ liệu mà mô hình xử lý ở đầu vào hoặc tạo ra ở đầu ra, có thể là một ký tự, một phần của từ, cả từ hoặc dấu câu tùy bộ mã hóa của từng mô hình. Nếu bạn đo mức dùng bằng số lượt nhắn, một tác vụ gửi tệp dài rồi yêu cầu phân tích sẽ làm hạn mức hao nhanh hơn dự kiến, vì mỗi lượt còn mang theo lịch sử, tài liệu, định nghĩa công cụ và phần suy luận không hiện trên màn hình. Tôi là Lê Tuấn Việt, và khi giao một tác vụ cho AI, tôi ưu tiên chốt đầu ra cần duyệt trước rồi mới tính cần đưa bao nhiêu dữ liệu vào. Nếu bạn thấy cùng một gói nhưng mức dùng mỗi ngày mỗi khác, hãy đọc bảng phân biệt token, cửa sổ ngữ cảnh và hạn mức ở mục thứ hai trước khi tính chuyện đổi\u00a0gói.",
+  "keyword": "token ai",
+  "keywords": [
+    "token ai",
+    "token trong ai là gì",
+    "ai token",
+    "token chatgpt là gì",
+    "giới hạn token là gì",
+    "cửa sổ ngữ cảnh"
+  ],
+  "published": "2026-12-29T17:00:00+07:00",
+  "modified": "2026-12-29T17:00:00+07:00",
+  "cover": {
+    "base": "token-ai-la-gi-han-muc-thay-doi",
+    "alt": "Sơ đồ token AI gồm prompt, tệp, lịch sử và đầu ra được mô hình xử lý trong một lượt dùng",
+    "caption": "Một lượt dùng AI gồm nhiều phần cùng được tính vào token",
+    "kicker": "Token AI",
+    "line": "Đếm đầu vào và đầu ra",
+    "src": "tools/kb/covers/token-ai-la-gi-han-muc-thay-doi.png"
+  },
+  "takeaways": [
+    "Token AI là đơn vị dữ liệu mô hình xử lý, không trùng với từ hay lượt nhắn, nên không có tỷ lệ quy đổi cố định cho tiếng\u00a0Việt.",
+    "Cửa sổ ngữ cảnh là sức chứa của một yêu cầu, còn hạn mức sử dụng là phần tài nguyên tài khoản được dùng trong một kỳ, hai lớp này không suy ra được\u00a0nhau.",
+    "Một lượt dùng gồm prompt, lịch sử, tệp, công cụ và đầu ra, trong đó có phần suy luận không hiện trên màn\u00a0hình.",
+    "Muốn ước tính mức dùng, hãy chốt đầu ra cần duyệt, tách dữ liệu bắt buộc, đếm bằng đúng mô hình rồi đo lại bằng một tác vụ\u00a0mẫu."
+  ],
+  "about": [
+    {
+      "name": "Token AI",
+      "sameAs": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them"
+    },
+    {
+      "name": "Cửa sổ ngữ cảnh",
+      "sameAs": "https://developers.openai.com/api/docs/guides/conversation-state"
+    }
+  ],
+  "mentions": [
+    {
+      "type": "Organization",
+      "name": "OpenAI",
+      "url": "https://openai.com/"
+    },
+    {
+      "type": "Thing",
+      "name": "ChatGPT",
+      "url": "https://chatgpt.com/"
+    },
+    {
+      "type": "Thing",
+      "name": "Responses API",
+      "url": "https://developers.openai.com/api/reference/resources/responses/"
+    },
+    {
+      "type": "Thing",
+      "name": "tiktoken",
+      "url": "https://github.com/openai/tiktoken"
+    },
+    {
+      "type": "Thing",
+      "name": "Prompt caching",
+      "url": "https://developers.openai.com/api/docs/guides/prompt-caching"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Báo cáo thị trường dài nên đưa cả tệp hay chỉ chương liên quan?",
+      "a": "Chỉ nên đưa chương liên quan khi câu hỏi của bạn nằm gọn trong phần đó, vì phần còn lại làm đầu vào dài thêm mà không phục vụ đầu ra cần duyệt. Nên đưa cả tệp khi kết luận phụ thuộc vào đối chiếu giữa các chương hoặc khi bạn chưa biết chương nào liên quan. Hãy chạy thử cả hai cách trên một tác vụ mẫu và ghi lại token đầu vào cùng thời gian duyệt của\u00a0từng\u00a0cách."
+    },
+    {
+      "q": "Vì sao câu trả lời ngắn mà báo cáo vẫn ghi nhiều token?",
+      "a": "Vì số liệu sử dụng tính mọi token mô hình tạo ra, không chỉ phần chữ hiện trên màn hình. Token suy luận, định dạng và cấu trúc thông điệp đều có thể nằm trong số đầu ra, nên đừng ước tính tổng chỉ từ độ dài câu trả lời. Cách chắc hơn là đọc input_tokens, output_tokens và các trường chi tiết sau một tác vụ\u00a0mẫu."
+    },
+    {
+      "q": "Mở hội thoại mới có làm hạn mức ChatGPT được đặt lại không?",
+      "a": "Không, mở hội thoại mới không đặt lại hạn mức của tài khoản. Nó chỉ giúp bỏ phần lịch sử không còn cần cho tác vụ mới khỏi ngữ cảnh. Thời điểm đặt lại phải xem trong Settings, Usage của đúng tài khoản, vì OpenAI hướng dẫn kiểm tra hạn mức còn lại và giờ đặt\u00a0lại\u00a0ở\u00a0đó."
+    },
+    {
+      "q": "Khi nào nên dừng chạy thêm lượt AI và chuyển cho người duyệt?",
+      "a": "Nên dừng và chuyển cho người duyệt khi đầu ra sẽ ảnh hưởng một quyết định lớn như phân bổ ngân sách, khi các nguồn trong tài liệu mâu thuẫn mà chưa ai giải quyết, hoặc khi các lượt sửa liên tiếp vẫn không đạt tiêu chí chấp nhận đã chốt từ đầu. Chạy thêm lượt lúc đó thường chỉ làm tổng token tăng\u00a0thêm."
+    },
+    {
+      "q": "Khi nào không nên kéo dài một hội thoại với AI?",
+      "a": "Không nên kéo dài khi ngữ cảnh cũ không còn phục vụ đầu ra, khi lịch sử chứa dữ liệu nhạy cảm chưa xử lý hoặc khi việc kiểm chứng lịch sử tốn hơn lợi ích giữ lại. Lúc đó hãy mở hội thoại mới, mang theo bản tóm tắt đã được người duyệt và chỉ những dữ kiện cần cho tác vụ kế\u00a0tiếp."
+    }
+  ],
+  "faqTitle": "Câu hỏi thường gặp về token AI",
+  "references": [
+    {
+      "text": "OpenAI Help Center. Understanding and counting tokens. Định nghĩa token và việc số token đổi theo mô hình, bộ mã hóa, ngôn ngữ, kiểm tra ngày 20/12/2026.",
+      "url": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them",
+      "nofollow": false
+    },
+    {
+      "text": "OpenAI Help Center. Understanding ChatGPT and Codex shared usage limits. Hạn mức dùng chung phụ thuộc mô hình và tác vụ, cách xem Usage, cập nhật ngày 19/12/2026.",
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits",
+      "nofollow": false
+    },
+    {
+      "text": "OpenAI Developers. Conversation state. Cửa sổ ngữ cảnh, token đầu vào trong chuỗi phản hồi và giới hạn đầu ra, kiểm tra ngày 20/12/2026.",
+      "url": "https://developers.openai.com/api/docs/guides/conversation-state",
+      "nofollow": false
+    },
+    {
+      "text": "OpenAI Developers. Prompt caching. Tái sử dụng tiền tố prompt và giới hạn của bộ nhớ đệm, kiểm tra ngày 20/12/2026.",
+      "url": "https://developers.openai.com/api/docs/guides/prompt-caching",
+      "nofollow": false
+    },
+    {
+      "text": "OpenAI API Reference. Get input token counts. Điểm cuối đếm token đầu vào của Responses API, kiểm tra ngày 20/12/2026.",
+      "url": "https://developers.openai.com/api/reference/resources/responses/subresources/input_tokens/methods/count",
+      "nofollow": false
+    },
+    {
+      "text": "OpenAI Developers. Counting tokens. Phạm vi đếm của Responses API, token đầu ra gồm phần không hiển thị, giới hạn của tokenizer cục bộ, kiểm tra ngày 20/12/2026.",
+      "url": "https://developers.openai.com/api/docs/guides/token-counting",
+      "nofollow": false
+    },
+    {
+      "text": "OpenAI Developers. Rate limits. Các thước đo rate limit và việc chừa token suy luận khi đặt giới hạn đầu ra, kiểm tra ngày 20/12/2026.",
+      "url": "https://developers.openai.com/api/docs/guides/rate-limits",
+      "nofollow": false
+    },
+    {
+      "text": "OpenAI Help Center. Uploading files, audio, and videos to ChatGPT. Khả năng tải tệp phụ thuộc gói, khu vực, phiên bản và mô hình, kiểm tra ngày 20/12/2026.",
+      "url": "https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt",
+      "nofollow": false
+    },
+    {
+      "text": "OpenAI trên GitHub. tiktoken. Bộ mã hóa BPE mã nguồn mở cho mô hình OpenAI, kiểm tra ngày 20/12/2026.",
+      "url": "https://github.com/openai/tiktoken",
+      "nofollow": false
+    }
+  ],
+  "ctaButtons": [
+    {
+      "text": "Hạn mức AI của đội bạn đang hao ở tác vụ nào?",
+      "label": "Nhắn Zalo cho tôi",
+      "href": "zalo"
+    },
+    {
+      "text": "Muốn xem dự án tôi đã phụ trách?",
+      "label": "Xem dự án",
+      "href": "/#du-an",
+      "style": "ghost"
+    }
+  ],
+  "ctaMid": {
+    "title": "Tác vụ AI của bạn đã đo token chưa?",
+    "text": "Nhắn tôi để rà dữ liệu đầu vào và điểm duyệt"
+  },
+  "ctaLate": {
+    "title": "Xem dự án cố vấn Marketing cho TOMEC",
+    "text": "Đo khách hàng tiềm năng và chi phí mỗi data"
+  },
+  "en": {
+    "title": "How AI tokens are counted when prompts, files and outputs all grow",
+    "excerpt": "An AI token is the unit of data a model processes on input and output. This article separates tokens, context windows and usage limits, shows what one turn contains and explains how to re-measure with a sample task."
+  },
+  "howto": {
+    "name": "Cách kiểm tra token AI trước khi giao việc",
+    "description": "Quy trình bốn bước để ước tính token trước khi giao một tác vụ marketing cho AI: chốt đầu ra cần duyệt, tách dữ liệu bắt buộc, đếm bằng tokenizer và đo lại sau một tác vụ mẫu."
+  },
+  "img_base": "kb/token-ai-la-gi-han-muc-thay-doi/4cb7f634b5/"
+}
+</script>
+<h2>Token AI là gì và được tách thế nào?</h2>
+<p class="kb-def"><strong>Token AI</strong> là đơn vị dữ liệu nhỏ nhất mà mô hình nhận vào hoặc tạo ra trong một lần xử lý. Một token có thể là ký tự, một phần của từ, cả từ hoặc dấu câu, và ranh giới giữa các token phụ thuộc vào tokenizer (bộ mã hóa) cùng mô hình&nbsp;đang&nbsp;dùng.</p>
+<p>Tại thời điểm kiểm tra ngày 20/12/2026, <a href="https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them">tài liệu của OpenAI Help Center</a> ghi rằng token là đơn vị cấu thành văn bản mà mô hình của họ xử lý, và cùng một văn bản có thể ra số token khác nhau tùy mô hình, bộ mã hóa và ngôn ngữ. Vì vậy không có tỷ lệ quy đổi cố định giữa từ tiếng Việt&nbsp;và&nbsp;token.</p>
+<p>Bài này lấy tài liệu OpenAI làm chuẩn, nên các mô tả chỉ áp dụng cho mô hình OpenAI; với nhà cung cấp khác, bạn cần xem tài liệu&nbsp;của&nbsp;họ.</p>
+<figure class="kb-fig"><img src="/assets/kb/token-ai-la-gi-han-muc-thay-doi/01-token-ai-la-gi-han-muc-thay-doi.webp" srcset="/assets/kb/token-ai-la-gi-han-muc-thay-doi/01-token-ai-la-gi-han-muc-thay-doi-800.webp 800w, /assets/kb/token-ai-la-gi-han-muc-thay-doi/01-token-ai-la-gi-han-muc-thay-doi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Một cụm tiếng Việt ngắn được tokenizer chia thành các mảnh nhỏ, khác với số từ và số ký tự" width="1600" height="900"><figcaption>Một cụm chữ có thể được chia thành số mảnh khác với số từ</figcaption></figure>
+<h3>Token trong AI là gì theo cách dễ hiểu</h3>
+<p>Hãy coi token như những mảnh mà mô hình cắt văn bản của bạn thành trước khi đọc. Một câu quảng cáo ngắn có thể thành nhiều mảnh: một từ phổ biến có thể nằm gọn trong một mảnh, còn từ hiếm hoặc từ có dấu có thể bị tách thành nhiều mảnh nhỏ. Số từ, số ký tự và số token vì thế là ba phép đếm&nbsp;khác&nbsp;nhau.</p>
+<h2>Token khác cửa sổ ngữ cảnh và hạn mức ở đâu?</h2>
+<p>Token là đơn vị đo, cửa sổ ngữ cảnh là sức chứa tối đa của một yêu cầu, còn hạn mức sử dụng là lượng tài nguyên tài khoản được dùng trong một kỳ. Ba khái niệm dễ nhầm này giới hạn ba thứ khác nhau, nên một con số của khái niệm này không suy ra được khái&nbsp;niệm&nbsp;kia.</p>
+<p>Bảng sau đối chiếu năm lớp, gồm ba khái niệm trên cùng giới hạn đầu ra và rate limit API (giới hạn tốc độ gọi API), theo điều mỗi lớp giới hạn và cách tự&nbsp;kiểm&nbsp;tra:</p>
+<table><caption>Năm lớp giới hạn của một lượt dùng AI</caption><colgroup><col style="width:24%"><col style="width:38%"><col style="width:38%"></colgroup><thead><tr><th>Khái niệm</th><th>Giới hạn điều gì</th><th>Cách kiểm tra</th></tr></thead><tbody><tr><td>Token</td><td>Đơn vị đo dữ liệu mô hình nhận vào hoặc tạo ra trong một&nbsp;yêu&nbsp;cầu</td><td>Dùng tokenizer hoặc trường usage của đúng mô hình&nbsp;đã&nbsp;chọn</td></tr><tr><td>Cửa sổ&nbsp;ngữ&nbsp;cảnh</td><td>Tổng token một yêu cầu có thể chứa, gồm đầu vào, đầu ra và&nbsp;suy&nbsp;luận</td><td>Xem trang tài liệu của từng mô hình, ghi rõ ngày&nbsp;kiểm&nbsp;tra</td></tr><tr><td>Giới hạn&nbsp;đầu&nbsp;ra</td><td>Số token tối đa mô hình được tạo ra trong một&nbsp;phản&nbsp;hồi</td><td>Đặt tham số giới hạn đầu ra và chừa phần cho token&nbsp;suy&nbsp;luận</td></tr><tr><td>Hạn mức&nbsp;sử&nbsp;dụng</td><td>Lượng tài nguyên tài khoản ChatGPT được dùng trong&nbsp;một&nbsp;kỳ</td><td>Mở Settings, Usage để xem phần trăm còn lại và giờ&nbsp;đặt&nbsp;lại</td></tr><tr><td>Rate limit API</td><td>Số yêu cầu và số token theo thời gian ở cấp tổ chức hoặc&nbsp;dự&nbsp;án</td><td>Đọc trang giới hạn của tổ chức trong tài&nbsp;khoản&nbsp;API</td></tr></tbody></table>
+<p>Giá trị cụ thể của từng lớp thay đổi theo mô hình, gói và đợt triển khai, nên mọi con số phải đọc từ trang chính thức vào đúng ngày&nbsp;bạn&nbsp;dùng.</p>
+<figure class="kb-fig"><img src="/assets/kb/token-ai-la-gi-han-muc-thay-doi/02-token-ai-la-gi-han-muc-thay-doi.webp" srcset="/assets/kb/token-ai-la-gi-han-muc-thay-doi/02-token-ai-la-gi-han-muc-thay-doi-800.webp 800w, /assets/kb/token-ai-la-gi-han-muc-thay-doi/02-token-ai-la-gi-han-muc-thay-doi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Ba lớp token, cửa sổ ngữ cảnh và hạn mức sử dụng đặt cạnh nhau để so sánh điều mỗi lớp giới hạn" width="1600" height="900"><figcaption>Ba lớp giới hạn đo ba thứ khác nhau</figcaption></figure>
+<p>Trường hợp hạn mức của một mô hình tăng lên và câu hỏi <a href="/goc-kien-thuc/tin-tuc-goc-nhin/gpt-6-3-astra-tang-han-muc-3-lan/">gói Plus dùng được bao nhiêu</a> được phân tích riêng trong chuyên mục Tin tức và Góc&nbsp;nhìn.</p>
+<!-- cta:nut -->
+<h2>Token ChatGPT là gì trong một lượt dùng?</h2>
+<p>Token ChatGPT là phần dữ liệu mô hình phải đọc và tạo ra trong một lượt, gồm câu bạn gõ, lịch sử được giữ lại, tệp, định nghĩa công cụ và phần suy luận. Phần nhìn thấy trên màn hình chỉ là một phần của mức dùng thật, nên cùng một câu hỏi ngắn có thể tốn rất&nbsp;khác&nbsp;nhau.</p>
+<p>Một lượt dùng gồm năm&nbsp;phần&nbsp;sau:</p>
+<ul>
+<li>Prompt mới gồm yêu cầu, chỉ dẫn và ví dụ mẫu bạn gửi trong&nbsp;lượt&nbsp;này.</li>
+<li>Lịch sử trò chuyện được giữ lại có thể được đưa lại vào ngữ cảnh của&nbsp;lượt&nbsp;sau.</li>
+<li>Tệp và dữ liệu dán vào là bảng, báo cáo hoặc tài liệu mô hình&nbsp;phải&nbsp;đọc.</li>
+<li>Định nghĩa công cụ và dữ liệu công cụ trả về, chẳng hạn kết quả tìm kiếm hoặc&nbsp;bảng&nbsp;tính.</li>
+<li>Đầu ra và token suy luận, kể cả phần không hiện trong câu trả&nbsp;lời&nbsp;cuối.</li>
+</ul>
+<p>Trong số liệu sử dụng của API, token đầu vào và token đầu ra được tách thành hai nhóm. <a href="https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them">OpenAI Help Center</a> ghi rằng đầu vào, đầu vào lưu đệm và đầu ra có thể có mức giá khác nhau (kiểm tra ngày 20/12/2026). Vì vậy một tác vụ nạp tài liệu dài để lấy bảng tóm tắt ngắn có cơ cấu chi phí khác với một tác vụ viết nhiều bản nháp từ brief ngắn, và bạn cần đọc bảng giá chính thức vào ngày&nbsp;chạy.</p>
+<figure class="kb-fig"><img src="/assets/kb/token-ai-la-gi-han-muc-thay-doi/03-token-ai-la-gi-han-muc-thay-doi.webp" srcset="/assets/kb/token-ai-la-gi-han-muc-thay-doi/03-token-ai-la-gi-han-muc-thay-doi-800.webp 800w, /assets/kb/token-ai-la-gi-han-muc-thay-doi/03-token-ai-la-gi-han-muc-thay-doi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Luồng một lượt dùng AI từ prompt, lịch sử, tệp và công cụ qua mô hình đến đầu ra được người duyệt" width="1600" height="900"><figcaption>Một lượt dùng đi từ dữ liệu vào đến đầu ra được duyệt</figcaption></figure>
+<h3>Prompt, lịch sử và tệp chiếm token ra sao</h3>
+<p>Khi gọi Responses API (giao diện lập trình của OpenAI), <a href="https://developers.openai.com/api/docs/guides/conversation-state">tài liệu OpenAI về trạng thái hội thoại</a> nêu rằng nếu nối lượt bằng <code>previous_response_id</code> (tham số trỏ tới phản hồi trước) thì token đầu vào của các phản hồi trước trong chuỗi vẫn được tính là token đầu vào (kiểm tra ngày 20/12/2026). Với kiểu nối lượt này, kéo dài hội thoại đồng nghĩa với việc đưa lại phần cũ vào mỗi lượt mới. Đây là cách tính của API; ứng dụng ChatGPT có hạn mức riêng, nên đừng suy công thức hao hạn mức từ bảng giá&nbsp;API.</p>
+<p>Với tệp, khả năng tải và xử lý trong ChatGPT còn tùy gói, thiết lập tài khoản, khu vực, phiên bản ứng dụng và mô hình được chọn, theo <a href="https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt">OpenAI Help Center</a>. Nếu cần ôn cách viết yêu cầu gọn mà đủ ý, bài <a href="/goc-kien-thuc/ai-marketing/prompt-la-gi/">prompt là gì</a> giải thích từng thành phần của một&nbsp;câu&nbsp;lệnh.</p>
+<!-- cta:mid -->
+<h2>Vì sao mức dùng token AI thay đổi?</h2>
+<p>Cùng một gói có thể cho thời lượng dùng khác nhau vì mô hình, mức suy luận, độ dài ngữ cảnh, tệp, công cụ và đầu ra của mỗi tác vụ đều khác nhau. Hạn mức còn lại vì thế không tương ứng với một số lượt nhắn cố định, kể cả khi hai người dùng&nbsp;cùng&nbsp;gói.</p>
+<p>Bốn yếu tố thường làm mức dùng thay đổi&nbsp;gồm:</p>
+<ul>
+<li>Mô hình bạn chọn và độ phức tạp của tác vụ ảnh hưởng đến mức hao, vì <a href="https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits">tài liệu hạn mức dùng chung của OpenAI</a> ghi rằng mức dùng phụ thuộc vào mô hình và&nbsp;tác&nbsp;vụ.</li>
+<li>Tệp, lịch sử và đầu ra càng dài thì tổng token của một lượt càng&nbsp;lớn.</li>
+<li>Định nghĩa công cụ và kết quả công cụ trả về cũng thêm token, nên một <a href="/goc-kien-thuc/ai-marketing/agentic-workflow-la-gi/">tác vụ nhiều bước</a> có tìm kiếm hoặc gọi công cụ thường tốn nhiều hơn một câu hỏi&nbsp;đơn.</li>
+<li>Gói, khu vực, phiên bản ứng dụng và mô hình được cấp khác nhau giữa các tài khoản, nên hai người cùng gói vẫn có thể thấy mức dùng khác&nbsp;nhau.</li>
+</ul>
+<figure class="kb-fig"><img src="/assets/kb/token-ai-la-gi-han-muc-thay-doi/04-token-ai-la-gi-han-muc-thay-doi.webp" srcset="/assets/kb/token-ai-la-gi-han-muc-thay-doi/04-token-ai-la-gi-han-muc-thay-doi-800.webp 800w, /assets/kb/token-ai-la-gi-han-muc-thay-doi/04-token-ai-la-gi-han-muc-thay-doi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Bốn yếu tố làm mức dùng AI thay đổi gồm mô hình, dữ liệu đưa vào, công cụ và điều kiện tài khoản" width="1600" height="900"><figcaption>Bốn yếu tố khiến cùng một gói cho mức dùng khác nhau</figcaption></figure>
+<h3>Bộ nhớ đệm không làm token miễn phí</h3>
+<p><a href="https://developers.openai.com/api/docs/guides/prompt-caching">Prompt caching</a> tái sử dụng phần xử lý khi nhiều yêu cầu chung tiền tố prompt, nhưng OpenAI ghi rằng duy trì cùng phiên không bảo đảm luôn trúng bộ nhớ đệm (kiểm tra ngày 20/12/2026). Phần đầu vào lưu đệm vẫn được báo cáo thành một nhóm riêng, nên bạn đọc nó như một dòng riêng trong số liệu&nbsp;sử&nbsp;dụng.</p>
+<h2>Chọn cách dùng theo tác vụ marketing</h2>
+<p>Cách giảm mức dùng nên bắt đầu từ đầu ra cần duyệt, không bắt đầu từ việc cắt prompt cho thật ngắn. Mỗi tác vụ cần giữ đủ dữ liệu để kiểm tra kết quả và bỏ phần không còn phục vụ quyết định, như ba tác vụ marketing và một tình huống hội thoại kéo dài trong bảng&nbsp;sau.</p>
+<table><caption>Bốn tình huống giao việc cho AI theo đầu ra cần duyệt</caption><colgroup><col style="width:24%"><col style="width:38%"><col style="width:38%"></colgroup><thead><tr><th>Tác vụ</th><th>Đầu ra cần duyệt</th><th>Cách giảm mức dùng và dấu hiệu dừng</th></tr></thead><tbody><tr><td>Tóm tắt&nbsp;tài&nbsp;liệu</td><td>Bảng phát hiện chính kèm dẫn chứng theo&nbsp;từng&nbsp;chương</td><td>Chỉ nạp chương liên quan; dừng khi thiếu phạm vi&nbsp;hoặc&nbsp;nguồn</td></tr><tr><td>Soạn brief&nbsp;nhiều&nbsp;nguồn</td><td>Brief theo khung cố định, mỗi ý ghi rõ&nbsp;nguồn&nbsp;gốc</td><td>Chuẩn hóa trường cần lấy; dừng khi nguồn mâu&nbsp;thuẫn&nbsp;nhau</td></tr><tr><td>Đọc số liệu&nbsp;chiến&nbsp;dịch</td><td>Nhận xét theo kỳ đo, có đối chiếu với mốc&nbsp;so&nbsp;sánh</td><td>Chỉ đưa cột và kỳ cần đọc; dừng khi thiếu mốc&nbsp;so&nbsp;sánh</td></tr><tr><td>Hội thoại kéo&nbsp;dài</td><td>Bản tóm tắt đã duyệt để mang sang lượt&nbsp;kế&nbsp;tiếp</td><td>Mở hội thoại mới khi ngữ cảnh cũ hết phục vụ; chuyển người khi kiểm chứng tốn hơn lợi&nbsp;ích</td></tr></tbody></table>
+<p>Bảng chỉ gợi ý cách giao việc; số token thật của từng tác vụ vẫn phải đo trên mô hình và dữ liệu&nbsp;của&nbsp;bạn.</p>
+<div class="kb-case"><p class="kb-case__t">Tóm tắt báo cáo thị trường cho một doanh&nbsp;nghiệp&nbsp;nhỏ</p><p>Ví dụ: một cửa hàng nội thất ở Hà Nội cần đọc báo cáo thị trường dài để chọn nhóm khách cho quảng cáo quý sau. Người phụ trách tải toàn bộ báo cáo vào mọi lượt sửa, trong khi đội chỉ cần phần về hành vi&nbsp;người&nbsp;mua.</p><dl class="kb-case__m"><div><dt>Cách làm sai</dt><dd>Gửi lại cả báo cáo và lịch sử ở mỗi lượt sửa, nên phần đầu vào lặp lại và người duyệt phải đọc bản tóm tắt&nbsp;dài</dd></div><div><dt>Cách làm đúng</dt><dd>Chốt đầu ra trước, chỉ nạp chương về hành vi người mua, chạy một tác vụ mẫu rồi duyệt bảng phát hiện&nbsp;chính</dd></div></dl></div>
+<p>Trong ví dụ này, số token thay đổi theo tokenizer, mô hình, lịch sử được giữ lại, tệp, công cụ và độ dài đầu ra, nên không có con số chung để suy ra cho doanh nghiệp khác. Với tác vụ lặp lại hằng tuần, hãy xem thêm <a href="/goc-kien-thuc/ai-marketing/ai-workflow-la-gi/">AI workflow cho&nbsp;doanh&nbsp;nghiệp</a>.</p>
+<figure class="kb-fig"><img src="/assets/kb/token-ai-la-gi-han-muc-thay-doi/05-token-ai-la-gi-han-muc-thay-doi.webp" srcset="/assets/kb/token-ai-la-gi-han-muc-thay-doi/05-token-ai-la-gi-han-muc-thay-doi-800.webp 800w, /assets/kb/token-ai-la-gi-han-muc-thay-doi/05-token-ai-la-gi-han-muc-thay-doi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Hai cách giao việc tóm tắt báo cáo thị trường, tải toàn bộ tài liệu so với chỉ nạp chương cần đọc" width="1600" height="900"><figcaption>Lọc phần cần đọc trước khi nạp vào mỗi lượt</figcaption></figure>
+<h2>Cách kiểm tra token trước khi giao việc</h2>
+<p>Muốn ước tính token đáng tin, hãy đo đúng đầu vào sẽ gửi bằng đúng mô hình dự kiến, cộng ngân sách cho đầu ra rồi so với số liệu sử dụng của một tác vụ mẫu. Quy trình bốn bước sau áp dụng cho bất kỳ tác vụ marketing nào có tài liệu&nbsp;đi&nbsp;kèm.</p>
+<h3>Bước 1: Chốt đầu ra cần duyệt</h3>
+<p>Viết ra định dạng, độ dài và tiêu chí chấp nhận của đầu ra trước khi gửi bất cứ dữ&nbsp;liệu&nbsp;nào.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> một dòng mô tả sản phẩm cuối, kèm định dạng và tiêu&nbsp;chí&nbsp;duyệt.</p>
+<h3>Bước 2: Tách dữ liệu phải đưa vào</h3>
+<p>Liệt kê từng phần đầu vào gồm prompt, lịch sử, tệp và công cụ, rồi gạch phần không phục vụ đầu ra ở bước 1. Dữ liệu nhạy cảm chưa xử lý thì giữ ngoài công cụ, còn phần nền tảng dữ liệu nằm trong bài <a href="/goc-kien-thuc/ai-marketing/big-data-la-gi-ai-marketing/">hạ tầng dữ liệu&nbsp;cho&nbsp;AI</a>.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> danh sách đầu vào bắt buộc, mỗi mục có lý&nbsp;do&nbsp;dùng.</p>
+<h3>Bước 3: Kiểm tra bằng tokenizer</h3>
+<p>Với văn bản thuần, dùng tokenizer của OpenAI hoặc <a href="https://github.com/openai/tiktoken">tiktoken</a> (thư viện mã nguồn mở của OpenAI để đếm token). Khi yêu cầu có tệp, hình ảnh, công cụ hoặc schema, dùng <a href="https://developers.openai.com/api/reference/resources/responses/subresources/input_tokens/methods/count">điểm cuối đếm token đầu vào của Responses API</a>, công cụ trả về số token đầu vào trước khi bạn chạy tác vụ, vì <a href="https://developers.openai.com/api/docs/guides/token-counting">tài liệu đếm token</a> cho biết tokenizer cục bộ khó tính đầy đủ&nbsp;phần&nbsp;này.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> số token đầu vào dự kiến cho từng phương án dữ liệu, đếm bằng đúng mô hình và chỉ dẫn như yêu cầu&nbsp;thật.</p>
+<h3>Bước 4: Đo lại sau một tác vụ mẫu</h3>
+<p>Cộng ngân sách đầu ra và chừa phần cho token suy luận khi đặt giới hạn, như <a href="https://developers.openai.com/api/docs/guides/rate-limits">hướng dẫn rate limit</a> của OpenAI khuyến nghị. Sau đó chạy một tác vụ mẫu, ghi lại <code>input_tokens</code>, <code>output_tokens</code> cùng các trường chi tiết để làm mốc cơ sở (baseline) cho&nbsp;lần&nbsp;sau.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> bảng mốc cơ sở gồm token đầu vào, token đầu ra và thời gian&nbsp;người&nbsp;duyệt.</p>
+<figure class="kb-fig"><img src="/assets/kb/token-ai-la-gi-han-muc-thay-doi/06-token-ai-la-gi-han-muc-thay-doi.webp" srcset="/assets/kb/token-ai-la-gi-han-muc-thay-doi/06-token-ai-la-gi-han-muc-thay-doi-800.webp 800w, /assets/kb/token-ai-la-gi-han-muc-thay-doi/06-token-ai-la-gi-han-muc-thay-doi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Bốn bước kiểm tra token trước khi giao việc cho AI, mỗi bước có một đầu ra kiểm được" width="1600" height="900"><figcaption>Mỗi bước kiểm tra để lại một đầu ra có thể đối chiếu</figcaption></figure>
+<!-- cta:late -->
+<h2>Cách đọc chi phí và giới hạn dữ liệu</h2>
+<p>Chi phí API, rate limit và hạn mức ứng dụng là ba hệ đo khác nhau, mỗi hệ có trang riêng để kiểm tra. Bạn cần đọc đúng bảng giá, trang giới hạn hoặc mục Usage của tài khoản thay vì quy đổi tất cả thành số&nbsp;lượt&nbsp;nhắn.</p>
+<p>Bảng sau tách ba lớp kiểm soát theo cách đo và quyết định cần&nbsp;đưa&nbsp;ra:</p>
+<table><caption>Ba lớp kiểm soát chi phí và giới hạn khi dùng AI</caption><colgroup><col style="width:24%"><col style="width:38%"><col style="width:38%"></colgroup><thead><tr><th>Lớp kiểm soát</th><th>Cách đo</th><th>Quyết định cần đưa ra</th></tr></thead><tbody><tr><td>Chi phí API</td><td>Token đầu vào, đầu vào lưu đệm, đầu ra theo bảng giá của&nbsp;mô&nbsp;hình</td><td>Chọn mô hình và độ dài đầu ra theo giá tại&nbsp;ngày&nbsp;chạy</td></tr><tr><td>Rate limit API</td><td>Số yêu cầu và token theo thời gian của&nbsp;tổ&nbsp;chức</td><td>Giãn lịch chạy hoặc chia nhỏ lô khi chạm&nbsp;giới&nbsp;hạn</td></tr><tr><td>Hạn mức ChatGPT</td><td>Phần trăm còn lại và giờ đặt lại trong mục Usage của&nbsp;tài&nbsp;khoản</td><td>Dời tác vụ nặng sang kỳ sau hoặc đổi cách&nbsp;giao&nbsp;việc</td></tr></tbody></table>
+<p><a href="https://developers.openai.com/api/docs/guides/rate-limits">Trang rate limit của OpenAI</a> liệt kê nhiều thước đo chạy song song như số yêu cầu và số token theo thời gian, nên chạm một thước đo không có nghĩa đã hết các thước đo còn&nbsp;lại.</p>
+<figure class="kb-fig"><img src="/assets/kb/token-ai-la-gi-han-muc-thay-doi/07-token-ai-la-gi-han-muc-thay-doi.webp" srcset="/assets/kb/token-ai-la-gi-han-muc-thay-doi/07-token-ai-la-gi-han-muc-thay-doi-800.webp 800w, /assets/kb/token-ai-la-gi-han-muc-thay-doi/07-token-ai-la-gi-han-muc-thay-doi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Ba hệ đo chi phí API, rate limit và hạn mức ChatGPT mỗi hệ có một nơi kiểm tra riêng" width="1600" height="900"><figcaption>Mỗi hệ đo có một trang kiểm tra riêng</figcaption></figure>
+<!-- cta:nut -->
+<!-- faq -->
+<h2>Nên đo token của tác vụ nào trước?</h2>
+<p>Bạn nên đo trước tác vụ lặp lại nhiều nhất và tốn dữ liệu nhất, vì đó là nơi hạn mức hao nhanh nhất. Hãy bắt đầu bằng một tác vụ đại diện, ghi mốc cơ sở về token và thời gian duyệt, rồi mới mở rộng sang các tác vụ&nbsp;còn&nbsp;lại.</p>
+<p>Trong tuần này, chọn một tác vụ, chạy bốn bước ở mục trên và ghi kết quả vào bảng ba dòng gồm token đầu vào, token đầu ra và thời gian duyệt. Khi nhiều người cùng đưa tài liệu khách hàng vào AI, đo từng tác vụ lẻ không còn đủ, và bạn cần quy tắc chung về dữ liệu được phép nhập, người duyệt và cách đo đồng bộ cho&nbsp;cả&nbsp;đội.</p>
+<p>Tác vụ nào của đội bạn tuần này đang đưa cả tệp dài vào mỗi lượt sửa? Các bài cùng chủ đề nằm trong <a href="/goc-kien-thuc/ai-marketing/">chuyên mục&nbsp;AI&nbsp;Marketing</a>.</p>

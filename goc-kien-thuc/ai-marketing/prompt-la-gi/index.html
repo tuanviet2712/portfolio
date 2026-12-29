@@ -219,10 +219,10 @@
         "https://letuanviet.com/goc-kien-thuc/ai-marketing/gemini-la-gi-cho-marketing/",
         "https://letuanviet.com/goc-kien-thuc/ai-marketing/viet-content-bang-ai/",
         "https://letuanviet.com/goc-kien-thuc/ai-marketing/chatgpt-search-la-gi/",
+        "https://letuanviet.com/goc-kien-thuc/ai-marketing/token-ai-la-gi-han-muc-thay-doi/",
         "https://letuanviet.com/goc-kien-thuc/ai-marketing/claude-ai-la-gi-cho-marketing/",
         "https://letuanviet.com/goc-kien-thuc/ai-marketing/ung-dung-ai-trong-kinh-doanh/",
-        "https://letuanviet.com/goc-kien-thuc/ai-marketing/cong-cu-ai-viet-content-cach-chon/",
-        "https://letuanviet.com/goc-kien-thuc/ai-marketing/ung-dung-ai-ban-hang-theo-tang-pheu/"
+        "https://letuanviet.com/goc-kien-thuc/ai-marketing/cong-cu-ai-viet-content-cach-chon/"
       ]
     },
     {
@@ -264,7 +264,7 @@
       "inLanguage": "vi-VN",
       "articleSection": "AI Marketing",
       "keywords": "prompt là gì, prompt chatgpt, cách sử dụng chatgpt, claude ai, gemini ai, perplexity ai, grok ai",
-      "wordCount": 5087,
+      "wordCount": 5109,
       "timeRequired": "PT22M",
       "about": [
         {
@@ -631,7 +631,7 @@
 
             <div class="kb-prose">
 <h2 id="prompt-la-gi-va-co-che-ai-xu-ly-cau-lenh">Prompt là gì và cơ chế AI xử lý câu lệnh</h2>
-<p class="kb-def"><strong>Prompt là gì</strong> có thể hiểu trực tiếp là câu lệnh đầu vào gồm chỉ dẫn, bối cảnh và ràng buộc mà người dùng cung cấp cho Generative AI (trí tuệ nhân tạo tạo sinh). Từ dữ liệu này, Large Language Model, viết tắt là LLM (mô hình ngôn ngữ lớn), sinh ra phản hồi sát&nbsp;mục&nbsp;tiêu.</p>
+<p class="kb-def"><strong>Prompt là gì</strong> có thể hiểu trực tiếp là câu lệnh đầu vào gồm chỉ dẫn, bối cảnh và ràng buộc mà người dùng cung cấp cho Generative AI (trí tuệ nhân tạo tạo sinh). Từ dữ liệu này, Large Language Model, viết tắt là LLM (mô hình ngôn ngữ lớn), sinh ra phản hồi sát&nbsp;mục&nbsp;tiêu. Câu lệnh càng dài thì phần đầu vào càng chiếm nhiều <a href="../../../goc-kien-thuc/ai-marketing/token-ai-la-gi-han-muc-thay-doi/">token AI</a>, nên cần cân nhắc khi thêm bối cảnh.</p>
 <p>Khác với con người đọc hiểu ẩn ý qua kinh nghiệm sống, LLM tách câu chữ bạn nhập thành các token (đơn vị mã hóa văn bản) và tính xác suất xuất hiện của từ tiếp theo. <a href="https://platform.openai.com/docs/guides/prompt-engineering" target="_blank" rel="noopener">Tài liệu kỹ thuật năm 2025 của OpenAI</a> áp dụng cho GPT-4o cùng dòng mô hình suy luận o-series nêu rõ toàn bộ quá trình này diễn ra trong context window (cửa sổ ngữ cảnh), tức giới hạn bộ nhớ tính gộp cả phần nhập vào lẫn câu trả lời&nbsp;xuất&nbsp;ra.</p>
 <figure class="kb-fig"><img loading="lazy" decoding="async" src="https://img.letuanviet.com/kb/prompt-la-gi/144e7c7066/prompt-la-gi/01-prompt-la-gi.webp" srcset="https://img.letuanviet.com/kb/prompt-la-gi/144e7c7066/prompt-la-gi/01-prompt-la-gi-800.webp 800w, https://img.letuanviet.com/kb/prompt-la-gi/144e7c7066/prompt-la-gi/01-prompt-la-gi.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Sơ đồ cơ chế mô hình ngôn ngữ lớn tách câu lệnh prompt thành các đơn vị token trong cửa sổ ngữ cảnh để dự đoán phản hồi" width="1600" height="900"><figcaption>Mô hình ngôn ngữ lớn xử lý câu lệnh qua xác suất xuất hiện của chuỗi token nằm trong giới hạn cửa sổ ngữ cảnh</figcaption></figure>
 <p>Trong bức tranh thực thi của <a href="../../../goc-kien-thuc/ai-marketing/">chuyên mục AI Marketing</a>, hiểu đúng cơ chế xác suất này giúp doanh nghiệp vừa và nhỏ (SME) tránh bẫy sưu tầm hàng trăm câu lệnh mẫu rời rạc. Điểm tôi muốn làm rõ là một câu lệnh chép sẵn trên mạng không hề chứa chân dung khách hàng, rào cản giá bán hay chính sách bảo hành riêng của bạn, nên mô hình buộc phải lấp khoảng trống bằng những nhận định trung bình cộng&nbsp;trên&nbsp;internet.</p>
@@ -952,6 +952,13 @@
             <p class="kb-post__x">ChatGPT Search kết hợp mô hình ngôn ngữ lớn với khả năng truy xuất web theo thời gian thực để trả lời kèm liên kết nguồn. Bài viết phân tích cơ chế tách truy vấn, vai trò ba bot OpenAI, quy trình bốn bước tối ưu trích dẫn và khung đo lường GA4 cho doanh nghiệp.</p>
           </div>
         </article><article class="kb-post kb-post--slide">
+          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/token-ai-la-gi-han-muc-thay-doi/4cb7f634b5/token-ai-la-gi-han-muc-thay-doi-320.webp 320w, https://img.letuanviet.com/kb/token-ai-la-gi-han-muc-thay-doi/4cb7f634b5/token-ai-la-gi-han-muc-thay-doi-640.webp 640w, https://img.letuanviet.com/kb/token-ai-la-gi-han-muc-thay-doi/4cb7f634b5/token-ai-la-gi-han-muc-thay-doi.webp 1200w, https://img.letuanviet.com/kb/token-ai-la-gi-han-muc-thay-doi/4cb7f634b5/token-ai-la-gi-han-muc-thay-doi-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/token-ai-la-gi-han-muc-thay-doi/4cb7f634b5/token-ai-la-gi-han-muc-thay-doi.jpg" alt="Sơ đồ token AI gồm prompt, tệp, lịch sử và đầu ra được mô hình xử lý trong một lượt dùng" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-12-29"><b>29</b> <span>12/2026</span></time></div>
+          <div class="kb-post__body">
+            
+            <h3 class="kb-post__t"><a href="../../../goc-kien-thuc/ai-marketing/token-ai-la-gi-han-muc-thay-doi/">Token AI được tính thế nào khi prompt, tệp và đầu ra cùng&nbsp;tăng?</a></h3>
+            <p class="kb-post__x">Token AI là đơn vị dữ liệu mô hình xử lý ở đầu vào và đầu ra. Bài phân biệt token, cửa sổ ngữ cảnh và hạn mức, chỉ ra một lượt dùng gồm những phần nào và cách đo lại bằng một tác vụ mẫu.</p>
+          </div>
+        </article><article class="kb-post kb-post--slide">
           <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/claude-ai-la-gi-cho-marketing/8fc09dd91a/claude-ai-la-gi-cho-marketing-320.webp 320w, https://img.letuanviet.com/kb/claude-ai-la-gi-cho-marketing/8fc09dd91a/claude-ai-la-gi-cho-marketing-640.webp 640w, https://img.letuanviet.com/kb/claude-ai-la-gi-cho-marketing/8fc09dd91a/claude-ai-la-gi-cho-marketing.webp 1200w, https://img.letuanviet.com/kb/claude-ai-la-gi-cho-marketing/8fc09dd91a/claude-ai-la-gi-cho-marketing-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/claude-ai-la-gi-cho-marketing/8fc09dd91a/claude-ai-la-gi-cho-marketing.jpg" alt="Sơ đồ Claude AI từ gói Free đến quy trình thử một tác vụ marketing có người duyệt" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-12-23"><b>23</b> <span>12/2026</span></time></div>
           <div class="kb-post__body">
             
@@ -971,13 +978,6 @@
             
             <h3 class="kb-post__t"><a href="../../../goc-kien-thuc/ai-marketing/cong-cu-ai-viet-content-cach-chon/">Công cụ AI viết content nên chọn theo tác vụ hay theo&nbsp;giá?</a></h3>
             <p class="kb-post__x">Công cụ AI viết content nên được phân loại theo vai trò trong quy trình: tạo nháp, nghiên cứu và biên tập SEO, hoặc xuất bản. Bài này có bảng chọn theo tác vụ, phép thử bằng cùng một brief và cách tính chi phí của bài đã được duyệt.</p>
-          </div>
-        </article><article class="kb-post kb-post--slide">
-          <div class="kb-post__fig"><picture><source type="image/webp" srcset="https://img.letuanviet.com/kb/ung-dung-ai-ban-hang-theo-tang-pheu/57edcd5c11/ung-dung-ai-ban-hang-theo-tang-pheu-320.webp 320w, https://img.letuanviet.com/kb/ung-dung-ai-ban-hang-theo-tang-pheu/57edcd5c11/ung-dung-ai-ban-hang-theo-tang-pheu-640.webp 640w, https://img.letuanviet.com/kb/ung-dung-ai-ban-hang-theo-tang-pheu/57edcd5c11/ung-dung-ai-ban-hang-theo-tang-pheu.webp 1200w, https://img.letuanviet.com/kb/ung-dung-ai-ban-hang-theo-tang-pheu/57edcd5c11/ung-dung-ai-ban-hang-theo-tang-pheu-1600.webp 1600w" sizes="(min-width: 1025px) 280px, 250px"><img src="https://img.letuanviet.com/kb/ung-dung-ai-ban-hang-theo-tang-pheu/57edcd5c11/ung-dung-ai-ban-hang-theo-tang-pheu.jpg" alt="Ma trận chẩn đoán điểm nghẽn theo tầng phễu để chọn nơi bắt đầu ứng dụng AI trong bán hàng" width="1200" height="630" loading="lazy" decoding="async"></picture><time class="kb-post__date" datetime="2026-12-06"><b>06</b> <span>12/2026</span></time></div>
-          <div class="kb-post__body">
-            
-            <h3 class="kb-post__t"><a href="../../../goc-kien-thuc/ai-marketing/ung-dung-ai-ban-hang-theo-tang-pheu/">Ứng dụng AI trong bán hàng nên bắt đầu ở tầng phễu&nbsp;nào?</a></h3>
-            <p class="kb-post__x">Ứng dụng AI trong bán hàng nên bắt đầu từ tầng phễu có điểm nghẽn đo được, dữ liệu đủ dùng và điểm bàn giao rõ cho nhân viên bán hàng. Bài đưa ma trận chẩn đoán điểm nghẽn, quy trình thí điểm bốn bước và khung đo có điều kiện dừng cho doanh nghiệp vừa và nhỏ.</p>
           </div>
         </article></div>
         </div>
