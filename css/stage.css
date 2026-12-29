@@ -1660,6 +1660,9 @@ html.is-fportal-on .lang-float {
 html.st.kbs .kbs-c:not(.is-done) { transform-origin: 50% 100%; opacity: calc(.1 + var(--e, 0) * .9);
   transform: perspective(1500px) translate3d(0, calc((1 - var(--e, 0)) * (70px + var(--k, 0) * 22px)), calc((1 - var(--e, 0)) * -220px)) rotateX(calc((1 - var(--e, 0)) * 16deg)); }
 html.st.kbs .kb-top > :first-child { transform: translate3d(0, calc(max(var(--tq, 0), 0) * 70px), 0); opacity: calc(1 - max(var(--tq, 0), 0) * .85); }
+/* transform/opacity ở trên tạo lớp xếp chồng riêng, nhốt z-index của bảng kết quả tìm kiếm bên trong: khi bảng đang mở
+   phải nâng cả khối lên trên các section bên dưới (z-index 1 và 3) và bỏ mờ, nếu không thẻ / bài viết sẽ đè lên bảng */
+html.st.kbs .kb-top > :first-child:has(.kb-search__panel:not([hidden])) { z-index: 5; opacity: 1; }
 html.st.kbs .kbs-f:not(.is-done) { opacity: calc(.15 + var(--e, 0) * .85); transform: translate3d(0, calc((1 - var(--e, 0)) * 40px), 0) scale(calc(.97 + var(--e, 0) * .03)); }
 
 /* ==========================================================================
