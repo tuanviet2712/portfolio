@@ -54,9 +54,42 @@
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/claude-desktop-dung-kiem-tra-thiet-bi/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/claude-desktop-dung-kiem-tra-thiet-bi/3858573f09/claude-desktop-dung-kiem-tra-thiet-bi.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/claude-desktop-dung-kiem-tra-thiet-bi/3858573f09/claude-desktop-dung-kiem-tra-thiet-bi/01-claude-desktop-dung-kiem-tra-thiet-bi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/claude-desktop-dung-kiem-tra-thiet-bi/3858573f09/claude-desktop-dung-kiem-tra-thiet-bi/02-claude-desktop-dung-kiem-tra-thiet-bi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/claude-desktop-dung-kiem-tra-thiet-bi/3858573f09/claude-desktop-dung-kiem-tra-thiet-bi/03-claude-desktop-dung-kiem-tra-thiet-bi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/claude-desktop-dung-kiem-tra-thiet-bi/3858573f09/claude-desktop-dung-kiem-tra-thiet-bi/04-claude-desktop-dung-kiem-tra-thiet-bi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/claude-desktop-dung-kiem-tra-thiet-bi/3858573f09/claude-desktop-dung-kiem-tra-thiet-bi/05-claude-desktop-dung-kiem-tra-thiet-bi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/claude-desktop-dung-kiem-tra-thiet-bi/3858573f09/claude-desktop-dung-kiem-tra-thiet-bi/06-claude-desktop-dung-kiem-tra-thiet-bi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/claude-desktop-dung-kiem-tra-thiet-bi/3858573f09/claude-desktop-dung-kiem-tra-thiet-bi/07-claude-desktop-dung-kiem-tra-thiet-bi.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/ai-marketing/cach-dung-deepseek-viet-bai-seo/</loc>
