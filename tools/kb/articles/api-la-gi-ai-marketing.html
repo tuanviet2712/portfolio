@@ -1,0 +1,278 @@
+<!--
+BÀI VIẾT: API là gì và phần mềm marketing gọi dịch vụ AI ra sao?
+Pillar: AI Marketing (ai-marketing), bài Loop tầng 2 phát triển từ bài tin về hạn mức ChatGPT
+Từ khóa chính: api là gì
+Ý định: thông tin, định nghĩa API và cách phần mềm marketing gọi dịch vụ AI qua tác vụ tạo bản nháp email
+Nguồn chính: Amazon Web Services, Apple, OpenAI (tài liệu hiện hành, đọc ngày 30/12/2026)
+Liên kết nội bộ: ChatGPT gộp hạn mức với Codex, token AI, dữ liệu có cấu trúc, làm sạch dữ liệu, quy trình phối hợp các tác vụ AI, tác vụ trên ChatGPT, AI Marketing có kiểm duyệt, chuyên mục AI Marketing
+  Tạo bởi SEO-Agent · bài 01MB28KV2R2613VX2C6WNGTK7P · bản 1 · bộ não v7
+-->
+<script type="application/json" data-meta>
+{
+  "slug": "api-la-gi-ai-marketing",
+  "pillar": "ai-marketing",
+  "title": "API là gì và khi nào đội marketing nên tích hợp dịch vụ AI?",
+  "titleHtml": "API là gì và khi nào đội marketing <span class=\"grad\">nên tích hợp dịch&nbsp;vụ&nbsp;AI?</span>",
+  "seoTitle": "API là gì? Khi nào đội marketing nên tích hợp dịch vụ AI",
+  "description": "Giải thích API là gì qua luồng tạo bản nháp email bằng AI, so API với giao diện chat và cách tính chi phí mỗi bản nháp được duyệt cho người làm marketing.",
+  "excerpt": "API là bộ quy ước để một phần mềm gửi yêu cầu cho phần mềm khác và nhận phản hồi. Bài dùng tác vụ tạo bản nháp email để so API với giao diện chat, chỉ ra cách thử và cách tính chi phí mỗi bản nháp được\u00a0duyệt.",
+  "sapo": "API (Application Programming Interface, giao diện lập trình ứng dụng) là bộ quy ước để một phần mềm gửi yêu cầu cho phần mềm khác và nhận phản hồi, nên hiểu API là gì cũng là hiểu cách hai phần mềm trao đổi với nhau. Với đội marketing đã quen dùng AI qua giao diện chat, API đổi người thao tác: phần mềm tự gửi dữ liệu và lưu kết quả, còn bạn giữ việc duyệt kết quả. Vì vậy ba câu hỏi cần trả lời trước khi chọn mô hình là: dữ liệu nào được phép gửi đi, ai chịu trách nhiệm duyệt bản nháp và mỗi bản được chấp nhận tốn bao nhiêu. Tôi là Lê Tuấn Việt, và khi cân nhắc tích hợp một dịch vụ AI vào quy trình làm việc, tôi hỏi ai duyệt đầu ra trước khi hỏi dùng mô hình nào. Nếu bạn đang cân nhắc tích hợp, hãy đọc trước bảng so sánh giao diện chat với API ở mục\u00a0thứ\u00a0hai.",
+  "keyword": "api là gì",
+  "keywords": [
+    "api là gì",
+    "api là viết tắt của từ gì",
+    "kết nối api là gì",
+    "api ai là gì",
+    "api dùng để làm gì",
+    "api hoạt động như thế nào",
+    "ví dụ về api"
+  ],
+  "published": "2026-12-31T17:00:00+07:00",
+  "modified": "2026-12-31T17:00:00+07:00",
+  "cover": {
+    "base": "api-la-gi-ai-marketing",
+    "alt": "Sơ đồ phần mềm marketing gửi yêu cầu qua API tới dịch vụ AI và nhận bản nháp chờ duyệt",
+    "caption": "Một yêu cầu API đi từ phần mềm marketing tới dịch vụ AI rồi quay về người duyệt",
+    "kicker": "API là gì",
+    "line": "Gọi AI từ phần mềm marketing",
+    "src": "tools/kb/covers/api-la-gi-ai-marketing.png"
+  },
+  "takeaways": [
+    "API là bộ quy ước để phần mềm gửi yêu cầu cho phần mềm khác và nhận phản hồi; bài này chỉ bàn API web gọi dịch\u00a0vụ\u00a0AI.",
+    "Quyền dùng giao diện chat và quyền dùng API được kiểm tra riêng, nên tên gói chat chưa cho biết tài khoản API dùng được\u00a0hay\u00a0chưa.",
+    "Phản hồi kỹ thuật thành công chưa chứng minh bản nháp đúng; bản nháp cần ở trạng thái chờ duyệt và được đối chiếu với thông tin\u00a0sản\u00a0phẩm.",
+    "Chi phí nên chia cho số bản nháp được duyệt, và lần thử đầu nên chọn một tác vụ nhỏ có người duyệt\u00a0rõ\u00a0ràng."
+  ],
+  "about": [
+    {
+      "name": "API",
+      "sameAs": "https://aws.amazon.com/vi/what-is/api/"
+    },
+    {
+      "name": "OpenAI API",
+      "sameAs": "https://developers.openai.com/api/reference/overview"
+    }
+  ],
+  "mentions": [
+    {
+      "type": "Organization",
+      "name": "OpenAI",
+      "url": "https://openai.com/"
+    },
+    {
+      "type": "Thing",
+      "name": "ChatGPT",
+      "url": "https://openai.com/chatgpt/"
+    },
+    {
+      "type": "Organization",
+      "name": "Amazon Web Services",
+      "url": "https://aws.amazon.com/"
+    },
+    {
+      "type": "Organization",
+      "name": "Apple",
+      "url": "https://www.apple.com/"
+    },
+    {
+      "type": "Thing",
+      "name": "HTTP",
+      "url": "https://en.wikipedia.org/wiki/HTTP"
+    },
+    {
+      "type": "Thing",
+      "name": "Hệ thống quản lý quan hệ khách hàng",
+      "url": "https://en.wikipedia.org/wiki/Customer_relationship_management"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Không biết lập trình thì có thử API với bản nháp email\u00a0được\u00a0không?",
+      "a": "Có thể, nếu công cụ bạn dùng cho phép gửi yêu cầu API mà không cần viết mã. Apple có tài liệu về việc gửi yêu cầu API trong ứng dụng Phím tắt, nhưng điều đó không bảo đảm dịch vụ AI nào cũng có bộ kết nối sẵn. Bạn vẫn cần biết dữ liệu nào được gửi đi, ai giữ khóa truy cập và ai xử\u00a0lý\u00a0lỗi."
+    },
+    {
+      "q": "API có tự đọc được toàn bộ dữ liệu khách hàng trong\u00a0CRM\u00a0không?",
+      "a": "Không tự động. CRM (hệ thống quản lý quan hệ khách hàng) chỉ trả dữ liệu khi có kết nối và quyền phù hợp, còn ứng dụng tích hợp quyết định trường nào được lấy và gửi đi. Với bản nháp email giới thiệu sản phẩm, bạn có thể chỉ gửi thông tin sản phẩm đã duyệt và bỏ hồ sơ\u00a0khách\u00a0hàng."
+    },
+    {
+      "q": "Đổi nhà cung cấp AI thì kết nối API cũ có dùng lại nguyên\u00a0được\u00a0không?",
+      "a": "Không nên giả định như vậy. Mỗi nhà cung cấp có cách xác thực, tên trường dữ liệu, dạng phản hồi và hạn mức riêng, nên bạn phải đối chiếu lại với tài liệu của dịch vụ mới. Sau khi chuyển, hãy chạy lại cùng mẫu đầu vào và tiêu chí duyệt, vì chất lượng bản nháp có thể khác dù kết nối chạy\u00a0thành\u00a0công."
+    },
+    {
+      "q": "Gửi yêu cầu thứ hai qua API thì AI có tự nhớ yêu cầu thứ\u00a0nhất\u00a0không?",
+      "a": "Không mặc định. Việc nhớ lịch sử tùy tính năng của API và cách ứng dụng quản lý ngữ cảnh, nên nhiều ứng dụng phải gửi lại phần thông tin cần thiết ở mỗi lần gọi. Bạn nên ghi rõ trong thiết kế phần ngữ cảnh nào được gửi lại, và kiểm tra riêng chính sách lưu dữ liệu của đúng tính năng bạn\u00a0đang\u00a0dùng."
+    },
+    {
+      "q": "Đội chỉ soạn ít email mỗi tuần thì có cần tích hợp\u00a0API\u00a0không?",
+      "a": "Chưa nên, nếu công việc ít lặp lại. Giao diện chat cho bạn sửa câu lệnh ngay từng lượt mà không tốn công bảo trì kết nối. Ngoại lệ là khi bạn bắt buộc kiểm soát nơi lưu dữ liệu hoặc phải nối vào hệ thống nội bộ riêng, lúc đó tích hợp có thể đáng làm dù số tác\u00a0vụ\u00a0ít."
+    }
+  ],
+  "faqTitle": "Câu hỏi thường gặp về API trong marketing",
+  "references": [
+    {
+      "text": "Amazon Web Services. API là gì? Định nghĩa API và lưu ý API web chỉ là một phần của khái niệm.",
+      "url": "https://aws.amazon.com/vi/what-is/api/",
+      "nofollow": false
+    },
+    {
+      "text": "Amazon Web Services. What is an API? Tên đầy đủ Application Programming Interface của API.",
+      "url": "https://aws.amazon.com/what-is/api/",
+      "nofollow": false
+    },
+    {
+      "text": "Apple. API trong ứng dụng Phím tắt. Cách mô tả API và việc gửi yêu cầu tới dịch vụ web có API công khai.",
+      "url": "https://support.apple.com/vi-vn/guide/shortcuts-mac/apd2e30c9d45/mac",
+      "nofollow": false
+    },
+    {
+      "text": "OpenAI. Quản lý thanh toán ChatGPT và nền tảng API. Hai hệ thống thanh toán riêng và cách tính phí API.",
+      "url": "https://help.openai.com/vi-vn/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform",
+      "nofollow": false
+    },
+    {
+      "text": "OpenAI. Tín dụng API cho gói ChatGPT đủ điều kiện. Điều kiện nhận tín dụng và quyền truy cập tổ chức API.",
+      "url": "https://help.openai.com/vi-vn/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions",
+      "nofollow": false
+    },
+    {
+      "text": "OpenAI. Tổng quan API OpenAI. Giao diện gửi yêu cầu tới mô hình, khóa API và tính biến thiên của đầu ra.",
+      "url": "https://developers.openai.com/api/reference/overview",
+      "nofollow": false
+    },
+    {
+      "text": "OpenAI. Quyền riêng tư dữ liệu doanh nghiệp. Chính sách mặc định không dùng dữ liệu API để huấn luyện mô hình.",
+      "url": "https://openai.com/vi-VN/enterprise-privacy/",
+      "nofollow": false
+    },
+    {
+      "text": "OpenAI. Giới hạn tốc độ và gửi lại yêu cầu. Giới hạn theo số yêu cầu và token, cách xử lý lỗi gửi lại.",
+      "url": "https://developers.openai.com/api/docs/guides/rate-limits",
+      "nofollow": false
+    },
+    {
+      "text": "OpenAI. Kiểm duyệt đầu ra trong ứng dụng AI. Khuyến nghị có người kiểm tra đầu ra trước khi sử dụng.",
+      "url": "https://developers.openai.com/api/docs/guides/safety-best-practices",
+      "nofollow": false
+    },
+    {
+      "text": "OpenAI. Kiểm soát dữ liệu trên nền tảng OpenAI. Nhật ký giám sát lạm dụng và trạng thái ứng dụng.",
+      "url": "https://developers.openai.com/api/docs/guides/your-data",
+      "nofollow": false
+    }
+  ],
+  "ctaButtons": [
+    {
+      "text": "Đội bạn có tác vụ lặp lại nào đáng thử qua API?",
+      "label": "Nhắn Zalo cho tôi",
+      "href": "zalo"
+    },
+    {
+      "text": "Muốn xem dự án tôi đã phụ trách?",
+      "label": "Xem dự án",
+      "href": "/#du-an",
+      "style": "ghost"
+    }
+  ],
+  "ctaMid": {
+    "title": "Bạn đã biết dữ liệu nào được gửi đi chưa?",
+    "text": "Nhắn tôi để rà tác vụ và điểm duyệt"
+  },
+  "ctaLate": {
+    "title": "Xem dự án ứng dụng AI và Vibe Coding",
+    "text": "Website và hệ thống quản trị doanh nghiệp"
+  },
+  "en": {
+    "title": "What is an API and when should a marketing team integrate an AI service?",
+    "excerpt": "An API is a set of conventions that lets one program send requests to another and receive responses. The article uses an email-draft task to compare APIs with chat interfaces, shows how to run a small trial and how to calculate the cost per approved draft."
+  },
+  "howto": {
+    "name": "Cách thử API với bản nháp email",
+    "description": "Quy trình bốn bước để thử gọi dịch vụ AI qua API: chốt dữ liệu và tiêu chí, kiểm tra quyền và cấu hình, gửi yêu cầu và lưu bản nháp, rồi duyệt nội dung và kiểm tra lỗi."
+  },
+  "img_base": "kb/api-la-gi-ai-marketing/31f14473b5/"
+}
+</script>
+<h2>API là gì trong ứng dụng AI marketing?</h2>
+<p class="kb-def"><strong>API (Application Programming Interface, giao diện lập trình ứng dụng)</strong> là bộ quy ước cho phép một phần mềm gửi yêu cầu tới phần mềm khác và nhận phản hồi theo cách đã được mô tả trước. Phạm vi của bài là API web mà phần mềm marketing dùng để gọi dịch&nbsp;vụ&nbsp;AI.</p>
+<p><a href="https://aws.amazon.com/vi/what-is/api/">Amazon Web Services (AWS)</a> mô tả API là tập hợp định nghĩa và giao thức cho các thành phần phần mềm giao tiếp, còn <a href="https://support.apple.com/vi-vn/guide/shortcuts-mac/apd2e30c9d45/mac">Apple</a> mô tả đó là cách ứng dụng trao đổi dữ liệu theo quy định rõ ràng. AWS cũng ghi rằng không phải mọi API đều là dịch&nbsp;vụ&nbsp;web.</p>
+<p>Tác vụ xuyên suốt của bài là tạo bản nháp email giới thiệu sản phẩm, với bốn bên&nbsp;tham&nbsp;gia:</p>
+<ul>
+<li>Ứng dụng marketing gửi thông tin sản phẩm đã được&nbsp;phép&nbsp;dùng.</li>
+<li>API quy định cách viết yêu cầu và đọc&nbsp;phản&nbsp;hồi.</li>
+<li>Dịch vụ AI chạy mô hình để soạn&nbsp;nội&nbsp;dung.</li>
+<li>Người duyệt quyết định bản nháp dùng được hay&nbsp;phải&nbsp;sửa.</li>
+</ul>
+<p>Việc gửi email tới khách hàng là bước riêng, chỉ diễn ra sau khi bản nháp&nbsp;được&nbsp;duyệt.</p>
+<figure class="kb-fig"><img src="/assets/kb/api-la-gi-ai-marketing/01-api-la-gi-ai-marketing.webp" srcset="/assets/kb/api-la-gi-ai-marketing/01-api-la-gi-ai-marketing-800.webp 800w, /assets/kb/api-la-gi-ai-marketing/01-api-la-gi-ai-marketing.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Bốn bên gồm ứng dụng marketing, API, dịch vụ AI và người duyệt nối với nhau bằng mũi tên yêu cầu và phản hồi" width="1600" height="900"><figcaption>Bốn bên cùng tham gia một tác vụ gọi AI qua API</figcaption></figure>
+<h3>API là viết tắt của từ gì?</h3>
+<p>API viết tắt của Application Programming Interface, tức giao diện lập trình ứng dụng, theo <a href="https://aws.amazon.com/what-is/api/">bản tiếng Anh của AWS</a>. Chữ interface (giao diện) ở đây chỉ chỗ hai phần mềm&nbsp;gặp&nbsp;nhau.</p>
+<h3>API AI là gì và khác mô hình AI ở đâu?</h3>
+<p>API AI là cách phần mềm gọi chức năng của một dịch vụ AI qua giao diện mà nhà cung cấp công bố. Mô hình là phần xử lý bên trong dịch vụ đó, và <a href="https://developers.openai.com/api/reference/overview">tài liệu API của OpenAI</a> tách hai&nbsp;phần&nbsp;này.</p>
+<h2>API khác giao diện chat ở điểm nào?</h2>
+<p>Giao diện chat hợp khi một người trực tiếp giao việc cho AI và tự xử lý kết quả, còn tích hợp API đưa thao tác gọi AI vào luồng của phần mềm. Hai cách khác nhau ở sáu tiêu chí trong bảng sau, cũng là căn cứ để bạn quyết định khi nào nên&nbsp;dùng&nbsp;API.</p>
+<table><caption>Giao diện chat và tích hợp API theo sáu tiêu chí</caption><colgroup><col style="width:24%"><col style="width:38%"><col style="width:38%"></colgroup><thead><tr><th>Tiêu chí</th><th>Dùng giao diện chat</th><th>Tích hợp API</th></tr></thead><tbody><tr><td>Thao tác</td><td>Người gõ yêu cầu, đọc kết quả rồi chép sang&nbsp;nơi&nbsp;dùng</td><td>Phần mềm tự gửi yêu cầu và lưu phản hồi vào nơi&nbsp;đã&nbsp;chọn</td></tr><tr><td>Quyền sử dụng</td><td>Đăng nhập tài khoản chat, dùng theo quyền&nbsp;của&nbsp;gói</td><td>Cần quyền API cùng nguồn thanh toán hoặc tín&nbsp;dụng&nbsp;riêng</td></tr><tr><td>Dữ liệu</td><td>Người chọn từng đoạn dán vào, kiểm soát&nbsp;từng&nbsp;lần</td><td>Ứng dụng chọn trường dữ liệu gửi đi theo quy tắc&nbsp;đặt&nbsp;sẵn</td></tr><tr><td>Chi phí</td><td>Thường tính theo gói, công người thao tác&nbsp;tính&nbsp;riêng</td><td>Phí theo mô hình và tính năng, cộng công tích hợp&nbsp;và&nbsp;duyệt</td></tr><tr><td>Chất lượng&nbsp;đầu&nbsp;ra</td><td>Người sửa câu lệnh ngay từng lượt khi kết&nbsp;quả&nbsp;lệch</td><td>Mẫu đầu vào cố định, cần đo lại khi đổi&nbsp;phiên&nbsp;bản</td></tr><tr><td>Bảo trì</td><td>Ít việc kỹ thuật, cách làm nằm ở thói quen&nbsp;từng&nbsp;người</td><td>Cần người theo dõi kết nối, khóa truy cập và&nbsp;phiên&nbsp;bản</td></tr></tbody></table>
+<p>Bảng chỉ nêu xu hướng chung, vì phí, hạn mức và quyền đổi theo nhà cung cấp, gói và&nbsp;thời&nbsp;điểm.</p>
+<!-- cta:nut -->
+<figure class="kb-fig"><img src="/assets/kb/api-la-gi-ai-marketing/02-api-la-gi-ai-marketing.webp" srcset="/assets/kb/api-la-gi-ai-marketing/02-api-la-gi-ai-marketing-800.webp 800w, /assets/kb/api-la-gi-ai-marketing/02-api-la-gi-ai-marketing.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Hai con đường dùng AI, một qua giao diện chat do người thao tác và một qua API do phần mềm gửi yêu cầu" width="1600" height="900"><figcaption>Cùng một việc có thể đi qua giao diện chat hoặc qua API</figcaption></figure>
+<p>ChatGPT và nền tảng API có hệ thống thanh toán riêng, theo <a href="https://help.openai.com/vi-vn/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform">trang thanh toán của OpenAI</a>, nên tên gói chat chưa cho bạn biết tài khoản API dùng được hay chưa. Một số gói Pro và Business đủ điều kiện có thể nhận <a href="https://help.openai.com/vi-vn/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions">tín dụng API</a> sau khi kích hoạt, nhưng thành viên Business vẫn cần được cấp riêng quyền vào tổ chức và dự án API, tính&nbsp;đến&nbsp;tháng&nbsp;12/2026.</p>
+<p>Bối cảnh thay đổi hạn mức của gói chat nằm trong bài tin <a href="/goc-kien-thuc/tin-tuc-goc-nhin/chatgpt-gop-han-muc-chat-work/">ChatGPT gộp hạn mức với Codex</a>, nhưng bài đó không thay trang chính sách&nbsp;hiện&nbsp;hành.</p>
+<h2>API hoạt động như thế nào khi gọi dịch vụ AI?</h2>
+<p>Trong luồng minh họa, phần mềm gửi yêu cầu tới dịch vụ AI, dịch vụ kiểm tra quyền truy cập rồi chạy mô hình, và phần mềm lưu phản hồi thành bản nháp chờ người duyệt quyết định có dùng&nbsp;hay&nbsp;không.</p>
+<figure class="kb-fig"><img src="/assets/kb/api-la-gi-ai-marketing/03-api-la-gi-ai-marketing.webp" srcset="/assets/kb/api-la-gi-ai-marketing/03-api-la-gi-ai-marketing-800.webp 800w, /assets/kb/api-la-gi-ai-marketing/03-api-la-gi-ai-marketing.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Luồng một yêu cầu API từ thông tin sản phẩm đến bản nháp chờ duyệt, gồm gửi yêu cầu, kiểm tra quyền, mô hình xử lý và phản hồi" width="1600" height="900"><figcaption>Một yêu cầu API đi từ thông tin sản phẩm đến bản nháp chờ duyệt</figcaption></figure>
+<h3>Kết nối API là gì trong luồng dữ liệu?</h3>
+<p>Kết nối API là việc thiết lập để hai hệ thống trao đổi dữ liệu theo tài liệu giao diện. Điểm cuối (endpoint) là địa chỉ nhận yêu cầu, phản hồi là kết quả hoặc lỗi trả về, còn mã trạng thái HTTP (giao thức truyền dữ liệu của web) cho biết yêu cầu được xử lý&nbsp;thế&nbsp;nào.</p>
+<h3>Ví dụ về API tạo bản nháp email</h3>
+<div class="kb-case"><p class="kb-case__t">Ba phép đếm cho một lần&nbsp;chạy&nbsp;thử</p><p>Ví dụ: một cửa hàng nội thất chạy thử trên 8 mẫu sản phẩm. Ứng dụng gửi 10 yêu cầu, gồm 2 lần gửi lại do kết nối gián đoạn, và lưu 8 bản nháp khác nhau. Người duyệt chấp nhận 6 bản. Trong ví dụ này, tỷ lệ đạt là 6 trên 8 bản khác nhau, còn 6 trên 10 yêu cầu sẽ thấp đi vì tính cả lần gửi lại; các số chỉ là&nbsp;giả&nbsp;định.</p><dl class="kb-case__m"><div><dt>10</dt><dd>Yêu cầu API&nbsp;đã&nbsp;gửi</dd></div><div><dt>8</dt><dd>Bản nháp khác nhau&nbsp;được&nbsp;lưu</dd></div><div><dt>6</dt><dd>Bản nháp&nbsp;được&nbsp;duyệt</dd></div></dl></div>
+<h3>Khóa API và giới hạn yêu cầu</h3>
+<p>Khóa API là thông tin xác thực để dịch vụ biết ai đang gọi, và theo <a href="https://developers.openai.com/api/reference/overview">tài liệu API của OpenAI</a>, khóa phải được giữ bí mật, không để lộ trong mã phía&nbsp;người&nbsp;dùng.</p>
+<p>Giới hạn gọi có thể tính theo số yêu cầu và lượng token (đơn vị dữ liệu mô hình xử lý) trong một khoảng thời gian, theo <a href="https://developers.openai.com/api/docs/guides/rate-limits">hướng dẫn giới hạn của OpenAI</a>; cách tính <a href="/goc-kien-thuc/ai-marketing/token-ai-la-gi-han-muc-thay-doi/">token đầu vào và đầu ra</a> có&nbsp;bài&nbsp;riêng.</p>
+<!-- cta:mid -->
+<h2>Khi nào đội marketing cần tích hợp API?</h2>
+<p>Đội marketing nên cân nhắc tích hợp API khi có tác vụ lặp lại, đầu vào đủ ổn định và người chịu trách nhiệm bảo trì. Khi dữ liệu chưa được phép dùng hoặc tiêu chí duyệt còn đổi liên tục, cách làm hiện tại thường phù&nbsp;hợp&nbsp;hơn.</p>
+<h3>API dùng để làm gì trong marketing?</h3>
+<p>API dùng để đưa một khâu lặp lại ra khỏi thao tác tay: lấy thông tin từ một hệ thống, nhờ dịch vụ AI xử lý rồi lưu kết quả vào nơi đội nội dung làm việc. Phối hợp nhiều tác vụ thuộc về <a href="/goc-kien-thuc/ai-marketing/agentic-workflow-la-gi/">quy trình phối hợp các tác vụ AI</a>, còn API chỉ là phần&nbsp;kết&nbsp;nối.</p>
+<p>Bốn điều kiện nên có trước khi tích&nbsp;hợp&nbsp;gồm:</p>
+<ul>
+<li>Tác vụ lặp lại đủ nhiều và đầu vào ổn định, như bảng thông tin sản phẩm đã thành <a href="/goc-kien-thuc/ai-marketing/du-lieu-co-cau-truc/">dữ liệu có&nbsp;cấu&nbsp;trúc</a>.</li>
+<li>Dữ liệu gửi đi đã được phép dùng và đã bỏ thông tin nhận diện không&nbsp;cần&nbsp;thiết.</li>
+<li>Có tiêu chí nghiệm thu rõ và một người duyệt chịu trách nhiệm&nbsp;từng&nbsp;bản.</li>
+<li>Có người kỹ thuật bảo trì kết nối và theo dõi lỗi khi nhà cung cấp đổi&nbsp;phiên&nbsp;bản.</li>
+</ul>
+<figure class="kb-fig"><img src="/assets/kb/api-la-gi-ai-marketing/04-api-la-gi-ai-marketing.webp" srcset="/assets/kb/api-la-gi-ai-marketing/04-api-la-gi-ai-marketing-800.webp 800w, /assets/kb/api-la-gi-ai-marketing/04-api-la-gi-ai-marketing.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Danh sách kiểm bốn điều kiện trước khi tích hợp API cho một tác vụ marketing" width="1600" height="900"><figcaption>Thiếu điều kiện nào thì giữ giao diện chat cho tới khi đủ</figcaption></figure>
+<h3>Khi nào nên giữ cách làm hiện tại?</h3>
+<p>Công việc ít lặp lại, đầu vào đổi mỗi lần hoặc chưa có người bảo trì là dấu hiệu nên giữ giao diện chat, như trong bài về <a href="/goc-kien-thuc/ai-marketing/chat-gpt-la-gi-ung-dung-seo-marketing/">tác vụ marketing trên ChatGPT</a>. Ngoại lệ là khi bạn bắt buộc kiểm soát nơi lưu dữ liệu hoặc nối vào hệ thống nội bộ riêng, lúc đó tích hợp có thể đáng làm dù số tác&nbsp;vụ&nbsp;ít.</p>
+<h2>Quy trình thử API với bản nháp email</h2>
+<p>Lần thử đầu nên bắt đầu bằng một mẫu đầu vào được phép dùng, tiêu chí chấp nhận rõ và một nơi lưu bản nháp có người duyệt. Đây là thiết kế thử nghiệm, chưa phải kết quả triển khai. Quy trình gồm bốn bước, người kỹ thuật phụ trách kết nối và người nội dung duyệt&nbsp;bản&nbsp;nháp.</p>
+<h3>Bước 1: Chốt dữ liệu và tiêu chí bản nháp</h3>
+<p>Người duyệt chốt thông tin sản phẩm được gửi đi, đối tượng đọc và tiêu chí đúng cho bản nháp. Trước khi chốt, hãy kiểm tra quyền dùng dữ liệu, chỉ gửi trường cần thiết và bỏ thông tin nhận diện cá nhân, theo cách <a href="/goc-kien-thuc/ai-marketing/cach-lam-sach-du-lieu-truoc-ai-marketing/">làm sạch dữ liệu</a> trước khi&nbsp;dùng&nbsp;AI.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> mẫu đầu vào cùng tiêu chí nghiệm thu đã được người duyệt&nbsp;chấp&nbsp;nhận.</p>
+<h3>Bước 2: Kiểm tra quyền và cấu hình kết nối</h3>
+<p>Người kỹ thuật kiểm tra quyền API, nguồn thanh toán, hạn mức và chính sách dữ liệu của đúng tính năng sẽ dùng. Theo <a href="https://openai.com/vi-VN/enterprise-privacy/">trang quyền riêng tư của OpenAI</a>, dữ liệu API mặc định không dùng để huấn luyện mô hình, nhưng <a href="https://developers.openai.com/api/docs/guides/your-data">tài liệu kiểm soát dữ liệu</a> nêu rằng dữ liệu vẫn có thể nằm trong nhật ký giám sát lạm dụng, tính&nbsp;đến&nbsp;tháng&nbsp;12/2026.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> cấu hình thử đã kiểm tra bằng dữ liệu mẫu, kèm ghi chú về quyền và chính sách&nbsp;dữ&nbsp;liệu.</p>
+<figure class="kb-fig"><img src="/assets/kb/api-la-gi-ai-marketing/05-api-la-gi-ai-marketing.webp" srcset="/assets/kb/api-la-gi-ai-marketing/05-api-la-gi-ai-marketing-800.webp 800w, /assets/kb/api-la-gi-ai-marketing/05-api-la-gi-ai-marketing.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Bốn bước thử API từ chốt dữ liệu, kiểm tra quyền, gửi yêu cầu đến duyệt bản nháp, mỗi bước có đầu ra" width="1600" height="900"><figcaption>Mỗi bước kết thúc bằng một đầu ra có thể kiểm tra</figcaption></figure>
+<h3>Bước 3: Gửi yêu cầu và lưu bản nháp</h3>
+<p>Ứng dụng gửi thông tin sản phẩm cùng yêu cầu soạn email, nhận phản hồi rồi lưu tiêu đề, nội dung và mã bản nháp ở trạng thái chờ duyệt. Nhật ký thử ghi ngày thử, nhà cung cấp, phiên bản mô hình, gói sử dụng và phạm vi mẫu, không ghi khóa&nbsp;truy&nbsp;cập.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> bản nháp chờ duyệt kèm nhật&nbsp;ký&nbsp;thử.</p>
+<h3>Bước 4: Duyệt nội dung và kiểm tra lỗi</h3>
+<p>Người duyệt đối chiếu bản nháp với thông tin sản phẩm, lời hứa và giọng thương hiệu, rồi đánh dấu đạt, cần sửa hoặc loại. <a href="https://developers.openai.com/api/docs/guides/safety-best-practices">Hướng dẫn an toàn của OpenAI</a> cũng khuyến nghị có người kiểm tra đầu ra trước khi&nbsp;sử&nbsp;dụng.</p>
+<p class="kb-out"><strong>Đầu ra:</strong> trạng thái duyệt của từng bản và công sửa đã&nbsp;ghi&nbsp;nhận.</p>
+<h2>Lỗi tích hợp và điểm dừng thử nghiệm</h2>
+<p>Lỗi tích hợp gồm hai nhóm: lỗi kết nối, khi yêu cầu không đến nơi hoặc bị từ chối, và lỗi nội dung, khi yêu cầu chạy xong nhưng bản nháp sai hoặc thiếu. Thử nghiệm nên dừng khi dữ liệu vượt phạm vi được phép, chi tiêu vượt mức đã đặt, lỗi lặp lại chưa rõ nguyên nhân hoặc không có&nbsp;người&nbsp;duyệt.</p>
+<h3>Gọi thành công nhưng nội dung chưa đạt</h3>
+<div class="kb-case"><p class="kb-case__t">Mã thành công chưa xác nhận nội&nbsp;dung&nbsp;đúng</p><p>Ví dụ: ứng dụng nhận mã thành công và lưu bản nháp giới thiệu một mẫu sofa, nhưng email nhắc tới ưu đãi không có trong thông tin sản phẩm. Trong ví dụ này, lỗi nằm ở nội dung, còn kết nối&nbsp;vẫn&nbsp;chạy.</p><dl class="kb-case__m"><div><dt>Cách làm sai</dt><dd>Chuyển ngay phản hồi AI tới&nbsp;khách&nbsp;hàng</dd></div><div><dt>Cách làm đúng</dt><dd>Lưu bản nháp, đối chiếu thông tin sản phẩm&nbsp;rồi&nbsp;duyệt</dd></div></dl></div>
+<figure class="kb-fig"><img src="/assets/kb/api-la-gi-ai-marketing/06-api-la-gi-ai-marketing.webp" srcset="/assets/kb/api-la-gi-ai-marketing/06-api-la-gi-ai-marketing-800.webp 800w, /assets/kb/api-la-gi-ai-marketing/06-api-la-gi-ai-marketing.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Hai cổng kiểm gồm kết nối kỹ thuật thành công và nội dung bản nháp đạt, đứng nối tiếp nhau" width="1600" height="900"><figcaption>Qua cổng kỹ thuật chưa có nghĩa là qua cổng nội dung</figcaption></figure>
+<p>Theo <a href="https://developers.openai.com/api/reference/overview">tài liệu API của OpenAI</a>, đầu ra mô hình có tính biến thiên và hành vi có thể đổi giữa các phiên bản, nên bạn cần đánh giá lại bản nháp mỗi khi đổi&nbsp;phiên&nbsp;bản.</p>
+<p>Gửi lại yêu cầu sau lỗi có thể tạo bản nháp trùng, và <a href="https://developers.openai.com/api/docs/guides/rate-limits">hướng dẫn giới hạn của OpenAI</a> nêu rằng không nên gửi lại mọi lỗi theo cùng một cách, nên hãy đọc mã lỗi chi tiết và gắn mã công việc cho&nbsp;từng&nbsp;bản.</p>
+<!-- cta:late -->
+<h2>Chi phí trên mỗi bản nháp được duyệt</h2>
+<p>Chi phí mỗi bản nháp được duyệt bằng tổng phí API, công tích hợp phân bổ, vận hành và công duyệt trong kỳ thử, chia cho số bản nháp khác nhau được chấp nhận. Con số chỉ có nghĩa khi so cùng tác vụ, cùng kỳ thử và cùng tiêu chí nghiệm thu, theo bốn chỉ số trong&nbsp;bảng&nbsp;sau.</p>
+<table><caption>Bốn chỉ số để tính chi phí và công sửa trên bản được duyệt</caption><colgroup><col style="width:24%"><col style="width:38%"><col style="width:38%"></colgroup><thead><tr><th>Chỉ số</th><th>Cách tính và dữ liệu</th><th>Giới hạn khi đọc</th></tr></thead><tbody><tr><td>Tỷ lệ bản&nbsp;nháp&nbsp;đạt</td><td>Số bản khác nhau được duyệt chia số bản khác nhau&nbsp;được&nbsp;chấm</td><td>Không lấy số yêu cầu làm mẫu số vì lần gửi lại làm tỷ lệ&nbsp;thấp&nbsp;đi</td></tr><tr><td>Công sửa</td><td>Tổng thời gian duyệt và sửa chia cho số bản được&nbsp;chấp&nbsp;nhận</td><td>Phụ thuộc người duyệt, nên ghi rõ ai duyệt và mẫu&nbsp;đã&nbsp;chấm</td></tr><tr><td>Chi phí mỗi bản&nbsp;được&nbsp;duyệt</td><td>Phí API, tích hợp phân bổ, vận hành, công duyệt chia số&nbsp;bản&nbsp;đạt</td><td>Chưa có bản đạt thì ghi chưa xác định, không ghi&nbsp;bằng&nbsp;không</td></tr><tr><td>Độ trễ</td><td>Thời gian nhận phản hồi và thời gian từ giao việc đến bản&nbsp;được&nbsp;duyệt</td><td>Phản hồi nhanh chưa chứng minh năng suất cả quy&nbsp;trình&nbsp;tăng</td></tr></tbody></table>
+<p>Khung này đo chi phí làm việc, không đo doanh thu: bản nháp được duyệt chưa chứng minh email đã gửi hay tạo ra đơn hàng. Hãy tính cả tác vụ làm trên giao diện chat bằng cùng tiêu chí để có con số&nbsp;so&nbsp;sánh.</p>
+<p>Ví dụ: kỳ thử có phí API 100.000 đồng, công tích hợp phân bổ 400.000 đồng, công duyệt và sửa 400.000 đồng, và 6 bản được duyệt. Trong ví dụ này, mỗi bản tốn 900.000 đồng chia 6, tức 150.000 đồng; các số chỉ là&nbsp;giả&nbsp;định.</p>
+<figure class="kb-fig"><img src="/assets/kb/api-la-gi-ai-marketing/07-api-la-gi-ai-marketing.webp" srcset="/assets/kb/api-la-gi-ai-marketing/07-api-la-gi-ai-marketing-800.webp 800w, /assets/kb/api-la-gi-ai-marketing/07-api-la-gi-ai-marketing.webp 1600w" sizes="(min-width: 840px) 760px, 100vw" alt="Phép chia tổng chi phí cho số bản nháp được duyệt để ra chi phí mỗi bản" width="1600" height="900"><figcaption>Chi phí mỗi bản được tính trên số bản được duyệt</figcaption></figure>
+<!-- faq -->
+<!-- cta:nut -->
+<h2>Sau khi hiểu API là gì, nên thử tác vụ nào trước?</h2>
+<p>Tạo bản nháp email từ thông tin sản phẩm đã được phép dùng là tác vụ khởi đầu phù hợp khi đội có mẫu đầu vào ổn định, tiêu chí duyệt rõ và người kỹ thuật bảo trì. Quyết định mở rộng nên dựa trên tỷ lệ bản đạt, công sửa và chi phí đo được trong&nbsp;kỳ&nbsp;thử.</p>
+<p>Sau kỳ thử có ba hướng: tiếp tục khi bản nháp đạt tiêu chí và chi tiêu nằm trong tầm kiểm soát, sửa thiết kế khi lỗi tập trung ở dữ liệu hoặc cách lưu phản hồi, dừng khi công sửa, bảo trì hoặc quyền dùng dữ liệu chưa&nbsp;hợp&nbsp;lý.</p>
+<p>Việc làm ngay trong tuần này là lập bảng vài mẫu sản phẩm đã duyệt và viết tiêu chí chấm đạt hoặc không đạt cho từng bản nháp. Khung chung nằm trong bài về <a href="/goc-kien-thuc/ai-marketing/ai-marketing-la-gi/">AI Marketing có kiểm duyệt</a>, thuộc <a href="/goc-kien-thuc/ai-marketing/">chuyên mục AI Marketing</a>. Đội của bạn đã có người duyệt những bản nháp&nbsp;đó&nbsp;chưa?</p>

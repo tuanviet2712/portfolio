@@ -5332,7 +5332,7 @@ Chọn một khâu lặp lại tốn nhiều giờ nhất đã có lịch sử d
 
 Đóng gói thông số sản phẩm xác minh và điều cấm tự bịa thay cho câu lệnh chung chung. Ví dụ: đơn vị kế toán tại Hà Nội khóa biểu phí đính kèm và cấm hứa miễn thanh tra thuế. Trong ví dụ này, khóa đầu vào giảm hẳn lỗi suy diễn. Để viết prompt hiệu quả, mỗi tác vụ cần khóa đầu vào và điều cấm ngay từ đầu.
 
-Đầu ra: Hồ sơ ngữ cảnh chuẩn và mẫu câu lệnh dùng chung cho nhóm.
+Đầu ra: Hồ sơ ngữ cảnh chuẩn và mẫu câu lệnh dùng chung cho nhóm. Khi đội chuyển sang tích hợp API, bộ câu lệnh này phải được gắn vào mỗi yêu cầu gửi đi.
 
 [Hình: Thử nghiệm hẹp trên một tác vụ có đầu vào chuẩn và đối chiếu với baseline trước khi nhân rộng]
 
