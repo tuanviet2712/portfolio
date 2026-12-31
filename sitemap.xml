@@ -30,13 +30,13 @@
   <!-- KB:SITEMAP (tạo bởi tools/kb/build-kb.cjs) -->
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/marketing/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -57,6 +57,39 @@
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/marketing/cpm-la-gi-chi-phi-hien-thi/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cpm-la-gi-chi-phi-hien-thi/417297066c/cpm-la-gi-chi-phi-hien-thi.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cpm-la-gi-chi-phi-hien-thi/417297066c/cpm-la-gi-chi-phi-hien-thi/01-cpm-la-gi-chi-phi-hien-thi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cpm-la-gi-chi-phi-hien-thi/417297066c/cpm-la-gi-chi-phi-hien-thi/02-cpm-la-gi-chi-phi-hien-thi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cpm-la-gi-chi-phi-hien-thi/417297066c/cpm-la-gi-chi-phi-hien-thi/03-cpm-la-gi-chi-phi-hien-thi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cpm-la-gi-chi-phi-hien-thi/417297066c/cpm-la-gi-chi-phi-hien-thi/04-cpm-la-gi-chi-phi-hien-thi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cpm-la-gi-chi-phi-hien-thi/417297066c/cpm-la-gi-chi-phi-hien-thi/05-cpm-la-gi-chi-phi-hien-thi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cpm-la-gi-chi-phi-hien-thi/417297066c/cpm-la-gi-chi-phi-hien-thi/06-cpm-la-gi-chi-phi-hien-thi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/cpm-la-gi-chi-phi-hien-thi/417297066c/cpm-la-gi-chi-phi-hien-thi/07-cpm-la-gi-chi-phi-hien-thi.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/claude-desktop-dung-kiem-tra-thiet-bi/</loc>
