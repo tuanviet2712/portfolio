@@ -54,9 +54,42 @@
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/google-bi-danh-cap-ma-gemini/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/google-bi-danh-cap-ma-gemini/a143d999fe/google-bi-danh-cap-ma-gemini.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/google-bi-danh-cap-ma-gemini/a143d999fe/google-bi-danh-cap-ma-gemini/01-google-bi-danh-cap-ma-gemini.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/google-bi-danh-cap-ma-gemini/a143d999fe/google-bi-danh-cap-ma-gemini/02-google-bi-danh-cap-ma-gemini.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/google-bi-danh-cap-ma-gemini/a143d999fe/google-bi-danh-cap-ma-gemini/03-google-bi-danh-cap-ma-gemini.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://letuanviet.com/assets/kb/le-tuan-viet.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/google-bi-danh-cap-ma-gemini/a143d999fe/google-bi-danh-cap-ma-gemini/04-google-bi-danh-cap-ma-gemini.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/google-bi-danh-cap-ma-gemini/a143d999fe/google-bi-danh-cap-ma-gemini/05-google-bi-danh-cap-ma-gemini.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/google-bi-danh-cap-ma-gemini/a143d999fe/google-bi-danh-cap-ma-gemini/06-google-bi-danh-cap-ma-gemini.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://img.letuanviet.com/kb/google-bi-danh-cap-ma-gemini/a143d999fe/google-bi-danh-cap-ma-gemini/07-google-bi-danh-cap-ma-gemini.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://letuanviet.com/goc-kien-thuc/ai-marketing/api-la-gi-ai-marketing/</loc>

@@ -1,6 +1,305 @@
 # Lê Tuấn Việt: toàn văn Góc kiến thức, phần lưu trữ 2
 
-> Bài đăng từ 01/12/2026 đến 02/12/2026 (2 bài) của Lê Tuấn Việt, Marketing Leader tại TAKI Group. Mỗi bài ghi rõ địa chỉ gốc; khi trích dẫn, hãy dẫn về địa chỉ đó. Bài mới hơn: https://letuanviet.com/llms-full.txt. Hồ sơ tác giả: https://letuanviet.com/llms.txt
+> Bài đăng từ 01/12/2026 đến 02/12/2026 (3 bài) của Lê Tuấn Việt, Marketing Leader tại TAKI Group. Mỗi bài ghi rõ địa chỉ gốc; khi trích dẫn, hãy dẫn về địa chỉ đó. Bài mới hơn: https://letuanviet.com/llms-full.txt. Hồ sơ tác giả: https://letuanviet.com/llms.txt
+
+---
+
+## Agentic workflow là gì và khi nào nên chọn thay cho automation?
+
+- URL: https://letuanviet.com/goc-kien-thuc/ai-marketing/agentic-workflow-la-gi/
+- Chủ đề: AI Marketing
+- Tác giả: Lê Tuấn Việt
+- Xuất bản: 2026-12-02; cập nhật: 2026-12-02
+- Tóm tắt: Hiểu agentic workflow là gì để chọn đúng mức tự chủ: bước nào giữ automation, bước nào để AI tự chọn và ai duyệt trước khi gửi cho khách hàng tiềm năng.
+
+Agentic workflow là quy trình trong đó mô hình AI được quyền lập kế hoạch, chọn công cụ và đổi bước tiếp theo để đạt mục tiêu, nhưng chỉ trong ranh giới quyền hạn và điều kiện dừng do con người đặt ra. Khi tìm hiểu agentic workflow là gì, nhiều đội marketing gộp nó với mọi quy trình có một bước gọi mô hình ngôn ngữ, trong khi các nguồn kỹ thuật cũng chưa dùng thuật ngữ này hoàn toàn thống nhất. Vì vậy, quyết định thật của người phụ trách không phải là có dùng AI agent hay không, mà là trao cho AI quyền chọn bước ở khâu nào và ai duyệt trước khi phản hồi đến tay khách hàng tiềm năng (lead). Tôi là Lê Tuấn Việt, Marketing Leader tại TAKI Group. Trong bài viết này, tôi làm rõ agentic workflow khác automation ở quyền quyết định nào, cách chọn mức tự chủ cho quy trình nuôi dưỡng khách hàng tiềm năng và điều kiện cần có trước khi chạy thật.
+
+### Tóm tắt nhanh
+
+- Agentic workflow khác automation ở quyền chọn bước: automation chạy đường đi định trước, còn mô hình được lập kế hoạch và gọi công cụ trong ranh giới đã đặt ra.
+- Gắn một bước LLM vào quy trình chưa làm nó thành agentic, và nên chọn mức tự chủ thấp nhất vẫn đáp ứng tiêu chí chấp nhận của tác vụ.
+- Trước hành động gửi ra ngoài cần có điểm duyệt, quyền công cụ tối thiểu, log (nhật ký chạy) đầy đủ, giới hạn vòng lặp và phương án dự phòng (fallback), do một người chịu trách nhiệm.
+- Hiệu quả chỉ kết luận được khi so với mức cơ sở (baseline) của cùng loại tác vụ, kênh và kỳ đo, còn ngưỡng mở rộng hoặc dừng phải chốt trước khi bắt đầu thử.
+
+### Agentic workflow là gì trong marketing?
+
+Agentic workflow là quy trình trong đó mô hình AI được quyền lập kế hoạch, chọn công cụ và đổi bước tiếp theo để đạt mục tiêu, nhưng chỉ trong ranh giới quyền hạn và điều kiện dừng do con người đặt ra. Trong marketing, quy trình ấy thường gắn với việc xử lý khách hàng tiềm năng (lead).
+
+Các nguồn chính chưa dùng thuật ngữ này hoàn toàn thống nhất. Tài liệu của Google Cloud (cập nhật ngày 15/10/2026) mô tả agent lặp lại chu trình lập kế hoạch, suy luận, gọi công cụ ngoài và điều chỉnh hành động để đạt mục tiêu. Hướng dẫn của OpenAI (công bố ngày 15/01/2026) lại định nghĩa agent theo khả năng tự hoàn thành nhiệm vụ thay người dùng, trong khuôn khổ guardrail (rào chắn an toàn).
+
+Anthropic (bài kỹ thuật tháng 12/2024) tách workflow khỏi agent theo quyền điều phối: workflow đi theo đường dẫn lập trình sẵn, còn agent tự quyết quá trình và cách dùng công cụ. Bài này giữ định nghĩa vận hành hẹp ở trên, không trộn cách phân loại của ba nguồn, và hướng tới SME (doanh nghiệp vừa và nhỏ) với một quy trình nuôi dưỡng lead làm tình huống xuyên suốt.
+
+#### Vòng lặp của AI agent workflow
+
+Vòng lặp của một AI agent workflow (quy trình do agent AI điều phối) gồm sáu bước: nhận mục tiêu, đọc trạng thái, lập kế hoạch, chọn công cụ, kiểm tra kết quả, rồi tiếp tục hoặc dừng. Điểm khác với quy trình cố định nằm ở hai bước giữa và bước cuối, nơi mô hình được chọn thay vì chạy theo thứ tự.
+
+[Hình: Hai bước giữa và bước cuối là nơi mô hình được chọn thay vì chạy theo thứ tự cố định]
+
+#### Mục tiêu, bộ nhớ và công cụ
+
+Ba thành phần quyết định agent biết gì và làm được gì, nên cần khai báo trước khi dựng quy trình:
+
+- Mục tiêu và tiêu chí chấp nhận: Đầu ra nào được coi là hoàn tất, kèm giới hạn số vòng lặp và ngân sách cho mỗi lần chạy.
+
+- Bộ nhớ và dữ liệu: Bộ nhớ phiên chỉ giữ ngữ cảnh của lượt chạy hiện tại, còn dữ liệu trong CRM (hệ thống quản lý quan hệ khách hàng) cần phân quyền riêng.
+
+- Công cụ và quyền: Mỗi công cụ là hành động có thể gây hậu quả thật, nên chỉ cấp quyền tối thiểu.
+
+Bộ nhớ ở đây chỉ là dữ liệu được nạp lại cho mỗi lượt chạy. Việc hệ thống tự học hay tự sửa cần một cơ chế riêng và phải được kiểm chứng, nên không coi là thuộc tính mặc định của quy trình có agent.
+
+[Hình: Ba thành phần giới hạn những gì một agent được biết và được làm]
+
+Nếu đội ngũ chưa có nền tảng về việc dùng AI có người kiểm duyệt, nên đọc AI Marketing có kiểm duyệt trước, rồi xem cách luồng công việc có AI được dựng ở mức tổng quát cho doanh nghiệp nhỏ. Các bài khác về chủ đề này nằm trong chuyên mục AI Marketing.
+
+### Agentic workflow khác automation ở đâu?
+
+Khác biệt chính giữa agentic workflow và automation (tự động hóa theo quy tắc) nằm ở quyền quyết định đường đi. Automation chạy logic định trước, bước có LLM (mô hình ngôn ngữ lớn) chỉ diễn giải tại một điểm, còn agentic workflow được chọn bước và công cụ trong giới hạn, nên linh hoạt hơn nhưng khó dự đoán hơn.
+
+#### Quy tắc cố định và quyền tự quyết
+
+Cặp đối lập cốt lõi là quy trình chạy đường đi định trước và hệ thống được quyền chọn bước. Cẩm nang doanh nghiệp của OpenAI chỉ ra một bước LLM vẫn có thể nằm trong workflow cố định khi mô hình chỉ xử lý một phán đoán rồi trả quyền điều phối cho hệ thống. Chỉ khi hệ thống được quyền lập kế hoạch và hành động thì quyền điều phối mới chuyển từ người thiết kế sang mô hình.
+
+Bảng đối chiếu ba mức theo hai trục gồm: ai quyết định bước kế tiếp cùng loại ngoại lệ xử lý được, và mức kiểm soát cần có.
+
+Ba mức xử lý quy trình theo quyền quyết định và mức kiểm soát
+
+| Mức vận hành | Quyền quyết định và ngoại lệ | Mức kiểm soát cần có |
+
+| Automation theo quy tắc | Người thiết kế định trước mọi nhánh, chỉ xử lý được ngoại lệ đã có điều kiện viết sẵn | Kiểm thử từng nhánh, ghi log (nhật ký chạy) và cảnh báo khi dữ liệu không khớp điều kiện. |
+
+| Workflow có một bước LLM | Quy trình vẫn do người thiết kế điều phối, mô hình chỉ phân loại hoặc soạn nháp tại một điểm | Kiểm tra đầu ra của bước LLM, quy tắc chặn trước hành động và người duyệt ở điểm rủi ro |
+
+| Agentic workflow | Mô hình lập kế hoạch, chọn công cụ và đổi đường đi khi gặp ngoại lệ chưa được viết sẵn | Giới hạn công cụ và số vòng lặp, duyệt trước hành động đối ngoại, ghi log đầy đủ |
+
+Ba mức trong bảng mô tả quyền điều phối chứ không xếp hạng chất lượng: mức cao hơn xử lý được nhiều ngoại lệ hơn nhưng cũng mở rộng bề mặt rủi ro, nên cần kiểm soát nhiều hơn chứ không phải ít đi. Nếu còn lẫn giữa hai loại công cụ, bài về AI agent và chatbot phân biệt chúng theo mức tự chủ.
+
+[Hình: Quyền chọn bước tăng dần kéo theo yêu cầu kiểm soát tăng theo]
+
+#### Ngoại lệ và khả năng đổi đường đi
+
+Ví dụ: một công ty nội thất ở Hà Nội nhận khách tiềm năng qua biểu mẫu trên website và muốn phản hồi nhanh hơn. Cách làm sai là trao toàn quyền gửi tin cho mô hình, vì câu hỏi về bảo hành hay đổi trả là ngoại lệ chưa quy tắc nào bao phủ, và tin nhắn sai sẽ đến tay khách ngay lập tức.
+
+Cách làm đúng giữ mô hình ở vai trò phân loại và soạn nháp, giới hạn danh mục công cụ, đặt người duyệt trước bước gửi, ghi log mỗi lần chạy và có sẵn fallback (phương án chuyển sang quy tắc cố định hoặc con người) khi đầu ra không đạt tiêu chí. Muốn nới quyền cho AI thì phải siết kiểm soát trước.
+
+### Bản đồ nuôi dưỡng khách hàng tiềm năng
+
+Quy trình nuôi dưỡng khách hàng tiềm năng bằng agentic workflow đi từ biểu mẫu vào CRM, phân loại nhu cầu, soạn phản hồi, chuyển người duyệt rồi mới gửi hoặc bàn giao. Mỗi chặng trong bốn chặng nêu rõ đầu vào, quyền quyết định, đầu ra và điều kiện dừng của chính nó.
+
+Trong ví dụ này, công ty nội thất ở Hà Nội chỉ liên hệ những khách đã đánh dấu đồng ý nhận tư vấn trên biểu mẫu. Mục tiêu của workflow là đưa mỗi bản ghi tới trạng thái sẵn sàng cho nhân viên tư vấn, không phải tự chốt đơn hàng.
+
+[Hình: Người duyệt đứng trước bước gửi, còn điều kiện dừng áp dụng ở mọi chặng]
+
+#### Đầu vào, quyền truy cập và mục tiêu
+
+Đầu vào gồm các trường biểu mẫu đã duyệt, trạng thái đồng ý liên hệ, lịch sử tương tác cần thiết và tiêu chí phân loại do đội bán hàng chốt. Trong ví dụ này, agent chỉ được đọc những trường ấy, gắn nhãn và soạn nháp; nó chưa được sửa hồ sơ gốc hay gửi tin ra ngoài.
+
+Với công ty nội thất này, nhóm trường được đưa vào mô hình gồm nhu cầu khách ghi trên biểu mẫu, sản phẩm quan tâm và trạng thái đồng ý liên hệ. Nhóm bị loại theo mặc định gồm ghi chú tự do, thông tin thanh toán và giấy tờ cá nhân, vì mô hình không cần những dữ liệu ấy để phân loại nhu cầu.
+
+#### AI phân loại và chọn hành động
+
+Ở chặng này mô hình đọc nội dung khách điền, gán nhãn nhu cầu kèm lý do, rồi chọn hành động trong tập được phép: soạn nháp phản hồi, hỏi thêm một thông tin còn thiếu hoặc chuyển thẳng cho người. Danh mục hành động và tiêu chí gán nhãn nên được ghi vào chỉ dẫn cho mô hình kèm ràng buộc đầu ra rõ ràng.
+
+Khi bản nháp được viết theo hồ sơ từng khách, hãy xem cá nhân hóa bằng AI khác quy tắc cố định ở điểm nào để đặt giới hạn cho đúng mức.
+
+#### Điểm duyệt human-in-the-loop
+
+Điểm duyệt đặt ngay trước hành động gửi ra ngoài: người phụ trách xem nhãn, lý do và bản nháp rồi duyệt, sửa hoặc từ chối. Với cơ chế human-in-the-loop (có người tham gia duyệt trong vòng lặp), việc chuyển người còn được kích hoạt khi thiếu dữ liệu, thông tin mâu thuẫn hoặc rủi ro vượt ngưỡng đã chốt.
+
+Tài liệu an toàn của OpenAI về Agent Builder (tính đến tháng 11/2026) yêu cầu giữ bước phê duyệt công cụ MCP (giao thức nối mô hình với công cụ và dữ liệu) để người dùng cuối xem và xác nhận từng thao tác.
+
+#### Đầu ra, log và điều kiện dừng
+
+Mỗi lượt chạy cần để lại nhãn phân loại, lý do, bản nháp, trạng thái duyệt, người xử lý tiếp và log. Bộ khung AI RMF Playbook của NIST (Viện Tiêu chuẩn và Công nghệ Quốc gia Hoa Kỳ, năm 2023) khuyến nghị duy trì lịch sử và nhật ký kiểm toán để rà soát nguồn lỗi, thiên lệch hoặc lỗ hổng của hệ thống AI.
+
+Sáu điều kiện dừng gồm: hoàn tất mục tiêu, hết số vòng cho phép, lỗi lặp lại, thiếu quyền, đầu ra không đạt tiêu chí và người duyệt từ chối. Bài Building effective agents của Anthropic (tháng 12/2024) nêu giới hạn số vòng lặp là một ví dụ điều kiện dừng để giữ khả năng kiểm soát, còn hướng dẫn xây agent của OpenAI (công bố ngày 15/01/2026) coi giới hạn số lần thử hoặc số hành động là điều kiện chuyển quyền cho người.
+
+### Khi nào no-code workflow là đủ?
+
+No-code workflow (quy trình dựng bằng công cụ không cần viết mã) là đủ khi tác vụ ổn định, đầu vào có cấu trúc, ngoại lệ ít và đường đi mô tả được bằng quy tắc. Chỉ nên tăng lên mức agentic khi tác vụ cần đổi đường đi theo ngữ cảnh và đã có dữ liệu cùng người duyệt.
+
+#### Ba mức tự chủ cho SME
+
+Ba mức gồm automation theo quy tắc, workflow có một bước LLM và agentic workflow. Bảng chọn so sánh chúng theo bốn trục: độ bất định của tác vụ, dữ liệu sẵn có, rủi ro khi sai và năng lực kiểm duyệt, kèm điều phải đánh đổi.
+
+Bảng chọn ba mức tự chủ theo độ bất định, dữ liệu, rủi ro và người duyệt
+
+| Mức tự chủ | Phù hợp khi | Đánh đổi |
+
+| Automation theo quy tắc | Ít ngoại lệ, dữ liệu có cấu trúc, sai chỉ gây hậu quả nhỏ và kiểm được bằng quy tắc. | Không tự xử lý được yêu cầu lạ, mỗi tình huống mới phải có người viết thêm quy tắc |
+
+| Workflow có một bước LLM | Chỉ một công đoạn có ngữ cảnh mơ hồ, dữ liệu đủ sạch, rủi ro vừa phải và có người duyệt. | Đầu ra của bước LLM vẫn có thể sai, nên cần tiêu chí kiểm tra và người duyệt trước khi gửi |
+
+| Agentic workflow | Không lường trước mọi bước, dữ liệu đủ dùng, rủi ro kiểm soát được và có người duyệt kèm log. | Khó dự đoán hơn, tốn công giám sát và chi phí gọi API (giao diện lập trình ứng dụng) khó ước trước |
+
+Bảng này nêu tiêu chí lựa chọn chứ không đặt ngưỡng số: mỗi doanh nghiệp tự chốt ngưỡng lỗi và chi phí trên dữ liệu của mình trước khi thử, vì ngưỡng phụ thuộc hậu quả khi sai và công duyệt mà đội ngũ gánh được.
+
+[Hình: Chọn mức thấp nhất vẫn đáp ứng tiêu chí chấp nhận của tác vụ]
+
+#### Độ bất định, dữ liệu, rủi ro và người duyệt
+
+Bốn câu hỏi giúp chọn mức: tác vụ có nhiều tình huống chưa lường trước không, dữ liệu đầu vào đủ sạch để mô hình đọc không, một phản hồi sai đến tay khách gây hậu quả gì, và đội ngũ có đủ người duyệt cho mức tự chủ đó không. Tôi ưu tiên mức thấp nhất vẫn đáp ứng tiêu chí chấp nhận, vì mỗi bậc thêm quyền là thêm một lớp phải kiểm toán.
+
+### Cách thử agentic workflow ở phạm vi nhỏ
+
+SME nên thử agentic workflow trên một tác vụ hẹp, có baseline (mức cơ sở của cách làm hiện tại), dữ liệu đã chuẩn hóa và đầu ra dễ duyệt. Bốn bước thử nêu việc cần làm, người chịu trách nhiệm và dấu hiệu hoàn tất; chưa đạt thì quay về workflow cố định.
+
+#### Bước 1: Chốt mục tiêu và baseline
+
+Chọn một tác vụ hẹp, như phân loại và soạn nháp phản hồi cho khách điền biểu mẫu, rồi đo cách làm hiện tại về thời gian, chi phí và độ chính xác. Cẩm nang doanh nghiệp của OpenAI khuyến nghị lập baseline này trước khi đánh giá agent, để có mốc so sánh. Người phụ trách kênh chịu trách nhiệm chốt phiếu đo.
+
+Đầu ra: phiếu đo baseline kèm tiêu chí chấp nhận do người phụ trách kênh ký duyệt.
+
+#### Bước 2: Chuẩn hóa dữ liệu và quyền
+
+Lập danh mục trường CRM được đưa vào mô hình, công cụ được phép gọi và hành động bị cấm, trong đó quyền gửi tách khỏi quyền soạn nháp. Chủ dữ liệu của doanh nghiệp là người phê duyệt danh mục này.
+
+Đầu ra: danh mục trường, công cụ và hành động bị cấm đã có chữ ký của chủ dữ liệu.
+
+#### Bước 3: Chạy sandbox có điểm duyệt
+
+Chạy trong sandbox (môi trường thử cách ly) với một tập tình huống đại diện, gồm cả ca thiếu dữ liệu và ca ngoại lệ, và không cho hệ thống tự gửi tin ra ngoài. Mỗi lần người duyệt sửa hoặc từ chối đều ghi lý do, rồi quay lại chỉnh cách viết chỉ dẫn cho AI và danh mục hành động trước vòng thử kế tiếp.
+
+Đầu ra: mọi lượt chạy có log và trạng thái duyệt, kèm số lượt chạy, loại tác vụ và cấu hình mô hình đã dùng.
+
+#### Bước 4: Đo lại và quyết định mở rộng
+
+So kết quả sandbox với baseline trong cùng loại tác vụ, cấu hình, kênh và kỳ đo, rồi chọn một trong ba quyết định: mở rộng, sửa hoặc dừng. Ngưỡng cho cả ba quyết định phải được chốt từ Bước 1, không chỉnh lại sau khi đã thấy số.
+
+Đầu ra: biên bản quyết định mở rộng, sửa hoặc dừng, có người ký và kỳ đo tiếp theo.
+
+[Hình: Mỗi bước có một đầu ra kiểm được trước khi sang bước kế tiếp]
+
+### Rủi ro khi triển khai agentic workflow là gì?
+
+Rủi ro khi triển khai agentic workflow gồm bốn nhóm: vòng lặp và chi phí, dữ liệu và quyền công cụ, đầu vào không đáng tin, phản hồi sai đến khách. Rào chắn nên đứng ngoài mô hình: hành động gửi ra ngoài cần điểm duyệt hoặc cơ chế chặn độc lập với quyết định của mô hình.
+
+#### Chi phí API và vòng lặp lỗi
+
+Khi thiếu điều kiện dừng, một lỗi lặp lại có thể khiến agent gọi công cụ và API liên tục, đẩy chi phí lên mà không ai hay biết. Vì vậy mỗi lượt chạy cần giới hạn số lần gọi, thời gian và ngân sách; vượt ngưỡng thì ngắt và chuyển người xử lý. Mỗi lần gọi công cụ đều thêm token AI vào lượt chạy, nên chi phí cần được giới hạn.
+
+#### Dữ liệu CRM và quyền truy cập
+
+Chỉ đưa vào mô hình những trường CRM thật sự cần cho nhiệm vụ. AI RMF Playbook (NIST, năm 2023) nêu giảm thiểu dữ liệu bằng khử định danh hoặc tổng hợp là một biện pháp hỗ trợ kiểm soát rủi ro riêng tư, nhưng có thể đánh đổi độ chính xác của hệ thống.
+
+Về quyền, hướng dẫn Excessive Agency (bản 2026) của OWASP (tổ chức cộng đồng về an toàn phần mềm) quy rủi ro trao quyền quá mức về ba nhóm nguyên nhân: chức năng quá rộng, quyền quá cao và mức tự chủ quá lớn. Khuyến nghị đi kèm là chỉ cấp những công cụ tối thiểu cần cho nhiệm vụ.
+
+[Hình: Rào chắn đặt ngoài mô hình để quyết định của AI không tự gỡ được]
+
+#### Đầu vào thiếu và giới hạn ngữ cảnh
+
+Nội dung khách điền, email và dữ liệu truy xuất đều là đầu vào không đáng tin. Một biểu mẫu có thể chứa câu chỉ dẫn gài sẵn nhằm điều khiển công cụ, gọi là prompt injection (chèn chỉ dẫn độc hại vào dữ liệu đầu vào); tài liệu an toàn của OpenAI (tính đến tháng 11/2026) cho biết đầu ra có cấu trúc và cô lập dữ liệu giảm đáng kể rủi ro này nhưng không loại bỏ hoàn toàn.
+
+Giới hạn ngữ cảnh (context window, lượng thông tin mô hình xử lý được trong một lượt) cần được xử lý bằng cách chọn dữ liệu thật cần thiết và kiểm tra trường bị thiếu. Khi thiếu dữ liệu, mô hình dễ lấp chỗ trống bằng nội dung nghe hợp lý nhưng sai, như bài về rủi ro ảo giác AI đã mô tả.
+
+#### Fallback khi AI suy luận sai
+
+Fallback nên có ba nhánh: quay về nhánh quy tắc cố định, tạo yêu cầu xử lý thủ công cho người phụ trách và giữ bản nháp chưa duyệt ở trạng thái chờ. Tuyệt đối không tự gửi phản hồi chưa được người duyệt. Với một website làm bằng AI chưa có người bảo trì, ba nhánh này cần được ghi thành quy trình trước khi chạy.
+
+Trước khi chạy thật, mỗi mục trong checklist sáu việc sau cần có người trả lời “có”:
+
+- Danh mục trường CRM đưa vào mô hình đã được chủ dữ liệu duyệt và loại bỏ trường không cần thiết.
+
+- Công cụ chỉ ở quyền tối thiểu, và quyền gửi tách khỏi quyền soạn nháp.
+
+- Số vòng lặp, thời gian và ngân sách của mỗi lượt chạy đã có giới hạn.
+
+- Mỗi lượt chạy ghi log gồm đầu vào đã lọc, công cụ đã gọi, kết quả và người duyệt.
+
+- Fallback đã được thử, kể cả khi mô hình lỗi hoặc hết hạn mức.
+
+- Có tên một người chịu trách nhiệm khi hệ thống dừng hoặc gửi sai.
+
+### Khung đo hiệu quả và ngưỡng mở rộng
+
+Hiệu quả của agentic workflow phải được so với baseline trong cùng phạm vi thử, không chỉ nhìn tốc độ. Khung đo cần nối tỷ lệ lỗi, công sửa, chi phí và thời gian xử lý với chất lượng khách hàng tiềm năng; mỗi chỉ số có công thức, nguồn dữ liệu và giới hạn quy kết.
+
+#### Baseline, chỉ số và kỳ đo
+
+Khung đo gồm bốn chỉ số, mỗi chỉ số kèm cách tính, nguồn dữ liệu và giới hạn khi đọc. Hãy đo cùng loại tác vụ, cùng kênh và cùng kỳ với baseline đã ghi ở Bước 1.
+
+Bốn chỉ số đo agentic workflow so với baseline
+
+| Chỉ số | Cách tính và nguồn dữ liệu | Giới hạn khi đọc |
+
+| Tỷ lệ lỗi | Số lượt bị từ chối theo tiêu chí chia cho tổng lượt đã duyệt, lấy dữ liệu từ log và phiếu kiểm tra. | Phụ thuộc người duyệt có chấm nhất quán không, cần định nghĩa rõ thế nào là một lỗi |
+
+| Tỷ lệ phải sửa | Số đầu ra cần chỉnh tay chia tổng đầu ra đã duyệt, tách sửa nhỏ với sửa làm đổi quyết định | Sửa nhỏ về câu chữ khác sửa nội dung, gộp chung sẽ che mất công sửa thật của người duyệt |
+
+| Chi phí trên đầu ra duyệt | Chi phí API, công cụ và công duyệt trong kỳ chia số đầu ra đạt chuẩn, tính từ hóa đơn và bảng công | Chỉ tính tổng hóa đơn API sẽ bỏ sót công duyệt, nên baseline cũng phải tính theo cùng một cách. |
+
+| Thời gian xử lý | Khoảng từ lúc nhận biểu mẫu đến lúc có đầu ra được duyệt, lấy dấu thời gian từ CRM và log | Thời gian chờ người duyệt có thể lấn át thời gian máy chạy, nên cần tách riêng hai phần khi báo cáo. |
+
+Kỳ thử ngắn và ít lượt chạy khiến tỷ lệ dao động mạnh, nên mỗi chỉ số cần ghi kèm số lượt chạy và loại tác vụ. Kết quả kinh doanh nên tách thành ba tầng gồm tín hiệu tương tác, hành vi đạt chuẩn và kết quả đã xác nhận; chỉ tầng thứ ba mới nói lên doanh thu.
+
+[Hình: Chỉ tầng kết quả đã xác nhận mới nói lên doanh thu]
+
+#### Ngưỡng dừng hoặc chuyển cho người
+
+Ngưỡng mở rộng, sửa hoặc dừng dựa trên baseline và hậu quả khi sai, nên mỗi doanh nghiệp có một bộ ngưỡng riêng. Khi lỗi, chi phí hoặc thời gian vượt ngưỡng đã chốt, hãy chuyển người xử lý và điều tra nguyên nhân trước khi chạy tiếp.
+
+### Câu hỏi thường gặp về agentic workflow
+
+#### Dữ liệu tối thiểu cần chuẩn hóa trước khi thử là gì?
+
+Dữ liệu tối thiểu là danh mục trường CRM được phép đưa vào mô hình, trạng thái đồng ý liên hệ của từng khách và tiêu chí phân loại do đội bán hàng chốt. Các trường này cần cùng định dạng, và trường thiếu phải được đánh dấu thiếu thay vì để mô hình tự điền. Ghi chú tự do và thông tin nhạy cảm không nên đưa vào mô hình theo mặc định.
+
+#### Chi phí API tăng bất thường thì xử lý thế nào?
+
+Cần ngắt workflow ngay khi vượt giới hạn lượt gọi, thời gian hoặc ngân sách đã đặt cho mỗi lượt chạy. Sau đó kiểm tra ba nguyên nhân hay gặp: vòng lặp lặp lại cùng một lỗi, đầu vào quá dài và công cụ bị gọi thừa. Khi đo lại, hãy tính chi phí trên mỗi đầu ra được duyệt thay vì chỉ nhìn tổng hóa đơn.
+
+#### Khi nào chỉ nên dùng automation thay vì agentic workflow?
+
+Chỉ nên dùng automation khi tác vụ lặp lại, đầu vào có cấu trúc và mọi ngoại lệ đã viết được thành quy tắc. Trong trường hợp đó, mô hình không thêm giá trị mà chỉ thêm chi phí, độ khó dự đoán và công kiểm toán. Chỉ khi ngoại lệ thật sự nhiều và khó lường thì mới nên cân nhắc trao thêm quyền chọn bước cho mô hình.
+
+#### Làm sao ngăn phản hồi sai đến tay khách hàng?
+
+Cách ngăn phản hồi sai là xếp bốn lớp chặn: tách quyền soạn nháp khỏi quyền gửi, dùng bộ quy tắc cố định kiểm tra bản nháp, đặt người duyệt trước mọi tin gửi ra ngoài và có fallback khi đầu ra không đạt. Bộ quy tắc có thể cấm câu hứa giá, hứa thời hạn hoặc nêu chính sách chưa có trong danh mục. Log giúp truy lại nguyên nhân sau mỗi lần sai.
+
+#### Có nên tự động gửi email cho mọi lead không?
+
+Không, vì mỗi khách khác nhau về trạng thái đồng ý liên hệ, chất lượng dữ liệu và mức rủi ro của nội dung gửi đi. Giai đoạn thử chỉ nên tạo bản nháp để người phụ trách duyệt. Chỉ nên cân nhắc tự gửi với nhóm rủi ro thấp, khi đã có quy tắc chặn và khả năng thu hồi phù hợp.
+
+#### Đổi mô hình AI thì cần kiểm tra lại những gì?
+
+Cần kiểm tra lại toàn bộ tập tình huống đánh giá với đúng tiêu chí, loại tác vụ và danh mục công cụ như lần thử đầu. Hãy so tỷ lệ lỗi, công sửa, chi phí, thời gian và cách mô hình gọi công cụ với baseline. Không nên mặc định phiên bản mới giữ nguyên chất lượng hoặc mức tuân thủ chỉ dẫn.
+
+### Kết luận
+
+Agentic workflow chỉ đáng chọn khi quyền đổi đường đi giải quyết được độ bất định mà automation xử lý không tốt, còn lại workflow cố định hoặc một bước LLM thường đã đủ. Việc nhỏ trong tuần này là chọn một quy trình đang chạy tay và ghi baseline về thời gian, chi phí, tỷ lệ lỗi bằng dữ liệu CRM sẵn có.
+
+Bài toán vượt quá việc chỉnh từng điểm lẻ khi nhiều quy trình cùng cần phân quyền công cụ, log và điểm duyệt thống nhất. Khi đó doanh nghiệp cần một khung hoạch định và đo lường chung thay vì mỗi quy trình một bộ luật riêng.
+
+Trong quy trình nuôi dưỡng khách hàng của bạn, quyết định nào đang chờ một người duyệt mà bạn chưa muốn giao cho AI?
+
+### Câu hỏi thường gặp
+
+**Dữ liệu tối thiểu cần chuẩn hóa trước khi thử là gì?**
+Dữ liệu tối thiểu là danh mục trường CRM được phép đưa vào mô hình, trạng thái đồng ý liên hệ của từng khách và tiêu chí phân loại do đội bán hàng chốt. Các trường này cần cùng định dạng, và trường thiếu phải được đánh dấu thiếu thay vì để mô hình tự điền. Ghi chú tự do và thông tin nhạy cảm không nên đưa vào mô hình theo mặc định.
+
+**Chi phí API tăng bất thường thì xử lý thế nào?**
+Cần ngắt workflow ngay khi vượt giới hạn lượt gọi, thời gian hoặc ngân sách đã đặt cho mỗi lượt chạy. Sau đó kiểm tra ba nguyên nhân hay gặp: vòng lặp lặp lại cùng một lỗi, đầu vào quá dài và công cụ bị gọi thừa. Khi đo lại, hãy tính chi phí trên mỗi đầu ra được duyệt thay vì chỉ nhìn tổng hóa đơn.
+
+**Khi nào chỉ nên dùng automation thay vì agentic workflow?**
+Chỉ nên dùng automation khi tác vụ lặp lại, đầu vào có cấu trúc và mọi ngoại lệ đã viết được thành quy tắc. Trong trường hợp đó, mô hình không thêm giá trị mà chỉ thêm chi phí, độ khó dự đoán và công kiểm toán. Chỉ khi ngoại lệ thật sự nhiều và khó lường thì mới nên cân nhắc trao thêm quyền chọn bước cho mô hình.
+
+**Làm sao ngăn phản hồi sai đến tay khách hàng?**
+Cách ngăn phản hồi sai là xếp bốn lớp chặn: tách quyền soạn nháp khỏi quyền gửi, dùng bộ quy tắc cố định kiểm tra bản nháp, đặt người duyệt trước mọi tin gửi ra ngoài và có fallback khi đầu ra không đạt. Bộ quy tắc có thể cấm câu hứa giá, hứa thời hạn hoặc nêu chính sách chưa có trong danh mục. Log giúp truy lại nguyên nhân sau mỗi lần sai.
+
+**Có nên tự động gửi email cho mọi lead không?**
+Không, vì mỗi khách khác nhau về trạng thái đồng ý liên hệ, chất lượng dữ liệu và mức rủi ro của nội dung gửi đi. Giai đoạn thử chỉ nên tạo bản nháp để người phụ trách duyệt. Chỉ nên cân nhắc tự gửi với nhóm rủi ro thấp, khi đã có quy tắc chặn và khả năng thu hồi phù hợp.
+
+**Đổi mô hình AI thì cần kiểm tra lại những gì?**
+Cần kiểm tra lại toàn bộ tập tình huống đánh giá với đúng tiêu chí, loại tác vụ và danh mục công cụ như lần thử đầu. Hãy so tỷ lệ lỗi, công sửa, chi phí, thời gian và cách mô hình gọi công cụ với baseline. Không nên mặc định phiên bản mới giữ nguyên chất lượng hoặc mức tuân thủ chỉ dẫn.
+
+### Nguồn tham khảo
+
+- Google Cloud. What are agentic workflows? Mô tả chu trình lập kế hoạch, suy luận, gọi công cụ và điều chỉnh hành động của agent, bản cập nhật ngày 15/10/2026. https://cloud.google.com/discover/agentic-workflows
+- OpenAI. A business leader's guide to working with agents. Ví dụ bước LLM nằm trong workflow cố định và khuyến nghị lập baseline trước khi đánh giá agent. https://cdn.openai.com/business-guides-and-resources/a-business-leaders-guide-to-working-with-agents.pdf
+- OpenAI. A practical guide to building agents. Định nghĩa agent và khuyến nghị giới hạn số lần thử hoặc số hành động, công bố ngày 15/01/2026. https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/
+- Anthropic. Building effective agents. Phân biệt workflow với agent theo quyền điều phối và nêu điều kiện dừng như giới hạn số vòng lặp, tháng 12/2024. https://www.anthropic.com/research/building-effective-agents
+- National Institute of Standards and Technology. AI RMF Playbook, Measure. Khuyến nghị lưu lịch sử, nhật ký kiểm toán và giảm thiểu dữ liệu để kiểm soát rủi ro riêng tư, năm 2023. https://airc.nist.gov/airmf-resources/playbook/measure/
+- OWASP GenAI Security Project. LLM03:2026 Excessive Agency. Ba nhóm nguyên nhân trao quyền quá mức và khuyến nghị chỉ cấp công cụ tối thiểu. https://genai.owasp.org/llm2026/llm032026-excessive-agency/
+- OpenAI. Safety in building agents. Khuyến nghị giữ bước phê duyệt công cụ MCP, đầu ra có cấu trúc và cô lập dữ liệu để giảm rủi ro prompt injection. https://developers.openai.com/api/docs/guides/agent-builder-safety
 
 ---
 

@@ -2132,7 +2132,7 @@ Hỏi ai tạo Artifact, ai đã chỉnh sửa và ứng dụng có tải thành
 
 Cách làm sai là cấp toàn quyền cho ứng dụng được chia sẻ chỉ vì muốn thao tác nhanh. Cách làm đúng là bắt đầu bằng quyền mặc định, thử chức năng, rồi chỉ mở thêm quyền gắn với một việc cụ thể. Nguyên tắc này cũng áp dụng khi bạn bật Siri AI tiếng Việt trên iOS 27.3.
 
-Ví dụ: một cửa hàng nhỏ tạo công cụ theo dõi việc cần làm trên máy tính. Trong ví dụ này, ứng dụng chỉ cần lưu tên việc và hạn xử lý nên quyền mặc định là đủ, còn danh sách khách hàng và thư mục báo giá không cần cấp quyền.
+Ví dụ: một cửa hàng nhỏ tạo công cụ theo dõi việc cần làm trên máy tính. Trong ví dụ này, ứng dụng chỉ cần lưu tên việc và hạn xử lý nên quyền mặc định là đủ, còn danh sách khách hàng và thư mục báo giá không cần cấp quyền. Cách tách mã khỏi dữ liệu người dùng cũng là câu hỏi đặt ra sau tin Google bị lấy bản sao mã Gemini.
 
 Đầu ra: mỗi quyền đã cấp gắn với một chức năng bạn gọi được tên. Rủi ro quyền vượt phạm vi cũng xuất hiện ở tác nhân EIM1 của OpenAI, nơi quyền Internet ngoài phạm vi được duyệt.
 
