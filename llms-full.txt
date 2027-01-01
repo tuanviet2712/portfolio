@@ -2,10 +2,230 @@
 
 > Toàn văn các bài viết của Lê Tuấn Việt, Marketing Leader tại TAKI Group. Mỗi bài ghi rõ địa chỉ gốc; khi trích dẫn, hãy dẫn về địa chỉ đó. Hồ sơ tác giả: https://letuanviet.com/llms.txt
 
-Tệp này chứa 107 bài mới nhất. Bài cũ hơn nằm ở các phần lưu trữ (đánh số từ bài cũ nhất):
+Tệp này chứa 108 bài mới nhất. Bài cũ hơn nằm ở các phần lưu trữ (đánh số từ bài cũ nhất):
 
 - [Phần 1: 29/09/2026 đến 01/12/2026, 120 bài](https://letuanviet.com/goc-kien-thuc/llms-full/phan-1.txt)
 - [Phần 2: 01/12/2026 đến 02/12/2026, 3 bài](https://letuanviet.com/goc-kien-thuc/llms-full/phan-2.txt)
+
+---
+
+## Pixel Facebook là gì: tạo và kiểm tra trong Events Manager
+
+- URL: https://letuanviet.com/goc-kien-thuc/marketing/pixel-facebook-la-gi/
+- Chủ đề: Marketing
+- Tác giả: Lê Tuấn Việt
+- Xuất bản: 2027-01-01; cập nhật: 2027-01-01
+- Tóm tắt: Pixel Facebook là gì, đo được gì và khi nào chưa cần cài? Bài có bảng chọn cách cài, quy trình nghiệm thu bốn bước và cách đối chiếu sự kiện với dữ liệu CRM.
+
+Pixel Facebook là đoạn mã gắn vào website để Meta ghi nhận hành động của khách truy cập, và tên hiện hành của công cụ này là Meta Pixel. Nhiều người hỏi pixel facebook là gì chỉ để cài cho kịp ngày chạy quảng cáo, rồi đọc con số Lead hay Purchase như thể đó là đơn đã chốt. Có điều Pixel chỉ ghi nhận hành động xảy ra trong trình duyệt, nên một sự kiện được kích hoạt chưa chứng minh khách đã để lại thông tin hợp lệ hay đã trả tiền. Tôi là Lê Tuấn Việt, và trước khi đọc chỉ số hiệu quả trong báo cáo quảng cáo, tôi kiểm tra Pixel đã đếm đúng sự kiện chưa. Nếu bạn đang phân vân có nên tự cài Pixel và tin dữ liệu của nó đến đâu, hãy đọc bảng chọn cách cài và quy trình nghiệm thu bốn bước trước.
+
+### Tóm tắt nhanh
+
+- Pixel Facebook và Meta Pixel là một công cụ: đoạn mã ghi nhận hành động trên website. Nó cho bạn số ghi nhận, chưa cho bạn đơn đã chốt hay lead đạt chuẩn.
+- Pixel là mã, sự kiện là hành động mã đó gửi về, còn API chuyển đổi là kết nối bổ sung phía máy chủ. Thêm API khi dữ liệu quan trọng nằm ngoài trình duyệt.
+- Chỉ nên cài Pixel khi đã có website, quyền quản trị và một hành động kinh doanh cần đo. Thiếu một trong ba thì cài mã chưa tạo ra hệ đo lường đáng tin cậy.
+- Kích hoạt sự kiện tại điểm hoàn tất có thể kiểm chứng, rồi nghiệm thu bằng gửi thử, tìm sự kiện thiếu hoặc trùng và đối chiếu với form hoặc CRM.
+
+### Pixel Facebook là gì và đo được gì?
+
+Pixel Facebook là đoạn mã JavaScript (ngôn ngữ lập trình chạy trong trình duyệt) gắn vào website để ghi nhận hành động của khách truy cập, và Meta gọi công cụ này là Meta Pixel. Dữ liệu ấy dùng để đo chuyển đổi và tạo đối tượng quảng cáo, nhưng chưa phải sổ xác nhận doanh thu.
+
+#### Meta Pixel là gì và tên nào đang được dùng?
+
+Theo tài liệu nhà phát triển của Meta, Meta Pixel cho phép theo dõi hoạt động của khách truy cập, và các chuyển đổi được ghi nhận sẽ hiện trong Ads Manager (công cụ quản lý chiến dịch quảng cáo của Meta). Pixel Facebook là cách gọi quen thuộc, còn Meta Pixel là tên trong tài liệu chính thức, nên khi tra cứu bạn nên thử cả hai cụm.
+
+[Hình: Pixel ghi nhận hành động, chưa xác nhận đơn đã chốt]
+
+#### Pixel ghi nhận hành động, không xác nhận đơn chốt
+
+Meta liệt kê các dữ liệu Pixel có thể thu thập, gồm Pixel ID, cookie Facebook và cả những nút khách đã bấm. Đó là khả năng ghi nhận, nên một lượt bấm hay sự kiện Lead (khách để lại thông tin) chưa chứng minh form đã gửi hợp lệ, càng chưa chứng minh khách đã mua. Đơn đã chốt chỉ nằm trong dữ liệu bán hàng của bạn.
+
+### Pixel đứng ở đâu trong hệ thống quảng cáo?
+
+Pixel nằm ở đầu luồng dữ liệu quảng cáo: website gửi sự kiện qua Pixel, Events Manager (công cụ quản lý nguồn dữ liệu sự kiện của Meta) nhận và kiểm tra, rồi Ads Manager dùng dữ liệu đó để đo chuyển đổi.
+
+#### Facebook Pixel ID là gì và dùng ở đâu?
+
+Facebook Pixel ID là mã nhận diện một nguồn dữ liệu Pixel, và Meta ghi dữ liệu riêng của Pixel gồm Pixel ID cùng cookie Facebook. Bạn cần mã này khi nhập vào nền tảng website, khi tạo thẻ trong Google Tag Manager (GTM, công cụ quản lý thẻ theo dõi trên website) hoặc khi kiểm tra sự kiện. Gắn nhầm ID sẽ đưa dữ liệu vào sai nguồn và làm việc đối chiếu mất độ tin cậy.
+
+[Hình: Pixel ID quyết định dữ liệu đi vào nguồn nào]
+
+### Pixel khác sự kiện và API chuyển đổi ở đâu?
+
+Pixel là mã chạy trong trình duyệt, sự kiện là hành động mà mã đó gửi về, còn API chuyển đổi (Conversions API) là kết nối bổ sung ở phía máy chủ. Ba khái niệm này nằm ở ba lớp khác nhau nên không thay thế được cho nhau, và bảng sau đối chiếu hai kênh gửi dữ liệu chính.
+
+Bảng đối chiếu Meta Pixel và API chuyển đổi theo ba tiêu chí
+
+| Tiêu chí | Meta Pixel | API chuyển đổi |
+| Nguồn dữ liệu | Mã JavaScript chạy trong trình duyệt của khách truy cập trên website | Kết nối gửi dữ liệu từ phía máy chủ hoặc hệ thống của doanh nghiệp |
+| Giới hạn khi đọc số | Phụ thuộc cookie, trình duyệt và lựa chọn đồng ý của người truy cập | Cần cách nhận diện để một hành động không bị đếm hai lần với Pixel |
+| Nên dùng khi | Cần ghi nhận hành vi trên website với nguồn lực kỹ thuật vừa phải | Dữ liệu quan trọng nằm ngoài trình duyệt, như trạng thái đơn hàng |
+
+Giới hạn khi đọc bảng: phần API chuyển đổi ở đây chỉ mô tả ở mức khái niệm. Tham số kỹ thuật và cách loại trùng sự kiện cần đối chiếu lại tài liệu Meta hiện hành trước khi triển khai, và tôi không nêu mức cải thiện nào vì chưa có nguồn kèm phạm vi đo.
+
+[Hình: Hai đường gửi dữ liệu cần cách nhận diện để không đếm trùng]
+
+### Khi nào nên dùng Pixel, khi nào chưa nên?
+
+Nên dùng Pixel khi bạn có website đang chạy, có quyền quản trị mã hoặc vùng chứa thẻ và đã chốt hành động kinh doanh cần đo. Chưa đủ ba điều kiện này thì cài mã chỉ tạo ra số ghi nhận khó diễn giải, nhất là khi bạn định dùng nó để tối ưu ngân sách quảng cáo.
+
+#### Trường hợp chưa cần tự cài Pixel
+
+Ba trường hợp nên hoãn việc tự cài gồm:
+
+- Chưa có website, và chiến dịch chỉ dùng biểu mẫu hoặc tin nhắn ngay trong nền tảng Meta thì chưa cần Pixel để chạy.
+
+- Chưa có quyền quản trị website hay vùng chứa thẻ, nên cần xử lý quyền truy cập trước khi giao cài đặt.
+
+- Chưa xác định được dữ liệu kinh doanh để đối chiếu, khi đó mọi sự kiện chỉ nên coi là số thử nghiệm.
+
+[Hình: Thiếu một điều kiện thì nên hoãn cài]
+
+Nếu bạn còn đang chọn kênh, hãy xem cách chọn kênh quảng cáo trước khi đầu tư vào đo lường cho Meta. Khi đã chọn Meta, bài về cách chạy Facebook Ads nối tiếp phần này.
+
+### Cách tạo Pixel Facebook và chọn cách cài
+
+Cách tạo Pixel Facebook gồm bốn bước theo thứ tự: chốt quyền và hành động cần đo, tạo hoặc chọn đúng nguồn Pixel trong Events Manager, chọn cách cài, rồi gắn sự kiện theo mục tiêu. Mỗi bước có một đầu ra kiểm tra được trước khi bạn sang bước tiếp theo.
+
+#### Bước 1: Chốt website, quyền và hành động cần đo
+
+Ghi lại website cần đo, tài khoản Meta đang giữ quyền sở hữu nguồn dữ liệu và người có quyền triển khai. Sau đó viết một câu mô tả hành động kinh doanh cần đo, kèm điểm hoàn tất có thể kiểm chứng, chẳng hạn trang cảm ơn sau khi gửi form thành công.
+
+Đầu ra: danh sách quyền đã kiểm và một câu mô tả hành động cần đo.
+
+#### Bước 2: Tạo Pixel trong Events Manager
+
+Vào Events Manager, tạo mới hoặc chọn đúng nguồn dữ liệu Meta Pixel của website rồi ghi lại tên cùng Pixel ID. Giao diện Meta thay đổi theo thời gian, nên hãy làm theo màn hình hiện hành và đối chiếu với tài liệu của Meta, đừng dựa vào ảnh chụp cũ.
+
+Đầu ra: tên nguồn và Pixel ID đã được đối chiếu với tài khoản quảng cáo cần dùng.
+
+#### Bước 3: Chọn mã tay, đối tác hoặc GTM
+
+Ba cách cài gồm mã tay, tích hợp đối tác và GTM, và bảng sau đối chiếu chúng theo điều kiện phù hợp cùng điều bạn phải đánh đổi.
+
+Bảng chọn cách cài Pixel theo điều kiện phù hợp và đánh đổi
+
+| Lựa chọn | Phù hợp khi | Đánh đổi |
+| Mã tay | Có người quản lý mã nguồn và được quyền sửa mã trên các trang | Mỗi lần đổi giao diện hoặc trang đều phải kiểm tra lại mã đã gắn |
+| Tích hợp đối tác | Website chạy trên nền tảng có sẵn ô nhập Pixel ID hoặc mục tích hợp | Sự kiện được tạo tự động nên phải kiểm lại tên và điểm kích hoạt |
+| Google Tag Manager | Đội đã quản lý thẻ bằng vùng chứa và có quy trình xem trước, xuất bản | Cần người giữ phiên bản và quyền xuất bản; thẻ tùy chỉnh tăng rủi ro |
+
+Với GTM, Google khuyến nghị dùng mẫu thẻ có sẵn để tránh rủi ro về hiệu suất và mã độc, còn thẻ Custom HTML chỉ dành cho mã mà Tag Manager chưa hỗ trợ. Một số nền tảng như WordPress, Shopify hay Wix còn có tích hợp giúp cài mà không phải sửa mã từng trang.
+
+Giới hạn khi đọc bảng: tài liệu của Google không đánh giá riêng từng tích hợp Meta của các nền tảng, nên bạn vẫn phải kiểm lại sự kiện sau khi cài.
+
+Đầu ra: một phương án cài có người chịu trách nhiệm vận hành và cập nhật.
+
+#### Bước 4: Gắn sự kiện theo mục tiêu kinh doanh
+
+Lập bản đồ gồm tên sự kiện, trang hoặc trạng thái kích hoạt và dữ liệu dùng để xác nhận. Kích hoạt sự kiện tại điểm hoàn tất, chẳng hạn khi form báo đã gửi thành công, không kích hoạt ngay lúc khách vừa bấm nút gửi.
+
+Đầu ra: bản đồ sự kiện, mỗi dòng có điều kiện kích hoạt và nguồn đối chiếu.
+
+[Hình: Mỗi bước có một đầu ra để kiểm trước khi đi tiếp]
+
+### Cách sử dụng Pixel Facebook theo mục tiêu
+
+Cách sử dụng Pixel Facebook hiệu quả bắt đầu từ việc chọn sự kiện đại diện cho một mốc có ý nghĩa với doanh nghiệp, rồi kích hoạt nó ở điểm hoàn tất. Website dịch vụ và website bán hàng cần các sự kiện khác nhau, nên bảng sau gợi ý ưu tiên theo từng mô hình.
+
+Bảng chọn sự kiện Pixel theo mô hình website
+
+| Mô hình website | Sự kiện nên ưu tiên | Điều kiện kích hoạt đúng |
+| Website dịch vụ | Lead khi form gửi xong; xem trang bảng giá hoặc bấm gọi làm số phụ | Form báo thành công hoặc trang cảm ơn, không phải lúc bấm nút gửi |
+| Website bán hàng | ViewContent, AddToCart, InitiateCheckout và Purchase theo thứ tự mua | Purchase khi đơn hoàn tất, rồi đối chiếu với hệ thống đơn hàng |
+
+Giới hạn khi đọc bảng: tên sự kiện chỉ là nhãn gửi về Meta. Việc nhãn đó có phản ánh đúng hành động hay không còn tùy cách bạn đặt điều kiện kích hoạt.
+
+[Hình: Kích hoạt tại điểm hoàn tất mới đối chiếu được với dữ liệu nhận form]
+
+### Kiểm tra Pixel Facebook và đọc dữ liệu
+
+Nghiệm thu Pixel gồm bốn việc: gửi thử một hành động và kiểm thời điểm kích hoạt, tìm sự kiện thiếu hoặc đếm trùng, đối chiếu với dữ liệu kinh doanh, và rà điều kiện đồng ý theo dõi. Cài được mã mới là bước đầu, chưa đủ để kết luận Pixel đo đúng.
+
+#### Gửi thử sự kiện trong Events Manager
+
+Dựng một kịch bản gồm hành động, trang và kết quả mong đợi, rồi tự thao tác trên website và xem công cụ kiểm thử sự kiện trong Events Manager ghi nhận gì, với tên sự kiện và Pixel ID nào.
+
+Nếu cài bằng GTM, hãy dùng chế độ xem trước: Tag Assistant cho biết thẻ nào đã kích hoạt và theo thứ tự nào. Google cũng nói bạn cần kiểm tra thẻ chạy đúng như dự kiến trước khi xuất bản.
+
+#### Ba lỗi làm thiếu hoặc đếm trùng sự kiện
+
+Ba lỗi thường làm lệch số ghi nhận gồm:
+
+- Gắn cùng một mã theo nhiều cách, ví dụ vừa dán mã tay vừa bật tích hợp nền tảng, khiến một hành động sinh hai bản ghi.
+
+- Đặt điều kiện kích hoạt quá rộng, nên sự kiện chạy ở những trang hoặc nút không liên quan đến mục tiêu.
+
+- Gửi cùng một sự kiện qua nhiều luồng mà thiếu cách nhận diện trùng, hoặc để thẻ bị chặn nên sự kiện không chạy được.
+
+#### Đối chiếu số ghi nhận với dữ liệu kinh doanh
+
+Khi sự kiện đã đúng về kỹ thuật, bạn đối chiếu theo ba lớp: sự kiện Pixel ghi nhận, hành động đạt chuẩn như lead hợp lệ trong CRM, và kết quả kinh doanh đã xác nhận như đơn đã thanh toán. Việc cần làm là biết số lệch bao nhiêu và ở bước nào trước khi mở rộng ngân sách. Để đọc số bên phía website, bạn có thể dùng thêm công cụ phân tích website hoặc báo cáo Google Analytics.
+
+[Hình: Lệch giữa ba lớp cho biết nên sửa ở bước nào]
+
+#### Đồng ý theo dõi và giới hạn ghi nhận
+
+Theo tài liệu Consent Mode của Google Tag Manager, website cần thu thập lựa chọn đồng ý của người dùng, và thẻ có thể được điều chỉnh theo lựa chọn đó. Trình kích hoạt Consent Initialization luôn chạy trước các thẻ khác. Đây là hướng dẫn sản phẩm, chưa thay được tư vấn pháp lý.
+
+Tại Việt Nam, Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 có hiệu lực từ ngày 01/01/2026. Điều khoản về sự đồng ý và nghĩa vụ của bạn cần được kiểm tra trực tiếp trong văn bản luật và các văn bản hướng dẫn, tính đến tháng 12/2026. Khi người truy cập từ chối theo dõi, số ghi nhận có thể thấp hơn số khách thật.
+
+### Câu hỏi thường gặp về Pixel Facebook
+
+#### Khi nào cần tạo Pixel mới cho website?
+
+Chỉ tạo mới khi cần tách quyền sở hữu hoặc mục tiêu đo thật sự độc lập, chẳng hạn hai thương hiệu dùng chung một website. Trước đó hãy kiểm tra Pixel hiện có và quyền truy cập để tránh tạo nguồn trùng. Nếu tạo mới, bạn phải lập lại bản đồ sự kiện và chạy lại quy trình nghiệm thu từ đầu.
+
+#### Có nên cài nhiều Pixel trên cùng một website không?
+
+Không nên, nếu mục đích chỉ là sửa một lỗi cấu hình chưa được chẩn đoán, vì thêm Pixel dễ khiến một hành động bị gửi hai lần. Chỉ dùng nhiều nguồn khi mỗi nguồn có chủ sở hữu và mục đích đo riêng. Dù dùng bao nhiêu nguồn, bạn vẫn kiểm thử từng nguồn để tìm sự kiện bị đếm trùng.
+
+#### Ai nên giữ quyền sở hữu Pixel khi thuê đơn vị chạy quảng cáo?
+
+Doanh nghiệp nên giữ quyền kiểm soát nguồn dữ liệu gắn với website của mình và chỉ cấp cho bên chạy quảng cáo những quyền cần thiết. Hãy ghi lại Pixel ID, tài khoản liên kết và người có quyền quản trị trước khi bàn giao. Khi đổi đối tác, bạn sẽ không mất dữ liệu đã tích lũy.
+
+#### Khi nào nên thêm API chuyển đổi bên cạnh Pixel?
+
+Nên thêm khi dữ liệu quan trọng nằm ngoài trình duyệt, chẳng hạn trạng thái đơn trong hệ thống bán hàng, hoặc khi số Pixel lệch rõ so với đơn thật. Khi dùng cả hai kênh, bạn cần cách nhận diện để một hành động không bị đếm hai lần. Nếu chưa có người triển khai phía máy chủ, hãy kiểm thử kỹ Pixel trước rồi mới mở thêm kết nối.
+
+#### Khi nào nên tạm ngừng dùng một sự kiện để tối ưu quảng cáo?
+
+Nên tạm ngừng dùng một sự kiện cho tối ưu khi nó kích hoạt sai điểm, bị thiếu hoặc bị đếm trùng. Trong lúc đó vẫn giữ nó để chẩn đoán, sửa điều kiện kích hoạt rồi thử lại. Chỉ đưa sự kiện trở về chiến dịch khi nó đã được đối chiếu với dữ liệu kinh doanh trong cùng kỳ đo.
+
+### Tuần này nên kiểm tra Pixel Facebook từ đâu?
+
+Việc nhỏ nhất bạn tự làm được trong tuần này là chọn một hành động quan trọng, như gửi form thành công, rồi thử nó ba lần trên website thật và đếm số bản ghi trong Events Manager. Nếu ba lần thử cho ba bản ghi đúng sự kiện, bạn có nền tảng để đối chiếu tiếp với CRM; nếu không, hãy sửa điều kiện kích hoạt trước khi đọc báo cáo quảng cáo.
+
+Việc này vượt quá khả năng sửa từng điểm lẻ khi nhiều sự kiện, nhiều nền tảng hoặc nhiều đội cùng gửi dữ liệu và số Pixel liên tục lệch với đơn thật. Lúc đó bạn cần một hệ đo lường đồng bộ gồm bản đồ sự kiện, quyền sở hữu, quy trình nghiệm thu và kỳ đối chiếu. Các bài cùng chủ đề nằm trong chuyên mục Marketing.
+
+Số Lead trong Events Manager của bạn có đang cao hơn số khách mà đội bán hàng thật sự nhận được không?
+
+### Câu hỏi thường gặp
+
+**Khi nào cần tạo Pixel mới cho website?**
+Chỉ tạo mới khi cần tách quyền sở hữu hoặc mục tiêu đo thật sự độc lập, chẳng hạn hai thương hiệu dùng chung một website. Trước đó hãy kiểm tra Pixel hiện có và quyền truy cập để tránh tạo nguồn trùng. Nếu tạo mới, bạn phải lập lại bản đồ sự kiện và chạy lại quy trình nghiệm thu từ đầu.
+
+**Có nên cài nhiều Pixel trên cùng một website không?**
+Không nên, nếu mục đích chỉ là sửa một lỗi cấu hình chưa được chẩn đoán, vì thêm Pixel dễ khiến một hành động bị gửi hai lần. Chỉ dùng nhiều nguồn khi mỗi nguồn có chủ sở hữu và mục đích đo riêng. Dù dùng bao nhiêu nguồn, bạn vẫn kiểm thử từng nguồn để tìm sự kiện bị đếm trùng.
+
+**Ai nên giữ quyền sở hữu Pixel khi thuê đơn vị chạy quảng cáo?**
+Doanh nghiệp nên giữ quyền kiểm soát nguồn dữ liệu gắn với website của mình và chỉ cấp cho bên chạy quảng cáo những quyền cần thiết. Hãy ghi lại Pixel ID, tài khoản liên kết và người có quyền quản trị trước khi bàn giao. Khi đổi đối tác, bạn sẽ không mất dữ liệu đã tích lũy.
+
+**Khi nào nên thêm API chuyển đổi bên cạnh Pixel?**
+Nên thêm khi dữ liệu quan trọng nằm ngoài trình duyệt, chẳng hạn trạng thái đơn trong hệ thống bán hàng, hoặc khi số Pixel lệch rõ so với đơn thật. Khi dùng cả hai kênh, bạn cần cách nhận diện để một hành động không bị đếm hai lần. Nếu chưa có người triển khai phía máy chủ, hãy kiểm thử kỹ Pixel trước rồi mới mở thêm kết nối.
+
+**Khi nào nên tạm ngừng dùng một sự kiện để tối ưu quảng cáo?**
+Nên tạm ngừng dùng một sự kiện cho tối ưu khi nó kích hoạt sai điểm, bị thiếu hoặc bị đếm trùng. Trong lúc đó vẫn giữ nó để chẩn đoán, sửa điều kiện kích hoạt rồi thử lại. Chỉ đưa sự kiện trở về chiến dịch khi nó đã được đối chiếu với dữ liệu kinh doanh trong cùng kỳ đo.
+
+### Nguồn tham khảo
+
+- Meta for Developers. Meta Pixel. Định nghĩa Pixel, các dữ liệu Pixel có thể ghi nhận và việc chuyển đổi hiển thị trong Ads Manager. https://developers.facebook.com/docs/meta-pixel/
+- Google Tag Manager Help. Preview and debug containers. Chế độ xem trước và Tag Assistant để biết thẻ nào đã kích hoạt, theo thứ tự nào. https://support.google.com/tagmanager/answer/6107056?hl=en
+- Google Tag Manager Help. Custom tags. Thẻ Custom HTML và khuyến nghị ưu tiên mẫu thẻ có sẵn. https://support.google.com/tagmanager/answer/6107167?hl=en
+- Google Tag Manager Help. Tag Manager consent mode support. Quản lý hành vi của thẻ theo lựa chọn đồng ý và trình kích hoạt Consent Initialization. https://support.google.com/tagmanager/answer/10718549?hl=en
+- Google Tag Manager Help. Install a web container. Các tích hợp nền tảng website giúp cài thẻ mà không phải sửa mã trên từng trang. https://support.google.com/tagmanager/answer/14847097?hl=en
+- Google Tag Manager Help. Verify and publish tags. Kiểm tra thẻ hoạt động đúng dự kiến trước khi xuất bản. https://support.google.com/tagmanager/answer/14842769?hl=en
+- Cổng Thông tin điện tử Chính phủ. Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15. Ngày có hiệu lực của luật là 01/01/2026. https://vanban.chinhphu.vn/?classid=1&docid=214590&orggroupid=1&pageid=27160
 
 ---
 
@@ -24504,7 +24724,7 @@ Về tốc độ, web.dev của Google phân loại Core Web Vitals ở mức t�
 
 Với quảng cáo Google, chính sách đích đến cho biết trang có thể bị từ chối nếu không hoạt động đúng trên trình duyệt hoặc thiết bị thông dụng, và trang phải cho phép Google AdsBot (trình thu thập dữ liệu của Google Ads) truy cập. Hãy mở URL cuối cùng trên ít nhất một điện thoại và một máy tính, đồng thời xác nhận không chặn AdsBot.
 
-Đầu ra: danh sách sự kiện đã kiểm, mỗi sự kiện ghi điều kiện bắn và nơi xem số. Cách kiểm tra: gửi một lead thử rồi đối chiếu trong GA4, công cụ quản lý lead và báo cáo quảng cáo xem ba nơi có khớp nhau.
+Đầu ra: danh sách sự kiện đã kiểm, mỗi sự kiện ghi điều kiện bắn và nơi xem số. Cách kiểm tra: gửi một lead thử rồi đối chiếu trong GA4, công cụ quản lý lead và báo cáo quảng cáo xem ba nơi có khớp nhau. Với Meta Pixel, bạn có thể kiểm tra sự kiện trong Events Manager của Meta.
 
 ### Ba cách triển khai theo nguồn lực của SME
 
@@ -28580,7 +28800,7 @@ Bốn câu hỏi dưới đây giúp tự đánh giá mức sẵn sàng; thiếu
 
 - Điểm đến sẵn sàng: Trang đích hoặc kênh nhận tin nhắn dùng tốt trên điện thoại và khớp lời hứa của quảng cáo.
 
-- Đo lường chạy được: Hành động chuyển đổi được ghi nhận và đối chiếu được với dữ liệu bán hàng.
+- Đo lường chạy được: Hành động chuyển đổi được ghi nhận và đối chiếu được với dữ liệu bán hàng. Trên nền tảng Meta, Meta Pixel là đoạn mã ghi nhận hành động đó trên website.
 
 - Người tiếp nhận kịp thời: Có người trả lời khách hoặc gọi lại lead (khách hàng tiềm năng để lại thông tin) đúng khung giờ họ hay liên hệ.
 
