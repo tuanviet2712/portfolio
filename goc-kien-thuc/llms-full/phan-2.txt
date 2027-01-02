@@ -1,6 +1,221 @@
 # Lê Tuấn Việt: toàn văn Góc kiến thức, phần lưu trữ 2
 
-> Bài đăng từ 01/12/2026 đến 03/12/2026 (6 bài) của Lê Tuấn Việt, Marketing Leader tại TAKI Group. Mỗi bài ghi rõ địa chỉ gốc; khi trích dẫn, hãy dẫn về địa chỉ đó. Bài mới hơn: https://letuanviet.com/llms-full.txt. Hồ sơ tác giả: https://letuanviet.com/llms.txt
+> Bài đăng từ 01/12/2026 đến 03/12/2026 (7 bài) của Lê Tuấn Việt, Marketing Leader tại TAKI Group. Mỗi bài ghi rõ địa chỉ gốc; khi trích dẫn, hãy dẫn về địa chỉ đó. Bài mới hơn: https://letuanviet.com/llms-full.txt. Hồ sơ tác giả: https://letuanviet.com/llms.txt
+
+---
+
+## Musk và LeCun tranh cãi về AI trên quỹ đạo: vì sao khó kết luận?
+
+- URL: https://letuanviet.com/goc-kien-thuc/tin-tuc-goc-nhin/musk-lecun-tranh-cai-ai-tren-quy-dao/
+- Chủ đề: Tin tức và Góc nhìn
+- Tác giả: Lê Tuấn Việt
+- Xuất bản: 2026-12-03; cập nhật: 2026-12-03
+- Tóm tắt: Ngày 28 và 29/11/2026, Musk và LeCun tranh cãi về AI trên quỹ đạo quanh nhiệt thải. Bài tách phát ngôn khỏi bằng chứng và nêu điều người dùng cần theo dõi.
+
+Musk và LeCun tranh cãi về AI trên quỹ đạo là cuộc đối đáp công khai ngày 28 và 29/11/2026 về việc đặt máy chủ chạy AI ngoài không gian, với điểm nóng là nhiệt thải (phần nhiệt dư máy sinh ra) và chi phí đưa thiết bị lên quỹ đạo. Khi cuộc tranh luận chưa dựa trên số đo từ một trung tâm dữ liệu (nơi đặt hàng loạt máy chủ) vận hành thật ngoài không gian, người đọc rất dễ nhầm phát ngôn với bằng chứng. Với người dùng chatbot hằng ngày, câu hỏi thực tế là có cần đổi công cụ hay gói dịch vụ vì chuyện này không, và hiện chưa có thông báo chính thức nào cho thấy điều đó. Tôi là Lê Tuấn Việt, Marketing Leader tại TAKI Group. Trong bài viết này, tôi tách điều đã được xác nhận khỏi giả định, chỉ ra nhóm chịu tác động trước và cách nhận biết khi nào một ước tính chi phí đủ đáng tin để cân nhắc.
+
+### Tóm tắt nhanh
+
+- Cuộc đối đáp ngày 28 và 29/11/2026 là tranh luận về giả định kỹ thuật, chưa phải kết quả đo từ một trung tâm dữ liệu AI vận hành thật trên quỹ đạo.
+- FCC (Ủy ban Truyền thông Liên bang Mỹ) mới cấp phép một phần và kèm điều kiện cho SpaceX Starmind; được cấp phép chưa có nghĩa là đã triển khai.
+- Người dùng chatbot chưa cần đổi công cụ hay gói dịch vụ; tín hiệu đáng theo dõi là thông báo giá và hạn mức chính thức của nhà cung cấp.
+- Một ước tính chi phí chỉ đáng tin khi nêu rõ cấu hình, quỹ đạo, giá phóng và có dữ liệu đo độc lập.
+
+### Musk và LeCun tranh cãi về AI trên quỹ đạo có gì mới
+
+Musk và LeCun tranh cãi về AI trên quỹ đạo là cuộc đối đáp quanh việc đặt trung tâm dữ liệu (nơi chứa hàng loạt máy chủ) trên quỹ đạo, tức đường bay của vệ tinh quanh Trái Đất. Theo The Times of India, Elon Musk phản ứng sau khi một bài đăng nhắc tới phản biện của Yann LeCun.
+
+Thời điểm sự kiện: 28/11/2026, khi LeCun nêu phép tính; phản ứng công khai của Musk được The Times of India và Tinh tế đưa tin ngày 29/11/2026.
+
+Ngày đăng nguồn: 29/11/2026; Tinh tế đăng lúc 14:12 giờ Việt Nam, The Times of India đăng lúc 12:39 giờ Ấn Độ.
+
+[Hình: Từ cấp phép ngày 25/11 đến cuộc đối đáp ngày 28 và 29/11]
+
+#### Hai bên đã nói gì?
+
+Theo The Times of India dẫn lại, LeCun ước tính một tủ GPU (bộ xử lý đồ họa, loại chip chạy AI) công suất 120 kW (kilô oát, đơn vị công suất điện) cần khoảng 1.000 m² (mét vuông) pin mặt trời và 100 m² tấm tản nhiệt (bề mặt đưa nhiệt ra ngoài bằng bức xạ). Đây là ước tính theo giả định.
+
+Về phía Musk, tiêu đề bài của The Times of India nói ông không hài lòng với LeCun. Theo Tinh tế, câu trả lời công khai của ông không đi vào từng con số, nên chưa rõ ông phản bác điểm nào trong phép tính. Vì vậy lời đáp ấy là đánh giá cá nhân, chưa phải số liệu đối chứng với các giả định của LeCun.
+
+#### Starmind mới ở giai đoạn cấp phép
+
+SpaceX Starmind là hệ thống vệ tinh AI trong hồ sơ xin cấp phép của SpaceX. Ngày 25/11/2026, Ủy ban Truyền thông Liên bang Mỹ (FCC) chấp thuận một phần, hoãn một phần và kèm điều kiện; hồ sơ mô tả tối đa 1.000.000 vệ tinh ở độ cao từ 500 đến 1.002 km.
+
+Thời hạn giấy phép chỉ bắt đầu tính sau khi vệ tinh đầu tiên được xác nhận đã vào quỹ đạo. Vì vậy, được cấp phép khác với đã triển khai, và các nguồn trong bài chưa xác nhận vệ tinh Starmind nào đang hoạt động.
+
+### Vì sao Musk và LeCun tranh cãi về AI trên quỹ đạo?
+
+Elon Musk và Yann LeCun tranh cãi chủ yếu ở chỗ nhiệt thải, tức phần nhiệt dư máy phải đưa ra ngoài, có thoát được ra không gian đủ nhanh và đủ rẻ hay không. Chân không không giúp chip tự nguội, nên diện tích tản nhiệt, khối lượng thiết bị và giá phóng đều phải được kiểm chứng.
+
+#### Làm mát trung tâm dữ liệu trong không gian
+
+Trên mặt đất, quạt gió và nước mang nhiệt khỏi máy chủ. Theo NASA, trong chân không nhiệt chỉ truyền bằng bức xạ và dẫn nhiệt, không có đối lưu, nên tấm tản nhiệt phải thải nhiệt dư bằng bức xạ. Hãng tin Associated Press ví chân không như chiếc phích giữ nhiệt, nên nhiệt thải càng lớn thì tấm tản nhiệt càng phải rộng.
+
+[Hình: Trong chân không nhiệt chỉ rời đi bằng bức xạ và dẫn nhiệt]
+
+#### Nguyên mẫu khác hệ thống thương mại
+
+Google phóng vệ tinh nguyên mẫu (bản thử nghiệm nhỏ) Project Suncatcher ngày 01/10/2026 và tự công bố đã có phản hồi AI đầu tiên từ chip TPU (bộ xử lý AI do Google thiết kế) cấp trung tâm dữ liệu. Starcloud, công ty phóng vệ tinh Starcloud-1, tự công bố đã đưa GPU H100 của hãng chip Nvidia lên quỹ đạo từ tháng 11/2025. Cả hai kết quả đều do chính bên triển khai công bố, trên một vệ tinh nhỏ.
+
+Trong cuộc phỏng vấn đăng ngày 08/05/2026 trên McKinsey, đồng sáng lập Starcloud thừa nhận gọi nguyên mẫu đầu tiên là trung tâm dữ liệu vẫn là nói quá. McKinsey nhận định khả năng vận hành ổn định và cạnh tranh về chi phí của điện toán ngoài không gian chưa được chứng minh.
+
+Bảng sau đối chiếu bốn điểm của cuộc tranh luận theo ba trục: điểm tranh luận, căn cứ kiểm được và giới hạn khi đọc.
+
+Đối chiếu phát ngôn, căn cứ kiểm được và giới hạn khi đọc
+
+| Điểm tranh luận | Căn cứ kiểm được | Giới hạn khi đọc |
+
+| Phép tính của LeCun | Tủ GPU 120 kW cần khoảng 1.000 m² pin mặt trời và 100 m² tản nhiệt | Ước tính theo giả định, chưa được đo trên phần cứng vận hành thật |
+
+| Phản hồi của Musk | Phản ứng công khai nhưng chưa đáp từng con số, theo Tinh tế | Đánh giá cá nhân không thay thế được dữ liệu kỹ thuật |
+
+| Giấy phép Starmind | FCC chấp thuận một phần, kèm điều kiện, ngày 25/11/2026 | Là quyền triển khai, không chứng nhận hiệu quả hay chi phí |
+
+| Nguyên mẫu Google, Starcloud | Google và Starcloud tự công bố đã chạy phần cứng AI ngoài không gian | Do chính bên triển khai công bố, mới thử trên một vệ tinh nhỏ |
+
+Giới hạn khi đọc bảng: cột giữa dựa trên báo chí và tài liệu chính thức, chưa có đo lường độc lập cho cấu hình Starmind.
+
+Vậy đã đủ bằng chứng để nói bên nào đúng chưa? Chưa, vì phép tính lẫn lời đáp đều chưa qua bước kiểm bằng phần cứng.
+
+[Hình: Ước tính theo giả định khác với kết quả đo thật]
+
+### Ai chịu tác động từ cuộc tranh cãi này?
+
+Người dùng chatbot phổ thông chưa chịu tác động trực tiếp, vì chưa có thông báo chính thức nào về giá, hạn mức hay chất lượng dịch vụ gắn với hạ tầng trên quỹ đạo. Doanh nghiệp nhỏ và đơn vị cung cấp dịch vụ AI chịu tác động gián tiếp, ở cách đánh giá tuyên bố về chi phí.
+
+Ba nhóm chịu tác động, xếp từ người dùng phổ thông đến đơn vị cung cấp, gồm:
+
+- Người dùng chatbot phổ thông: chưa có căn cứ để thay đổi thói quen dùng AI; chỉ cần xem thông báo giá và hạn mức chính thức của nhà cung cấp.
+
+- Doanh nghiệp nhỏ dùng AI: chưa nên đưa chi phí phóng vệ tinh vào dự toán công cụ, mà coi đây là tín hiệu dài hạn.
+
+- Đơn vị cung cấp dịch vụ AI: cần kết quả thử nhiệt, độ ổn định và chi phí trên phần cứng lớn trước khi bàn chuyện thương mại.
+
+[Hình: Mỗi nhóm có một việc cần kiểm trước]
+
+#### Người dùng chưa cần đổi công cụ
+
+Starmind chưa được xác nhận là có vệ tinh đang vận hành, vì vậy chưa có dịch vụ nào để người dùng chuyển sang.
+
+#### Doanh nghiệp nhỏ cần theo dõi chi phí
+
+Ví dụ: một doanh nghiệp nhỏ đang dùng chatbot để soạn nội dung chưa cần đổi công cụ. Trong ví dụ này, tín hiệu cần theo dõi là thay đổi giá hoặc hạn mức chính thức từ nhà cung cấp, không phải phát ngôn về trung tâm dữ liệu AI trên quỹ đạo. Trong lúc chờ, việc nên làm là kiểm duyệt đầu ra của chatbot trước khi đăng, tức cách dùng AI Marketing có kiểm duyệt.
+
+### Góc nhìn của Việt về cuộc tranh cãi
+
+Điều đáng chú ý nằm ở khoảng cách giữa một ước tính theo giả định và kết quả đo từ phần cứng vận hành thật. Một ước tính chỉ trở thành căn cứ khi có kết quả đo trên phần cứng đúng công suất và quỹ đạo dự kiến; trước đó, nó là giả thuyết chưa thể bác bỏ cũng chưa thể xác nhận.
+
+Dữ kiện: FCC chấp thuận một phần và kèm điều kiện cho Starmind ngày 25/11/2026; Google và Starcloud tự công bố đã chạy AI trên nguyên mẫu; chưa có xác nhận vệ tinh Starmind nào vận hành. Các số 120 kW, 1.000 m² và 100 m² là giả định của LeCun, chưa được đo.
+
+Suy luận: Tôi xem các nguyên mẫu là bằng chứng rằng một số tác vụ AI chạy được trên quỹ đạo, nhưng chưa phải bằng chứng về độ tin cậy, bảo trì và chi phí ở quy mô thương mại, vì mỗi bên mới thử trên thiết bị nhỏ. Ước tính khác với kết quả đo.
+
+[Hình: Dữ kiện chắc nhất, dự đoán cần điều kiện]
+
+Dự đoán: Nếu có kết quả thử độc lập về nhiệt, độ ổn định và chi phí trên phần cứng công suất lớn, tôi cho rằng tranh luận sẽ chuyển từ phát ngôn sang phép so sánh kiểm tra được; nếu kết quả chỉ đến từ bên phát triển, tôi vẫn coi ước tính chi phí là giả thuyết.
+
+Mốc để kiểm lại gồm chứng nhận vệ tinh Starmind đầu tiên, dữ liệu thử nhiệt công khai và kết quả thử hai vệ tinh liên kết mà Google dự kiến vào năm 2027, vốn mới là kế hoạch.
+
+### Người dùng nên làm gì tiếp theo?
+
+Người dùng nên kiểm ba lớp theo thứ tự: tuyên bố gốc, giả định của phép tính và kết quả đo thực tế. Khi chưa có lớp thứ ba, các con số về chi phí vẫn chỉ là giả thuyết, chưa đủ căn cứ để lập dự toán. Cách tách lớp tương tự được dùng để xem AI toán học đi qua những bước nào trước khi được tin.
+
+#### Phân biệt phát ngôn với bằng chứng
+
+Ba việc nên làm khi gặp một tuyên bố về hạ tầng AI gồm:
+
+- Kiểm tuyên bố: ai nói, ở đâu, khi nào và nói về nguyên mẫu hay hệ thống thương mại.
+
+- Kiểm giả định: công suất, diện tích, khối lượng, quỹ đạo và giá phóng đã được ghi rõ chưa.
+
+- Kiểm kết quả đo: ai đo, trên cấu hình nào, chạy bao lâu và có bên độc lập xác nhận không.
+
+Cách làm sai là xem phản ứng cá nhân như bằng chứng kỹ thuật. Cách làm đúng là đối chiếu giả định về nhiệt, khối lượng và giá phóng với dữ liệu thử nghiệm độc lập. Ba lớp kiểm này áp dụng được cho hầu hết tin AI có kèm con số. Phát ngôn không phải là số đo. Cách kiểm này cũng áp dụng khi đọc tin AI tìm lỗ hổng mã hóa.
+
+[Hình: Ba lớp bằng chứng kiểm theo thứ tự]
+
+#### Khi nào chưa nên tin ước tính chi phí?
+
+Một ước tính chi phí chưa đáng tin khi thiếu ít nhất một trong bốn yếu tố sau:
+
+- Cấu hình phần cứng và tuổi thọ dự kiến của thiết bị trên quỹ đạo.
+
+- Quỹ đạo, độ cao và điều kiện nhiệt thiết bị phải chịu.
+
+- Chi phí bảo trì hoặc thay thế khi thiết bị hỏng.
+
+- Giả định giá phóng kèm nguồn của giả định đó.
+
+[Hình: Thiếu một yếu tố thì ước tính còn là giả thuyết]
+
+#### Tín hiệu đáng theo dõi tiếp
+
+Bốn tín hiệu đáng theo dõi gồm chứng nhận vệ tinh Starmind đầu tiên, dữ liệu thử nhiệt công khai, kết quả thử dự kiến của Google năm 2027 và thông báo giá hoặc hạn mức chính thức của nhà cung cấp AI bạn đang dùng. Với người dùng thông thường, thông báo của nhà cung cấp đáng đọc hơn một cuộc tranh luận về hạ tầng tương lai.
+
+Muốn tập áp ba lớp kiểm này vào một tin khác, bạn có thể thử với bài về Google AI Studio, bài về AI trong trải nghiệm tìm kiếm hoặc bài về ranh giới giữa thử nghiệm và ứng dụng AI thật.
+
+### Câu hỏi thường gặp về AI trên quỹ đạo
+
+#### AI trên quỹ đạo có khả thi không?
+
+Chưa có đủ bằng chứng để kết luận AI trên quỹ đạo khả thi ở quy mô thương mại. Google và Starcloud mới tự công bố kết quả trên nguyên mẫu nhỏ, còn giấy phép FCC ngày 25/11/2026 chỉ là quyền triển khai có điều kiện. Tính khả thi cần được kiểm bằng phần cứng vận hành và dữ liệu đo độc lập.
+
+#### Starmind đã có dịch vụ cho người dùng chưa?
+
+Không, hiện chưa có nguồn nào xác nhận Starmind đã phục vụ người dùng. Thời hạn giấy phép chỉ bắt đầu tính sau khi vệ tinh Starmind đầu tiên được xác nhận vào quỹ đạo, và mốc bắt buộc đầu tiên là chậm nhất ngày 25/11/2033. Được cấp phép chưa đồng nghĩa với đã triển khai.
+
+#### Người dùng AI bị ảnh hưởng gì từ cuộc tranh cãi này?
+
+Người dùng AI chưa bị ảnh hưởng trực tiếp, vì chưa có thông báo chính thức nào về thay đổi giá, hạn mức hay chất lượng dịch vụ gắn với hạ tầng trên quỹ đạo. Tác động gián tiếp nằm ở cách doanh nghiệp đánh giá các tuyên bố về chi phí. Hãy theo dõi thông báo của chính nhà cung cấp bạn đang sử dụng.
+
+#### Ngoài nhiệt thải, AI trên quỹ đạo còn rủi ro gì?
+
+Có, còn bài toán vận hành ổn định và cạnh tranh về chi phí, hai điều McKinsey nhận định là chưa được chứng minh. American Astronomical Society (Hội Thiên văn học Mỹ) còn cảnh báo nhiệt thải quy mô lớn có thể tạo dấu nhiệt ảnh hưởng tới quan sát hồng ngoại; tổ chức này đã kiến nghị bác hồ sơ nên cần đọc cùng dữ liệu độc lập.
+
+#### Thử nghiệm nào đủ để kiểm tra các ước tính của hai bên?
+
+Cần thử nghiệm trên phần cứng đúng công suất và quỹ đạo dự kiến, chạy đủ lâu để ghi nhận nhiệt độ, lỗi và chi phí. Báo cáo phải nêu cấu hình, điều kiện thử và bên thực hiện. Kết quả do bên thứ ba xác nhận đáng tin hơn số do chính bên phát triển tự công bố.
+
+#### Khi nào chưa nên tin ước tính chi phí AI trên quỹ đạo?
+
+Chưa nên tin khi ước tính thiếu cấu hình phần cứng, quỹ đạo, tuổi thọ, chi phí thay thế hoặc giả định giá phóng. Các số 120 kW, 1.000 m² và 100 m² của LeCun là giả định chưa đo, nên hãy coi chúng là giả thuyết cho tới khi có dữ liệu vận hành độc lập.
+
+### Kết luận
+
+Cuộc đối đáp giữa Musk và LeCun cho thấy một ý tưởng có thể đứng vững ở lời nói nhưng chưa đứng vững ở số đo. Trong tuần này, bạn có thể thử một việc nhỏ: với mỗi tin về hạ tầng AI, ghi lại ai nói, giả định là gì và đã có số đo độc lập chưa.
+
+Khi bài toán không còn là một tin lẻ mà là chọn công cụ AI hoặc lập ngân sách cho cả đội, bạn cần một khung đánh giá nhất quán, như cách chuyên mục Tin tức và Góc nhìn tách dữ kiện, suy luận và dự đoán trong từng bài, thay vì phản ứng theo từng đợt tranh luận. Bạn đang đánh giá tin về AI bằng phát ngôn hay bằng số đo?
+
+### Câu hỏi thường gặp
+
+**AI trên quỹ đạo có khả thi không?**
+Chưa có đủ bằng chứng để kết luận AI trên quỹ đạo khả thi ở quy mô thương mại. Google và Starcloud mới tự công bố kết quả trên nguyên mẫu nhỏ, còn giấy phép FCC ngày 25/11/2026 chỉ là quyền triển khai có điều kiện. Tính khả thi cần được kiểm bằng phần cứng vận hành và dữ liệu đo độc lập.
+
+**Starmind đã có dịch vụ cho người dùng chưa?**
+Không, hiện chưa có nguồn nào xác nhận Starmind đã phục vụ người dùng. Thời hạn giấy phép chỉ bắt đầu tính sau khi vệ tinh Starmind đầu tiên được xác nhận vào quỹ đạo, và mốc bắt buộc đầu tiên là chậm nhất ngày 25/11/2033. Được cấp phép chưa đồng nghĩa với đã triển khai.
+
+**Người dùng AI bị ảnh hưởng gì từ cuộc tranh cãi này?**
+Người dùng AI chưa bị ảnh hưởng trực tiếp, vì chưa có thông báo chính thức nào về thay đổi giá, hạn mức hay chất lượng dịch vụ gắn với hạ tầng trên quỹ đạo. Tác động gián tiếp nằm ở cách doanh nghiệp đánh giá các tuyên bố về chi phí. Hãy theo dõi thông báo của chính nhà cung cấp bạn đang sử dụng.
+
+**Ngoài nhiệt thải, AI trên quỹ đạo còn rủi ro gì?**
+Có, còn bài toán vận hành ổn định và cạnh tranh về chi phí, hai điều McKinsey nhận định là chưa được chứng minh. American Astronomical Society (Hội Thiên văn học Mỹ) còn cảnh báo nhiệt thải quy mô lớn có thể tạo dấu nhiệt ảnh hưởng tới quan sát hồng ngoại; tổ chức này đã kiến nghị bác hồ sơ nên cần đọc cùng dữ liệu độc lập.
+
+**Thử nghiệm nào đủ để kiểm tra các ước tính của hai bên?**
+Cần thử nghiệm trên phần cứng đúng công suất và quỹ đạo dự kiến, chạy đủ lâu để ghi nhận nhiệt độ, lỗi và chi phí. Báo cáo phải nêu cấu hình, điều kiện thử và bên thực hiện. Kết quả do bên thứ ba xác nhận đáng tin hơn số do chính bên phát triển tự công bố.
+
+**Khi nào chưa nên tin ước tính chi phí AI trên quỹ đạo?**
+Chưa nên tin khi ước tính thiếu cấu hình phần cứng, quỹ đạo, tuổi thọ, chi phí thay thế hoặc giả định giá phóng. Các số 120 kW, 1.000 m² và 100 m² của LeCun là giả định chưa đo, nên hãy coi chúng là giả thuyết cho tới khi có dữ liệu vận hành độc lập.
+
+### Nguồn tham khảo
+
+- Federal Communications Commission. Memorandum Opinion and Order and Authorization, DA 26-1273. Quyết định ngày 25/11/2026 về hệ Starmind, điều kiện và mốc cấp phép. https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf
+- The Times of India. Elon Musk is not happy with father of AI Yann LeCun. Bài đối chiếu ngày 29/11/2026 dẫn ước tính của LeCun và phản ứng của Musk. https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-is-not-happy-with-father-of-ai-yann-lecun-says-i-hate-to-say-this-but-yann-is-/articleshow/136261816.cms
+- Tinh tế. Musk và LeCun tranh cãi chuyện đặt trung tâm dữ liệu AI trên quỹ đạo. Bài đối chiếu ngày 29/11/2026 về mốc phát ngôn và phản hồi của Musk. https://tinhte.vn/thread/musk-va-lecun-tranh-cai-chuyen-dat-trung-tam-du-lieu-ai-tren-quy-dao-nhiet-thai-moi-la-cua-ai.4196885/
+- Associated Press. FCC says SpaceX can deploy 1 million satellites for data centers in space. Giải thích phổ thông về chân không giữ nhiệt trong vật thể. https://apnews.com/article/spacex-data-center-elon-musk-b9897fe06f851ffaf92fd304ae69075c
+- NASA Small Spacecraft Systems Virtual Institute. Small Spacecraft Technology State of the Art, Thermal Control. Cách nhiệt truyền trong chân không và vai trò tấm tản nhiệt. https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/
+- Google. We’ve received our first response from the Project Suncatcher prototype satellite. Nguyên mẫu phóng ngày 01/10/2026 và mốc thử năm 2027. https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response/
+- McKinsey & Company. The case for data centers in space. Các bất định về vận hành ổn định và chi phí của điện toán ngoài không gian. https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-case-for-data-centers-in-space
+- American Astronomical Society. AAS Leadership Available to Comment on FCC Approval of SpaceX's Orbital Data Center System. Cảnh báo về dấu nhiệt đối với quan sát hồng ngoại. https://aas.org/press/spacex-data-center-fcc-approval
+- Starcloud. Starcloud-1. Thông tin nguyên mẫu do chính Starcloud tự công bố. https://www.starcloud.com/starcloud-1
 
 ---
 
