@@ -4916,7 +4916,7 @@ Từ tình huống trong ví dụ này, dấu hiệu chẩn đoán sớm nằm �
 
 ### Cách đo hiệu quả và giới hạn dữ liệu báo cáo
 
-Đo lường hiệu quả phối hợp TikTok và Zalo cần tách bạch ba tầng chỉ số gồm tín hiệu tương tác đầu phễu, khách hàng tiềm năng đạt chuẩn và doanh thu thực nhận. Đội ngũ phải đối soát chéo báo cáo kênh với dữ liệu bán hàng nội bộ để khử sai số quy kết đa kênh.
+Đo lường hiệu quả phối hợp TikTok và Zalo cần tách bạch ba tầng chỉ số gồm tín hiệu tương tác đầu phễu, khách hàng tiềm năng đạt chuẩn và doanh thu thực nhận. Đội ngũ phải đối soát chéo báo cáo kênh với dữ liệu bán hàng nội bộ để khử sai số quy kết đa kênh. Khi lượt nhấp rẻ nhưng số khách đạt chuẩn ít, CPC thấp vẫn làm tăng chi phí mỗi lead.
 
 Để tránh tối ưu nhầm vào các chỉ số bề nổi, bảng dưới đây phân tách vai trò của từng thước đo từ CTR (tỷ lệ nhấp vào quảng cáo), Hook rate (chỉ số tùy chỉnh đo tỷ lệ người xem dừng lại ở đầu video) tới CPL ở giữa phễu cùng CPA (chi phí mỗi đơn mua thành công) và ROAS (tỷ suất doanh thu trên chi phí quảng cáo) ở cuối phễu.
 
@@ -6371,7 +6371,7 @@ Trong ví dụ này, khi người phụ trách gộp ngân sách về hai nhóm 
 
 ### Cách đo hiệu quả và giới hạn dữ liệu trên báo cáo
 
-Đọc báo cáo hiệu quả trong trình quản lý quảng cáo đòi hỏi tách bạch ba tầng chỉ số từ tín hiệu tương tác, chi phí mỗi khách đạt chuẩn đến doanh thu thực thu. Người quản lý không thể đánh giá lỗ lãi nếu chỉ nhìn cột kết quả nền tảng mà tách rời dữ liệu bán hàng.
+Đọc báo cáo hiệu quả trong trình quản lý quảng cáo đòi hỏi tách bạch ba tầng chỉ số từ tín hiệu tương tác, chi phí mỗi khách đạt chuẩn đến doanh thu thực thu. Người quản lý không thể đánh giá lỗ lãi nếu chỉ nhìn cột kết quả nền tảng mà tách rời dữ liệu bán hàng. Để hiểu vì sao lượt nhấp rẻ chưa nói lên chi phí mỗi lead, xem CPC là gì và cách đọc từng chỉ số.
 
 Trong dự án cố vấn Marketing cho Hệ thống Y Đa khoa TOMEC (tháng 8/2025 đến tháng 8/2026) do tôi phụ trách, kết quả Performance ghi nhận khách hàng tiềm năng tăng 40% và CPL giảm 54%, từ 1,2 triệu xuống 550.000 đồng mỗi data. Thực tế theo dõi CPL song song với chi phí đơn hàng và doanh thu giúp đội ngũ tránh đánh giá nhầm chiến dịch qua số lượt tương tác bề nổi.
 
